@@ -6,7 +6,7 @@ summary: "It’s Been Eighty Four Years… For the first time in four years, Ubu
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" decoding="async" fetchpriority="high" height="360" src="../../../assets/archive/wallpapercompetition-24826a50a6.png" width="640"/></figure>
+{{< image src="wallpapercompetition-24826a50a6.png" alt="" width=640 align="center" >}}
 
 ## It’s Been ~~Eighty~~ Four Years…
 

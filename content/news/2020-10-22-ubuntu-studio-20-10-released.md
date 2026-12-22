@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" decoding="async" fetchpriority="high" height="184" src="../../../assets/archive/2010Banner-0d670045de.png" width="730"/></figure>
+{{< image src="2010Banner-0d670045de.png" alt="" width=730 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 20.10, code-named “Groovy Gorilla”. This marks Ubuntu Studio’s 28th release. This release is a regular release, and as such it is supported for nine months until July 2021.
 
@@ -26,9 +26,9 @@ Due to the change in desktop environment this release, **direct upgrades to Ubun
 
 ## New This Release
 
-<figure class="aligncenter"><img alt="" decoding="async" height="122" src="../../../assets/archive/KDE_Plasma_5_banner-56ce55fc08.png" width="338"/></figure>
+{{< image src="KDE_Plasma_5_banner-56ce55fc08.png" alt="" width=338 align="center" >}}
 
-<figure class="alignright"><img alt="" decoding="async" height="88" src="../../../assets/archive/kde-logo-blue-transparent-3000x3000-c0bf7e00cd.png" width="88"/></figure>
+{{< image src="kde-logo-blue-transparent-3000x3000-c0bf7e00cd.png" alt="" width=88 align="right" >}}
 
 The biggest new feature is the switch of desktop environment to KDE Plasma. We believe this will provide a more cohesive and integrated experience for many of the applications that we include by default. We have previously outlined our reasoning for this switch as part of our [20.04 LTS release announcement.](/2020/04/ubuntu-studio-20-04-lts-released/)
 
@@ -36,19 +36,19 @@ This release includes Plasma 5.19.5. If you would like a newer version, the [Kub
 
 We are excited to be a part of the KDE community with this change, and have embraced the warm welcome we have received.
 
-<figure class="aligncenter"><img alt="" decoding="async" height="309" loading="lazy" src="../../../assets/archive/Screenshot_20200930_103123-e1dd50a765.png" width="551"/><figcaption>You will notice that our theming and layout of Plasma looks very much like our Xfce theming. (Spoiler: it’s the same theme and layout!)</figcaption></figure>
+{{< image src="Screenshot_20200930_103123-e1dd50a765.png" alt="" width=551 align="center" caption=`You will notice that our theming and layout of Plasma looks very much like our Xfce theming. (Spoiler: it’s the same theme and layout!)` >}}
 
 ### Audio
 
 #### Studio Controls replaces Ubuntu Studio Controls
 
-<figure class="alignright"><img alt="" decoding="async" height="96" loading="lazy" src="../../../assets/archive/studio-controls-ae0d6c0574.png" width="96"/></figure>
+{{< image src="studio-controls-ae0d6c0574.png" alt="" width=96 align="right" >}}
 
 **Ubuntu Studio Controls** has been spun-off into an independent project called **Studio Controls**. It contains much of the same functionality but also is available in many more projects than Ubuntu Studio. Studio Controls remains the easiest and most straightforward way to configure the Jack Audio Connection Kit and provide easy access to tools to help you with using it.
 
 #### Ardour 6.3
 
-<figure class="alignright"><img alt="" decoding="async" height="120" loading="lazy" src="../../../assets/archive/ardour-592d549db9.png" width="138"/></figure>
+{{< image src="ardour-592d549db9.png" alt="" width=138 align="right" >}}
 
 We are including the latest version of Ardour, version 6.3. This version has plenty of new features [outlined at the Ardour website](https://ardour.org/whatsnew.html), but contains one caviat:
 
@@ -71,7 +71,7 @@ Carla has been upgraded to version 2.2. [Full release announcement at kx.studio.
 
 #### OBS Studio
 
-<figure class="alignright"><img alt="" decoding="async" height="111" loading="lazy" src="../../../assets/archive/new_icon_small-689f155387.png" width="111"/></figure>
+{{< image src="new_icon_small-689f155387.png" alt="" width=111 align="right" >}}
 
 Our inclusion of **OBS Studio** has been praised by many. Our goal is to become the \#1 choice for live streaming and recording, and we hope that including OBS Studio out of the box helps usher this in. With the game availability on Steam, which runs native on Ubuntu Studio and is easily installed, and with Steam’s development of Proton for Windows games, **we believe game streamers and other streamers** on Youtube, Facebook, and Twitch **would benefit from such an all-inclusive operating system that would save them both money and time.**
 
@@ -81,7 +81,7 @@ For those that would like to use the advanced audio processing power of JACK wit
 
 #### Kdenlive
 
-<figure class="alignright"><img alt="" decoding="async" height="85" loading="lazy" src="../../../assets/archive/kdenlivelogo-f5242eb855.png" width="113"/></figure>
+{{< image src="kdenlivelogo-f5242eb855.png" alt="" width=113 align="right" >}}
 
 We have chosen Kdenlive to be our default video editor for several reasons. The largest of which is that it is the most professional video editor included in the Ubuntu repositories, but also it integrates very well with the Plasma desktop.
 
@@ -91,7 +91,7 @@ This release brings version 20.08.1, which includes several new features that ha
 
 #### Krita
 
-<figure class="alignright"><img alt="" decoding="async" height="115" loading="lazy" src="../../../assets/archive/kritalogo-7612ef0342.png" width="115"/></figure>
+{{< image src="kritalogo-7612ef0342.png" alt="" width=115 align="right" >}}
 
 Artists will be glad to see Krita upgraded to version 4.3. While this may not be the latest release, it does include a number of new features over that included with Ubuntu Studio 20.04.
 
@@ -99,7 +99,7 @@ For a full list of new features, check out the [Krita website.](https://krita.or
 
 #### Darktable
 
-<figure class="alignright"><img alt="" decoding="async" height="104" loading="lazy" src="../../../assets/archive/darktable-spooky-b179547e17.png" width="128"/><figcaption>This version of the icon seemed appropriate for an October release. :)</figcaption></figure>
+{{< image src="darktable-spooky-b179547e17.png" alt="" align="right" caption=`This version of the icon seemed appropriate for an October release. :)` >}}
 
 For photographers, you’ll be glad to see Darktable 3.2.1 included by default. Additionally, Darktable has been chosen as our **default RAW Image Processing Platform**.
 
@@ -107,7 +107,7 @@ With Darktable 3.2 comes some major changes, such as an overhaul to the Lighttab
 
 #### Introducing Digikam
 
-<figure class="alignright"><img alt="" decoding="async" height="122" loading="lazy" src="../../../assets/archive/digikamicon-43f69609e8.png" width="122"/></figure>
+{{< image src="digikamicon-43f69609e8.png" alt="" width=122 align="right" >}}
 
 For the first time in Ubuntu Studio, we are including the KDE application **Digikam** by default. Digikam is the most-advanced photo editing and cataloging tool in Open Source and includes a number of major features that integrate well into the Plasma desktop.
 
@@ -125,7 +125,7 @@ There are many more updates not covered here but are mentioned in the Release No
 
 <figure><a href="https://ubuntustudio.spreadshirt.com"></a></figure>
 
-<figure class="alignright"><img alt="" decoding="async" height="192" loading="lazy" src="../../../assets/archive/newspreadshirt-0c0e2251f6.png" width="192"/></figure>
+{{< image src="newspreadshirt-0c0e2251f6.png" alt="" width=192 align="right" >}}
 
 Have you ever wanted to buy some gear to show off your love for Ubuntu Studio? Now you can! We just launched the Ubuntu Studio Marketplace. From now until October 27th, you can get our special launch discount of 15% off.
 

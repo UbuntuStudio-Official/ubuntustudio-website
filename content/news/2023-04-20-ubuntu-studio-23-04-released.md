@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="266" loading="lazy" src="../../../assets/archive/finalbanner-12aa274a97.png" width="716"/></figure>
+{{< image src="finalbanner-12aa274a97.png" alt="" width=716 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 23.04, code-named “Lunar Lobster”. This marks Ubuntu Studio’s 33rd release. This release is a regular release and as such, it is supported for 9 months (until January 2024).
 
@@ -20,7 +20,7 @@ Instructions for upgrading are included in the [release notes](/ubuntu-studio-23
 
 ## New This Release
 
-<figure class="alignright"><img alt="" height="76" loading="lazy" src="../../../assets/archive/KDE_Plasma_5_banner-56ce55fc08.png" width="210"/></figure>
+{{< image src="KDE_Plasma_5_banner-56ce55fc08.png" alt="" width=210 align="right" >}}
 
 ### Plasma Desktop 5.27 LTS
 
@@ -36,7 +36,7 @@ While PipeWire is convenient and recommended for most users, we do not recommend
 
 ### Rewritten Ubuntu Studio Installer
 
-<figure class="alignright"><img alt="" height="220" loading="lazy" src="../../../assets/archive/Screenshot_20230329_141453-64d8b40e6c.png" width="270"/></figure>
+{{< image src="Screenshot_20230329_141453-64d8b40e6c.png" alt="" width=270 align="right" >}}
 
 Ubuntu Studio Installer has been completely rewritten from the ground-up and works better on high-DPI displays. It utilizes the Zenity GTK interface to give users a choice of package selection and is even capable of uninstalling entire groups of packages.
 

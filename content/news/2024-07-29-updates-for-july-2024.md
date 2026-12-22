@@ -18,7 +18,7 @@ This is the one that’s going to come as a shock. However, with the release of 
 
 Rather than take a reactive approach to this, we at Ubuntu Studio decided to be proactive and switch to the generic kernel starting with 24.10. To facilitate this, we will be enabling not only `threadirqs` like we had done before, but also `preempt=full` by default.
 
-<figure class="alignright"><img alt="Screenshot of the Guitarix software interface, featuring audio effects controls such as Noise Gate, Compressor, Pre Gain, Master Gain, and cabinet settings." decoding="async" fetchpriority="high" height="472" sizes="(max-width: 922px) 100vw, 922px" src="../../../assets/archive/image-56d9e4b3fb.png" srcset="../../../assets/archive/image-56d9e4b3fb.png 922w, ../../../assets/archive/image-768x393-fc145f4460.png 768w" width="922"/></figure>
+{{< image src="image-56d9e4b3fb.png" alt="Screenshot of the Guitarix software interface, featuring audio effects controls such as Noise Gate, Compressor, Pre Gain, Master Gain, and cabinet settings." width=922 align="right" >}}
 
 If you had read the first link above, you’ll also notice that `nohz_full=all` was also recommended, but we noticed that created performance degradation in high video workloads, so we decided to leave that off by default but give users a GUI option in **Ubuntu Studio Audio Configuration** to enable and disable these three kernel parameters as they need.
 
@@ -34,7 +34,7 @@ We are in cooperation with the Kubuntu team doing what we can to help with the t
 
 We’ve been using the Materia theme for the past five years, since 19.04, with a brief break for 22.04 LTS. Unfortunately, that is coming to an end as the Materia theme is no longer maintained. Its successor has been found in Orchis, which was forked from Materia. Here’s a general screenshot our Project Leader, Erich Eickmeyer, made from his personal desktop using Ubuntu Studio 24.04 LTS and the Orchis theme:
 
-<figure class="aligncenter"><img alt="Screenshot of the Dolphin file manager displaying the Music directory, showing various audio files and folders." decoding="async" height="1080" sizes="(max-width: 1920px) 100vw, 1920px" src="../../../assets/archive/Screenshot_20240729_131048-fbd65fcf4d.jpg" srcset="../../../assets/archive/Screenshot_20240729_131048-fbd65fcf4d.jpg 1920w, ../../../assets/archive/Screenshot_20240729_131048-1024x576-5993f79bda.jpg 1024w, ../../../assets/archive/Screenshot_20240729_131048-768x432-46fa3f60f2.jpg 768w, ../../../assets/archive/Screenshot_20240729_131048-1536x864-b7770d3663.jpg 1536w, ../../../assets/archive/Screenshot_20240729_131048-1200x675-6a772e4215.jpg 1200w" width="1920"/><figcaption class="wp-element-caption">Message from Erich: “Yes, that’s Microsoft Edge and yes, my system needs a reboot. Don’t @ me. XD”</figcaption></figure>
+{{< image src="Screenshot_20240729_131048-fbd65fcf4d.jpg" alt="Screenshot of the Dolphin file manager displaying the Music directory, showing various audio files and folders." align="center" caption=`Message from Erich: “Yes, that’s Microsoft Edge and yes, my system needs a reboot. Don’t @ me. XD”` >}}
 
 ## Contributions Needed, and Help a Family in Need!
 

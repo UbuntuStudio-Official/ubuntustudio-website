@@ -20,7 +20,7 @@ Since it’s just out, you may experience some issues, so you might want to wait
 
 ### OBS Studio
 
-<figure class="alignleft"><img alt="" height="95" loading="lazy" src="../../../assets/archive/new_icon_small-689f155387.png" width="95"/></figure>
+{{< image src="new_icon_small-689f155387.png" alt="" width=95 align="left" >}}
 
 [**OBS Studio**](https://obsproject.com) is now included by default, making Ubuntu Studio the first-ever operating system ready for live streaming and video recording out-of-the-box.
 

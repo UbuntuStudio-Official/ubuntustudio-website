@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="Ubuntu Studio 25.04 logo featuring a stylized puffin with waves in a blue and gray background." decoding="async" fetchpriority="high" height="297" sizes="(max-width: 800px) 100vw, 800px" src="../../../assets/archive/finalbanner-1ccd720b4b.png" srcset="../../../assets/archive/finalbanner-1ccd720b4b.png 800w, ../../../assets/archive/finalbanner-768x285-6066ff8809.png 768w" width="800"/></figure>
+{{< image src="finalbanner-1ccd720b4b.png" alt="Ubuntu Studio 25.04 logo featuring a stylized puffin with waves in a blue and gray background." align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 25.04 code-named “Plucky Puffin”. This marks Ubuntu Studio’s 36th release. This release is a Regular release and as such, it is supported for 9 months, until January 2026.
 
@@ -14,7 +14,7 @@ Since it’s just out, you may experience some issues, so you might want to wait
 
 *This release is dedicated to the memory of [Steve Langasek](https://discourse.ubuntu.com/t/remembering-and-thanking-steve-langasek/52665). Without Steve, Ubuntu Studio would not be where it is today. He provided invaluable guidance, insight, and instruction to our leader, Erich Eickmeyer, who not only learned how to package applications but learned how to do it properly. We owe him an eternal debt of gratitude.*
 
-<figure class="aligncenter"><img alt="Screenshot of a digital audio workstation interface showing audio mixers, a frequency analyzer, and a time graph for sound analysis." decoding="async" height="540" sizes="(max-width: 960px) 100vw, 960px" src="../../../assets/archive/UbuntuStudio25.04small-e8e1324bb5.png" srcset="../../../assets/archive/UbuntuStudio25.04small-e8e1324bb5.png 960w, ../../../assets/archive/UbuntuStudio25.04small-768x432-a8e0830e41.png 768w" width="960"/></figure>
+{{< image src="UbuntuStudio25.04small-e8e1324bb5.png" alt="Screenshot of a digital audio workstation interface showing audio mixers, a frequency analyzer, and a time graph for sound analysis." align="center" >}}
 
 You can download Ubuntu Studio 25.04 from our [download page](/download/).
 
@@ -53,13 +53,13 @@ The LibreOffice suite is now part of the full desktop install. This will save sp
 
 ### Invada Studio Plugins
 
-<figure class="alignright"><img alt="Logo of Invada Records featuring stylized text and a red arrow design." decoding="async" height="61" src="../../../assets/archive/invada-logo1-302b2f5139.png" width="183"/></figure>
+{{< image src="invada-logo1-302b2f5139.png" alt="Logo of Invada Records featuring stylized text and a red arrow design." align="right" >}}
 
 Beginning this release we are including the Invada Studio Plugins first created by Invada Records Australia. This includes distortion, delay, dynamics, filter, phaser, reverb, and utility audio plugins.
 
 ### PipeWire 1.2.7
 
-<figure class="alignright"><img alt="Logo of PipeWire featuring a stylized 'pw' in light blue on a blue background, alongside the word 'pipewire' in bold dark text." decoding="async" height="419" loading="lazy" sizes="auto, (max-width: 1920px) 100vw, 1920px" src="../../../assets/archive/Pipewire_logo.svg_-821a791c4d.png" srcset="../../../assets/archive/Pipewire_logo.svg_-821a791c4d.png 1920w, ../../../assets/archive/Pipewire_logo.svg_-1024x223-7df6de4a2b.png 1024w, ../../../assets/archive/Pipewire_logo.svg_-768x168-58fc484313.png 768w, ../../../assets/archive/Pipewire_logo.svg_-1536x335-23b82743a0.png 1536w, ../../../assets/archive/Pipewire_logo.svg_-1200x262-decfcfbd0a.png 1200w" width="1920"/></figure>
+{{< image src="Pipewire_logo.svg_-821a791c4d.png" alt="Logo of PipeWire featuring a stylized 'pw' in light blue on a blue background, alongside the word 'pipewire' in bold dark text." align="right" >}}
 
 This release contains **PipeWire 1.2.7**. One major feature this has over 1.2.4 is that `v4l2loopback` support is available via the `pipewire-v4l2` package which is not installed by default.
 
@@ -69,7 +69,7 @@ However, if you would rather use straight JACK 2 instead, that’s also possible
 
 ### Ardour 8.12
 
-<figure class="alignright"><img alt="Logo of Ardour featuring a red triangular shape above the word 'ARDOUR' in dark letters." decoding="async" height="256" loading="lazy" src="../../../assets/archive/ardour-592d549db9.png" width="295"/></figure>
+{{< image src="ardour-592d549db9.png" alt="Logo of Ardour featuring a red triangular shape above the word 'ARDOUR' in dark letters." align="right" >}}
 
 This is, as of this writing, the latest release of Ardour, packed with the latest bugfixes.
 

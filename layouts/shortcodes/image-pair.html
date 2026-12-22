@@ -4,6 +4,6 @@
 <div><p>{{ .Get "right_label" }}</p></div>
 </div>
 <div class="tiled-gallery__row">
-<figure class="tiled-gallery__item">{{ partial "archive-image.html" (dict "src" (.Get "left") "alt" (.Get "alt")) }}</figure>
-<figure class="tiled-gallery__item">{{ partial "archive-image.html" (dict "src" (.Get "right") "alt" (.Get "alt")) }}</figure>
+<figure class="tiled-gallery__item">{{ partial "picture.html" (dict "src" (.Get "left") "alt" (.Get "alt") "sizes" "(max-width: 767px) 100vw, 640px") }}</figure>
+<figure class="tiled-gallery__item">{{ partial "picture.html" (dict "src" (.Get "right") "alt" (.Get "alt") "sizes" "(max-width: 767px) 100vw, 640px") }}</figure>
 </div>

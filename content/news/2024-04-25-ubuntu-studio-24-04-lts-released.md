@@ -6,13 +6,13 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" decoding="async" fetchpriority="high" height="297" src="../../../assets/archive/finalbanner-37cd954bb1.png" width="800"/></figure>
+{{< image src="finalbanner-37cd954bb1.png" alt="" align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.04 LTS, code-named “Noble Numbat”. This marks Ubuntu Studio’s 34th release. This release is a Long-Term Support release and as such, it is supported for 3 years (36 months, until April 2027).
 
 Since it’s just out, you may experience some issues, so you might want to wait a bit before upgrading. Please see the [release notes](/ubuntu-studio-24-04-lts-release-notes/) for a more complete list of changes and known issues. Listed here are some of the major highlights.
 
-<figure class="aligncenter"><img alt="" decoding="async" height="383" src="../../../assets/archive/VirtualBox_ISOTest_22_04_2024_13_18_58-eca408bcb7.png" width="681"/></figure>
+{{< image src="VirtualBox_ISOTest_22_04_2024_13_18_58-eca408bcb7.png" alt="" width=681 align="center" >}}
 
 You can download Ubuntu Studio 24.04 LTS from our [download page](/download/).
 
@@ -34,7 +34,7 @@ Upgrades from 23.10 should be enabled within a month after release, so we apprec
 
 ### All-New System Installer
 
-<figure class="alignright"><img alt="" decoding="async" height="199" src="../../../assets/archive/VirtualBox_ISOTest_22_04_2024_10_00_48-15fb9358dd.png" width="317"/></figure>
+{{< image src="VirtualBox_ISOTest_22_04_2024_10_00_48-15fb9358dd.png" alt="" width=317 align="right" >}}
 
 In cooperation with the Ubuntu Desktop Team, we have an all-new Desktop installer. This installer uses the underlying code of the Ubuntu Server installer (“Subiquity”) which has been in-use for years, with a frontend coded in “Flutter”. This took a large amount of work for this release, and we were able to help a lot of other official Ubuntu flavors transition to this new installer.
 
@@ -42,7 +42,7 @@ Be on the lookout for a special easter egg when the graphical environment for th
 
 ### PipeWire 1.0.4
 
-<figure class="alignright"><img alt="" decoding="async" height="70" loading="lazy" src="../../../assets/archive/Pipewire_logo.svg_-821a791c4d.png" width="324"/></figure>
+{{< image src="Pipewire_logo.svg_-821a791c4d.png" alt="" width=324 align="right" >}}
 
 Now for the big one: PipeWire is now mature, and this release contains **PipeWire 1.0**. With PipeWire 1.0 comes the stability and compatibility you would expect from multimedia audio. In fact, at this point, **we recommend PipeWire usage for both Professional, Prosumer, and Everyday audio needs**. At Ubuntu Summit 2023 in Riga, Latvia, our project leader Erich Eickmeyer used PipeWire to demonstrate live audio mixing with much success and has since done some audio mastering work using it. JACK developers even consider it to be “JACK 3”.
 
@@ -58,11 +58,11 @@ Due to the maturity of PipeWire, we now consider the traditional PulseAudio/JACK
 
 ### Ardour 8.4
 
-<figure class="alignright"><img alt="" decoding="async" height="73" loading="lazy" src="../../../assets/archive/ardour-592d549db9.png" width="84"/></figure>
+{{< image src="ardour-592d549db9.png" alt="" width=84 align="right" >}}
 
 While this does not represent the latest release of Ardour, Ardour 8.4 is a great release. If you would like the latest release, we highly recommend [purchasing one-time or subscribing to Ardour](https://community.ardour.org/download?platform=linux&architecture=x86_64&type=compiled&paymentSelection=options) directly from the developers to help support this wonderful application. Also, for that reason, this will be an application we will not directly backport. More on that later.
 
-<figure class="alignright"><img alt="" decoding="async" height="261" loading="lazy" src="../../../assets/archive/Screenshot_20240422_104529-b109e7eae8.png" width="361"/></figure>
+{{< image src="Screenshot_20240422_104529-b109e7eae8.png" alt="" width=361 align="right" >}}
 
 ### Ubuntu Studio Audio Configuration
 
@@ -72,7 +72,7 @@ Ubuntu Studio Audio Configuration has undergone a UI overhaul and contains the a
 
 In cooperation with [Edubuntu](https://edubuntu.org), we have created a metapackage for music education. This package is installable from **Ubuntu Studio Installer** and includes the following packages:
 
-<figure class="alignright"><img alt="" decoding="async" height="85" loading="lazy" src="../../../assets/archive/Edbuntu-logo-2022_RGB-5c0aef0bb5.png" width="311"/></figure>
+{{< image src="Edbuntu-logo-2022_RGB-5c0aef0bb5.png" alt="" width=311 align="right" >}}
 
 - **FMIT**: Free Musical Instrument Tuner, a tool for tuning musical Instruments (also included by default)
 - **GNOME Metronome**: Exactly what it sounds like (pun unintended): a metronome.
@@ -100,7 +100,7 @@ One package that is exempt to backporting is Ardour. To help support Ardour’s 
 
 ## We’re back on Matrix
 
-<figure class="alignright"><img alt="" decoding="async" height="127" loading="lazy" src="../../../assets/archive/matrix-chat-5a11ea2d17.png" width="126"/></figure>
+{{< image src="matrix-chat-5a11ea2d17.png" alt="" width=126 align="right" >}}
 
 You’ll notice that the menu links to our support chat and on our website will now take you to a Matrix chat. This is due to the Ubuntu community carving its own space within the Matrix federation.
 

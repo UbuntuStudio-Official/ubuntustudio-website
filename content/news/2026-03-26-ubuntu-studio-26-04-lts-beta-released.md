@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" decoding="async" fetchpriority="high" height="297" sizes="(max-width: 800px) 100vw, 800px" src="../../../assets/archive/betabanner-768x285-93d7f0da32.jpg" srcset="../../../assets/archive/betabanner-768x285-93d7f0da32.jpg 768w" width="800"/></figure>
+{{< image src="betabanner-768x285-93d7f0da32.jpg" alt="" width=800 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 26.04 LTS, codenamed “Resolute Raccoon”.
 
@@ -38,7 +38,7 @@ The full install remains available for those who want a complete creative workst
 
 This is an LTS release, which means stability and polish have been the primary focus. That said, there’s a lot that’s new and improved since 24.04 LTS.
 
-<figure class="alignright"><img alt="" decoding="async" height="800" sizes="(max-width: 1280px) 100vw, 1280px" src="../../../assets/archive/screenshot2604-1d131398b8.jpg" srcset="../../../assets/archive/screenshot2604-1d131398b8.jpg 1280w, ../../../assets/archive/screenshot2604-1024x640-cf9a166efc.jpg 1024w, ../../../assets/archive/screenshot2604-768x480-857467e987.jpg 768w, ../../../assets/archive/screenshot2604-1200x750-a9d677fbc5.jpg 1200w" width="1280"/></figure>
+{{< image src="screenshot2604-1d131398b8.jpg" alt="" align="right" >}}
 
 - **Three Desktop Layouts:** As [previously announced](/2025/12/coming-to-26-04-lts-three-layouts/), Ubuntu Studio 26.04 LTS now ships with three selectable desktop layouts: the classic Ubuntu Studio top panel, a macOS-like layout with a global menu and bottom dock, and a new Windows 10-like bottom panel layout. This gives users coming from any platform a familiar starting point.
 - **By Popular Vote:** Our community decided in a vote on Ubuntu Discourse to make the bottom panel (traditional) layout the default. The classic top panel remains as an alternate look-and-feel theme.

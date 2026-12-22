@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="223" loading="lazy" src="../../../assets/archive/betabanner-5b0bed5f0a.png" width="600"/></figure>
+{{< image src="betabanner-5b0bed5f0a.png" alt="" width=600 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 24.10, codenamed “Oracular Oriole”.
 

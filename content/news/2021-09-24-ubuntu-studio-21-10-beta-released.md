@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
-<figure><img alt="" height="198" loading="lazy" src="../../../assets/archive/2110BetaBanner-0d52d42f61.png" width="784"/></figure>
+{{< image src="2110BetaBanner-0d52d42f61.png" alt="" width=784 >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 21.10, codenamed “Impish Indri”.
 
@@ -18,7 +18,7 @@ Images can be obtained from this link: <https://cdimage.ubuntu.com/ubuntustudio/
 
 Full updated information is available in the **[Release Notes](https://web.archive.org/web/*/https://ubuntustudio.org/ubuntu-21-10-release-notes/)**[.](https://wiki.ubuntu.com/GroovyGorilla/Beta/UbuntuStudio)
 
-<figure class="aligncenter"><img alt="" height="405" loading="lazy" src="../../../assets/archive/Screenshot_20210923_072800-d5db539781.png" width="720"/></figure>
+{{< image src="Screenshot_20210923_072800-d5db539781.png" alt="" width=720 align="center" >}}
 
 ## New Features
 
@@ -44,6 +44,6 @@ Note of clarification: This release does not use the snapped Firefox browser. Th
 
 ## Please Test!
 
-<figure class="alignright"><img alt="" height="256" loading="lazy" sizes="(max-width: 256px) 100vw, 256px" src="../../../assets/archive/beta-testing-cof-eca0f1c990.png" srcset="../../../assets/archive/beta-testing-cof-eca0f1c990.png 256w" width="256"/></figure>
+{{< image src="beta-testing-cof-eca0f1c990.png" alt="" align="right" >}}
 
 If you have some time, we’d love for you to join us in testing. Testing begins…. NOW!

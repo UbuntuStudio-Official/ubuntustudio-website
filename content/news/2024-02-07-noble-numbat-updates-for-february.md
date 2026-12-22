@@ -30,7 +30,7 @@ We’ve got a nice little feature coming to **Ubuntu Studio Audio Configuration*
 
 In **Ubuntu Studio 24.04,** We’re including the ability to create a **Dummy Audio Device** that can be started upon login depending upon your needs. When assigned as the default, this will free-up channels that would normally be assigned to your system audio to be assigned to a null device.
 
-<figure class="aligncenter"><img alt="" decoding="async" fetchpriority="high" height="522" sizes="(max-width: 722px) 100vw, 722px" src="../../../assets/archive/image-99ae4511a8.png" srcset="../../../assets/archive/image-99ae4511a8.png 722w" width="722"/></figure>
+{{< image src="image-99ae4511a8.png" alt="" width=722 align="center" >}}
 
 You’ll also notice a brand new interface for Ubuntu Studio Audio Configuration due to GNOME’s new *libadwaita* engine. This was unintentional, but since it’s very dialog-driven, the change is very intuitive.
 
@@ -45,7 +45,7 @@ We have been working with the Edubuntu Team on providing a new metapackage for M
 - **Piano Booster:** MIDI player/game that displays musical notes and teaches you how to play piano, optionally using a MIDI keyboard.
 - **Solfege:** Ear training program for harmonic and melodic intervals, chords, scales, and rhythms.
 
-<figure class="aligncenter"><img alt="" decoding="async" height="842" sizes="(max-width: 922px) 100vw, 922px" src="../../../assets/archive/image-99ae4511a8.png" srcset="../../../assets/archive/image-99ae4511a8.png 922w, ../../../assets/archive/image-768x701-93d94d8bc4.png 768w" width="922"/></figure>
+{{< image src="image-99ae4511a8.png" alt="" align="center" >}}
 
 *We do want to note how closely tied we are to the Edubuntu project: Our project leader, Erich Eickmeyer, and Edubuntu’s project leader, Amy Eickmeyer, are a married couple. In addition to being our project leader, Erich does a lot of the day-to-day operations as the Technical Lead for Edubuntu.*
 

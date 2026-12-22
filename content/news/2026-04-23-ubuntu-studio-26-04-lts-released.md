@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce Ubuntu Studio 26.04 LTS,
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="Ubuntu Studio 26.04 LTS logo featuring a stylized raccoon illustration and the text 'Resolute Raccoon' on a dark background." decoding="async" fetchpriority="high" height="297" sizes="(max-width: 800px) 100vw, 800px" src="../../../assets/archive/banner-c9e7492589.jpg" srcset="../../../assets/archive/banner-c9e7492589.jpg 800w, ../../../assets/archive/banner-768x285-6eb93103ee.jpg 768w" width="800"/></figure>
+{{< image src="banner-c9e7492589.jpg" alt="Ubuntu Studio 26.04 LTS logo featuring a stylized raccoon illustration and the text 'Resolute Raccoon' on a dark background." align="center" >}}
 
 The Ubuntu Studio team is pleased to announce Ubuntu Studio 26.04 LTS, code-named “Resolute Raccoon.” This marks Ubuntu Studio’s 38th release.
 
@@ -41,7 +41,7 @@ Creators coming from different platforms get a familiar starting point and a fas
 
 The default layout for new installs was selected by community vote. For background on the design direction, see [Coming to 26.04 LTS: Three Layouts](/2025/12/coming-to-26-04-lts-three-layouts/).
 
-<figure class="aligncenter"><img alt="Screenshot of Ubuntu Studio desktop environments including Ubuntu Studio, Ubuntu Studio Classic, Ubuntu Studio Classic Dark, Ubuntu Studio Dark, Ubuntu Studio Dark macOS alike, and Ubuntu Studio macOS alike." decoding="async" height="138" sizes="(max-width: 1024px) 100vw, 1024px" src="../../../assets/archive/image-3-1024x138-5ffb4012a9.png" srcset="../../../assets/archive/image-3-1024x138-5ffb4012a9.png 1024w, ../../../assets/archive/image-3-768x104-c51a95ba26.png 768w" width="1024"/></figure>
+{{< image src="image-3-1024x138-5ffb4012a9.png" alt="Screenshot of Ubuntu Studio desktop environments including Ubuntu Studio, Ubuntu Studio Classic, Ubuntu Studio Classic Dark, Ubuntu Studio Dark, Ubuntu Studio Dark macOS alike, and Ubuntu Studio macOS alike." width=1024 align="center" >}}
 
 ### Installer and configuration tools modernized
 
@@ -77,7 +77,7 @@ Beyond the headline features, this release includes several practical improvemen
 
 ## New in 26.04 LTS
 
-<figure class="alignright"><img alt="A screenshot of the Pipewire Settings interface displaying options for Quantum (1024) and Sample Rate (48000), along with a latency measurement of 21.33 ms and a refresh button." decoding="async" height="517" loading="lazy" sizes="auto, (max-width: 465px) 100vw, 465px" src="../../../assets/archive/pwsettings-290710568f.png" srcset="../../../assets/archive/pwsettings-290710568f.png 465w" width="465"/></figure>
+{{< image src="pwsettings-290710568f.png" alt="A screenshot of the Pipewire Settings interface displaying options for Quantum (1024) and Sample Rate (48000), along with a latency measurement of 21.33 ms and a refresh button." align="right" >}}
 
 - Three selectable desktop layouts with community-voted default
 
@@ -97,7 +97,7 @@ Beyond the headline features, this release includes several practical improvemen
 
   - **[Plasma Window Title Applet](https://launchpad.net/ubuntu/+source/plasma-window-title-applet)** — A Plasma 6 panel applet that displays the active window title. Used in the macOS-like desktop layout to complete the global-menu experience.
 
-<figure class="alignright"><img alt="Screenshot of a document scanning software interface showing options like scan resolution, mode, and source. The main area indicates 'This document contains no pages yet' with a prompt to click the Scan button to add one." decoding="async" height="781" loading="lazy" sizes="auto, (max-width: 1024px) 100vw, 1024px" src="../../../assets/archive/image-6-9028c43a75.png" srcset="../../../assets/archive/image-6-9028c43a75.png 1180w" width="1024"/></figure>
+{{< image src="image-6-9028c43a75.png" alt="Screenshot of a document scanning software interface showing options like scan resolution, mode, and source. The main area indicates 'This document contains no pages yet' with a prompt to click the Scan button to add one." width=1024 align="right" >}}
 
 - Notable package changes:
 
@@ -111,7 +111,7 @@ Beyond the headline features, this release includes several practical improvemen
 
 ## Minimal Install: Your Studio, Your Way
 
-<figure class="alignright"><img alt="Installation options for Ubuntu Studio, featuring a laptop illustration with two options: 'Ubuntu Studio Desktop (minimized)' and 'Ubuntu Studio Desktop.'" decoding="async" height="768" loading="lazy" sizes="auto, (max-width: 1024px) 100vw, 1024px" src="../../../assets/archive/Screenshot_20260422_222938-8554bd7817.png" srcset="../../../assets/archive/Screenshot_20260422_222938-8554bd7817.png 1024w, ../../../assets/archive/Screenshot_20260422_222938-768x576-ed16df9eba.png 768w, ../../../assets/archive/Screenshot_20260422_222938-600x450-222fa2613f.png 600w, ../../../assets/archive/Screenshot_20260422_222938-400x300-717f374d30.png 400w, ../../../assets/archive/Screenshot_20260422_222938-200x150-4137f77298.png 200w" width="1024"/></figure>
+{{< image src="Screenshot_20260422_222938-8554bd7817.png" alt="Installation options for Ubuntu Studio, featuring a laptop illustration with two options: 'Ubuntu Studio Desktop (minimized)' and 'Ubuntu Studio Desktop.'" align="right" >}}
 
 One topic we often see in community discussions is package “bloat”: some users want everything preinstalled, while others prefer to start lean and add tools only as needed.
 

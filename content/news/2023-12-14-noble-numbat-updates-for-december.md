@@ -17,7 +17,7 @@ However, the live .iso image is now functioning.
 
 ---
 
-<figure class="alignright"><img alt="" height="197" loading="lazy" src="../../../assets/archive/studiotag-a00a2b631e.png" width="128"/></figure>
+{{< image src="studiotag-a00a2b631e.png" alt="" width=128 align="right" >}}
 
 Greetings to our community!
 

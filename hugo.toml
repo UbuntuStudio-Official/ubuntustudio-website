@@ -4,6 +4,15 @@ title = 'Ubuntu Studio'
 disableKinds = ['taxonomy', 'term']
 enableRobotsTXT = true
 
+# Folders for guides and release notes only sort the files, they are not pages.
+[[cascade]]
+  [cascade.build]
+    render = 'never'
+    list = 'never'
+  [cascade._target]
+    kind = 'section'
+    path = '{/guides,/release-notes}'
+
 [outputs]
   home = ['HTML', 'JSON']
 

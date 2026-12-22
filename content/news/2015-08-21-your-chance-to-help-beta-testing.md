@@ -6,7 +6,9 @@ summary: "If you would like to lend a hand to the volunteer project Ubuntu Studi
 draft: false
 ---
 
-<p><a href="../../../assets/archive/beta-testing-cof-eca0f1c990.png"><img alt="beta-testing-cof" class="alignright" height="256" loading="lazy" sizes="(max-width: 256px) 100vw, 256px" src="../../../assets/archive/beta-testing-cof-eca0f1c990.png" srcset="../../../assets/archive/beta-testing-cof-eca0f1c990.png 256w" width="256"/></a>If you would like to lend a hand to the volunteer project <a href="../../../">Ubuntu Studio</a>, this is the perfect time. It’s Beta testing time!</p>
+{{< image src="beta-testing-cof-eca0f1c990.png" alt="beta-testing-cof" width=256 align="right" >}}
+
+If you would like to lend a hand to the volunteer project [Ubuntu Studio](/), this is the perfect time. It’s Beta testing time!
 
 You’ll need to at least get yourself an account at [launchpad.net](http://launchpad.net), and subscribe to our [devel mail list](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-devel) in order to assist.
 

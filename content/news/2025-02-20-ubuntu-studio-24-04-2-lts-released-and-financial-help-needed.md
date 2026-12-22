@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="223" loading="lazy" src="../../../assets/archive/finalbanner-37cd954bb1.png" width="600"/></figure>
+{{< image src="finalbanner-37cd954bb1.png" alt="" width=600 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.04.2 LTS. This is a minor release which wraps-up the security and bug fixes into one .iso image, available for download now.
 

@@ -10,7 +10,7 @@ Search is static as well: Hugo generates `index.json` on every build and `/searc
 
 ## Folders
 
-- `content/` - Markdown pages, guides, release notes, and news (`content/news/`)
+- `content/` - Markdown pages, with guides in `content/guides/`, release notes in `content/release-notes/`, and news in `content/news/`
 - `data/` - YAML files for the home page, releases, apps list, and shared texts
 - `layouts/` - Hugo templates and shortcodes
 - `assets/` - CSS, JS, and screenshots

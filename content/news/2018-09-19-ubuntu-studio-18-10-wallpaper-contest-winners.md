@@ -6,7 +6,9 @@ summary: "We would like to thank everyone who participated in our wallpaper cont
 draft: false
 ---
 
-<p><img alt="Ubuntu Studio 18.10 Default" class="alignright" decoding="async" fetchpriority="high" height="264" src="../../../assets/archive/UbuntuStudio1810_main_small-71da0d27b0.jpg" width="469"/>We would like to thank everyone who participated in our wallpaper contest for Ubuntu Studio 18.10! With 487 votes, the top 5 submissions were chosen. The winners can be found at <a href="https://wiki.ubuntu.com/UbuntuStudio/Artwork/CosmicWallpaperWinners">this link</a>.</p>
+{{< image src="UbuntuStudio1810_main_small-71da0d27b0.jpg" alt="Ubuntu Studio 18.10 Default" width=469 align="right" >}}
+
+We would like to thank everyone who participated in our wallpaper contest for Ubuntu Studio 18.10! With 487 votes, the top 5 submissions were chosen. The winners can be found at [this link](https://wiki.ubuntu.com/UbuntuStudio/Artwork/CosmicWallpaperWinners).
 
 Additionally, we’d like to announce the new default wallpaper for 18.10, designed by Ubuntu Studio developer Eylul Dogruel, and is pictured to the right.
 

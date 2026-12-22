@@ -80,6 +80,78 @@ content:
         # Plain text editor: these pages use Hugo shortcodes, a visual editor could break them.
         type: code
 
+  - name: guides
+    label: Guides
+    type: collection
+    path: content/guides
+    subfolders: false
+    view:
+      fields: [title]
+      primary: title
+      sort: [title]
+      default:
+        sort: title
+        order: asc
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+      - name: url
+        label: Page URL
+        type: string
+        description: "Like /ubuntu-studio-for-musicians/"
+        required: true
+      - name: nav_active
+        label: Active Menu Item
+        type: select
+        options:
+          values: ["", "Features", "Help", "News", "Get Involved", "Search"]
+        default: "Features"
+      - name: summary
+        label: Page Summary (SEO)
+        type: string
+      - name: body
+        label: Content
+        # Plain text editor: these pages use Hugo shortcodes, a visual editor could break them.
+        type: code
+
+  - name: release-notes
+    label: Release Notes
+    type: collection
+    path: content/release-notes
+    subfolders: false
+    view:
+      fields: [title]
+      primary: title
+      sort: [title]
+      default:
+        sort: title
+        order: desc
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+      - name: url
+        label: Page URL
+        type: string
+        description: "Like /ubuntu-studio-27-04-release-notes/"
+        required: true
+      - name: nav_active
+        label: Active Menu Item
+        type: select
+        options:
+          values: ["", "Features", "Help", "News", "Get Involved", "Search"]
+        default: "Help"
+      - name: summary
+        label: Page Summary (SEO)
+        type: string
+      - name: body
+        label: Content
+        # Plain text editor: these pages use Hugo shortcodes, a visual editor could break them.
+        type: code
+
   - name: data
     label: Site Data
     type: group
@@ -435,9 +507,6 @@ content:
                     label: Website
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: image
                     label: Screenshot
                     type: image
@@ -446,8 +515,12 @@ content:
                     label: Picture description
                     type: string
                     required: true
+                  - name: benefit
+                    label: What you can do with it
+                    type: text
+                    description: "One or two short sentences in our own words"
                   - name: text
-                    label: Text
+                    label: Official description
                     type: text
                     description: "Can use Markdown"
                     required: true
@@ -463,9 +536,6 @@ content:
                     label: Name
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: text
                     label: Text
                     type: text
@@ -495,9 +565,6 @@ content:
                     label: Website
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: image
                     label: Screenshot
                     type: image
@@ -506,8 +573,12 @@ content:
                     label: Picture description
                     type: string
                     required: true
+                  - name: benefit
+                    label: What you can do with it
+                    type: text
+                    description: "One or two short sentences in our own words"
                   - name: text
-                    label: Text
+                    label: Official description
                     type: text
                     description: "Can use Markdown"
                     required: true
@@ -523,9 +594,6 @@ content:
                     label: Name
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: text
                     label: Text
                     type: text
@@ -555,9 +623,6 @@ content:
                     label: Website
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: image
                     label: Screenshot
                     type: image
@@ -566,8 +631,12 @@ content:
                     label: Picture description
                     type: string
                     required: true
+                  - name: benefit
+                    label: What you can do with it
+                    type: text
+                    description: "One or two short sentences in our own words"
                   - name: text
-                    label: Text
+                    label: Official description
                     type: text
                     description: "Can use Markdown"
                     required: true
@@ -583,9 +652,6 @@ content:
                     label: Name
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: text
                     label: Text
                     type: text
@@ -615,9 +681,6 @@ content:
                     label: Website
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: image
                     label: Screenshot
                     type: image
@@ -626,8 +689,12 @@ content:
                     label: Picture description
                     type: string
                     required: true
+                  - name: benefit
+                    label: What you can do with it
+                    type: text
+                    description: "One or two short sentences in our own words"
                   - name: text
-                    label: Text
+                    label: Official description
                     type: text
                     description: "Can use Markdown"
                     required: true
@@ -643,9 +710,6 @@ content:
                     label: Name
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: text
                     label: Text
                     type: text
@@ -675,9 +739,6 @@ content:
                     label: Website
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: image
                     label: Screenshot
                     type: image
@@ -686,8 +747,12 @@ content:
                     label: Picture description
                     type: string
                     required: true
+                  - name: benefit
+                    label: What you can do with it
+                    type: text
+                    description: "One or two short sentences in our own words"
                   - name: text
-                    label: Text
+                    label: Official description
                     type: text
                     description: "Can use Markdown"
                     required: true
@@ -703,9 +768,6 @@ content:
                     label: Name
                     type: string
                     required: true
-                  - name: kde
-                    label: KDE app
-                    type: boolean
                   - name: text
                     label: Text
                     type: text

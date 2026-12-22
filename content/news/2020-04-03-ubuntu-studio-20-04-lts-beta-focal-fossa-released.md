@@ -33,6 +33,6 @@ Additionally, the main Ubuntu release notes contain more generic issues: <https:
 
 ## Please Test!
 
-<figure class="alignright"><img alt="" height="137" loading="lazy" sizes="(max-width: 137px) 100vw, 137px" src="../../../assets/archive/beta-testing-cof-eca0f1c990.png" srcset="../../../assets/archive/beta-testing-cof-eca0f1c990.png 256w" width="137"/></figure>
+{{< image src="beta-testing-cof-eca0f1c990.png" alt="" width=137 align="right" >}}
 
 [Ubuntu Studio is participating in the Ubuntu Testing Week](/2020/03/ubuntu-studio-20-04-testing-week/) which starts with this release. If you have some time, we’d love for you to join us in testing. Testing begins…. NOW!

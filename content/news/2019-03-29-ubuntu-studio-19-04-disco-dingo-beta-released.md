@@ -38,4 +38,4 @@ To upgrade to Ubuntu Studio 19.04 Beta, follow these instructions:
 The Ubuntu Studio 19.04 Beta images can be downloaded at:  
 <http://cdimage.ubuntu.com/ubuntustudio/releases/disco/beta/>
 
-<figure><img alt="" height="1080" loading="lazy" src="../../../assets/archive/ubuntustudio_disco_dingo_1080-6ee8b0960c.jpg" width="1920"/><figcaption>Feel free to download this as a wallpaper! (1920×1080)<br/></figcaption></figure>
+{{< image src="ubuntustudio_disco_dingo_1080-6ee8b0960c.jpg" alt="" caption=`Feel free to download this as a wallpaper! (1920×1080)` >}}

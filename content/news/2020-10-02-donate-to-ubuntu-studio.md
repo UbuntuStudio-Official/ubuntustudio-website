@@ -6,7 +6,7 @@ summary: "Have you ever wanted to donate to your favorite multimedia-based opera
 draft: false
 ---
 
-<figure class="alignright"><img alt="" decoding="async" height="169" src="../../../assets/archive/logofixed-a6b28f7cae.png" width="169"/></figure>
+{{< image src="logofixed-a6b28f7cae.png" alt="" width=169 align="right" >}}
 
 Have you ever wanted to donate to your favorite multimedia-based operating system development, but haven’t been able to? Well, now you can!
 

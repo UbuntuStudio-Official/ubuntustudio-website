@@ -14,4 +14,4 @@ Our download links, merchandise stores, and donation links are unaffected by thi
 
 We thank you for your understanding.
 
-<figure class="aligncenter"><img alt="" decoding="async" height="219" src="../../../assets/archive/logofixed-a6b28f7cae.png" width="219"/></figure>
+{{< image src="logofixed-a6b28f7cae.png" alt="" width=219 align="center" >}}

@@ -7,7 +7,10 @@
 <div class="us-app-card">
 <div class="us-app-card-media">{{ partial "app-image.html" . }}</div>
 <div class="us-app-card-body">
-<h3>{{ if .kde }}🟦 {{ end }}<a href="{{ .url }}">{{ .name }}</a></h3>
+<h3><a href="{{ .url }}">{{ .name }}</a></h3>
+{{- with .benefit }}
+<p class="us-app-benefit">{{ $page.RenderString . }}</p>
+{{- end }}
 <p>{{ $page.RenderString .text }}</p>
 </div>
 </div>
@@ -18,7 +21,7 @@
 <strong>Also included in {{ $suite.title }}:</strong>
 <ul class="us-also-list">
 {{- range . }}
-<li><strong>{{ if .kde }}🟦 {{ end }}{{ .name }}:</strong> {{ $page.RenderString .text }}</li>
+<li><strong>{{ .name }}:</strong> {{ $page.RenderString .text }}</li>
 {{- end }}
 </ul>
 </div>

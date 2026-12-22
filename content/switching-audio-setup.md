@@ -54,7 +54,7 @@ With this in mind, we have developed a way to switch between two different setup
 
 To make this entire process easy, we have integrated this into the completely rewritten [Ubuntu Studio Installer](/ubuntu-studio-installer/). ***This part applies only to Ubuntu Studio Installer in 23.04. For Ubuntu Studio 23.10 and later, run [Ubuntu Studio Audio Configuration](/audio-configuration/).***
 
-<figure class="aligncenter"><img alt="" height="510" loading="lazy" src="../assets/archive/Screenshot_20230329_141453-64d8b40e6c.png" width="624"/></figure>
+{{< image src="Screenshot_20230329_141453-64d8b40e6c.png" alt="" width=624 align="center" >}}
 
 Simply check the checkbox next to `ubuntustudio-pulseaudio-config` and it will reconfigure your system to run in the traditional pulseaudio configuration, install `studio-controls`, and have your system configured the way Ubuntu Studio has been configured for audio in the past.
 
@@ -62,4 +62,4 @@ If you wish to go back to pipewire, the reverse is true. Simply check the checkb
 
 To find the new Ubuntu Studio Installer, look no further than the Ubuntu Studio Information menu.
 
-<figure class="aligncenter"><img alt="" height="564" loading="lazy" src="../assets/archive/Screenshot_20230329_142803-159c967799.png" width="685"/></figure>
+{{< image src="Screenshot_20230329_142803-159c967799.png" alt="" align="center" >}}

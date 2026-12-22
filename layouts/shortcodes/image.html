@@ -1,0 +1,12 @@
+{{- /*
+  {{< image src="file.png" alt="What is on the picture" >}}
+  Optional: width=600, align="left|right|center", link="https://...", caption=`Markdown text`,
+  inline=true to keep it inside a line of text.
+*/ -}}
+{{- $img := partial "picture.html" (dict "src" (.Get "src") "alt" (.Get "alt") "width" (.Get "width")) -}}
+{{- with .Get "link" }}{{ $img = printf `<a href="%s">%s</a>` (htmlEscape .) $img | safeHTML }}{{ end -}}
+{{- if .Get "inline" -}}
+{{ $img }}
+{{- else -}}
+<figure{{ with .Get "align" }} class="align{{ . }}"{{ end }}>{{ $img }}{{ with .Get "caption" }}<figcaption>{{ $.Page.RenderString . }}</figcaption>{{ end }}</figure>
+{{- end -}}

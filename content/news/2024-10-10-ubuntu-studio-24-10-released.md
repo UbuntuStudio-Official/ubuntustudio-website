@@ -6,13 +6,13 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="223" loading="lazy" src="../../../assets/archive/finalbanner-1102409553.png" width="600"/></figure>
+{{< image src="finalbanner-1102409553.png" alt="" width=600 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.10 code-named “Oracular Oriole”. This marks Ubuntu Studio’s 35th release. This release is a Regular release and as such, it is supported for 9 months, until July 2025.
 
 Since it’s just out, you may experience some issues, so you might want to wait a bit before upgrading. Please see the [release notes](/ubuntu-studio-24-10-release-notes/) for a more complete list of changes and known issues. Listed here are some of the major highlights.
 
-<figure class="aligncenter"><img alt="" height="425" loading="lazy" src="../../../assets/archive/UbuntuStudio24.10-44909521cf.png" width="755"/></figure>
+{{< image src="UbuntuStudio24.10-44909521cf.png" alt="" width=755 align="center" >}}
 
 You can download Ubuntu Studio 24.10 from our [download page](/download/).
 
@@ -38,7 +38,7 @@ Unfortunately, at least for the time being, we also had to get rid of the defaul
 
 ### Generic Kernel
 
-<figure class="alignright"><img alt="" height="268" loading="lazy" src="../../../assets/archive/Screenshot_20241009_123629-77c2204e50.png" width="526"/></figure>
+{{< image src="Screenshot_20241009_123629-77c2204e50.png" alt="" width=526 align="right" >}}
 
 The Generic Ubuntu Kernel is now [fully capable of low-latency workloads](https://discourse.ubuntu.com/t/fine-tuning-the-ubuntu-24-04-kernel-for-low-latency-throughput-and-power-efficiency/44834). As such, with this release, **we have switched from the LowLatency Kernel to the Generic Kernel** with the boot options to enable the low-latency configuration enabled by default.
 
@@ -50,7 +50,7 @@ Ubuntu Studio, in cooperation with Kubuntu, s**witched to Plasma 6 this cycle**.
 
 ### New Look
 
-<figure class="alignright"><img alt="" height="230" loading="lazy" src="../../../assets/archive/Screenshot_20241009_122047-7989f359c6.jpg" width="410"/></figure>
+{{< image src="Screenshot_20241009_122047-7989f359c6.jpg" alt="" width=410 align="right" >}}
 
 Ubuntu Studio had been using the same theming, “Materia” (except for the 22.04 LTS release which was a re-colored Breeze theme) since 19.04. However, Materia has gone dead upstream. To stay consistent, we found a fork called “Orchis” which seems to match closely and have switched to that.  
   
@@ -58,7 +58,7 @@ As you can see from the screenshot, it has more vivid colors, round corners, and
 
 ### PipeWire 1.2.4
 
-<figure class="alignright"><img alt="" height="70" loading="lazy" src="../../../assets/archive/Pipewire_logo.svg_-821a791c4d.png" width="324"/></figure>
+{{< image src="Pipewire_logo.svg_-821a791c4d.png" alt="" width=324 align="right" >}}
 
 This release contains **PipeWire 1.2**. With PipeWire 1.2, FireWire devices requiring FFADO are supported. *Do note that the Ubuntu Studio team does not have any FireWire devices and could not test this.*
 
@@ -72,7 +72,7 @@ Due to the maturity of PipeWire, the traditional PulseAudio/JACK setup, where JA
 
 ### Ardour 8.6
 
-<figure class="alignright"><img alt="" height="73" loading="lazy" src="../../../assets/archive/ardour-592d549db9.png" width="84"/></figure>
+{{< image src="ardour-592d549db9.png" alt="" width=84 align="right" >}}
 
 While this does not represent the latest release of Ardour, Ardour 8.6 is a great release. If you would like the latest release, we highly recommend [purchasing one-time or subscribing to Ardour](https://community.ardour.org/download?platform=linux&architecture=x86_64&type=compiled&paymentSelection=options) directly from the developers to help support this wonderful application.
 
@@ -86,7 +86,7 @@ Additionally as described above, Ubuntu Studio Audio Configuration has an option
 
 ## We’re back on Matrix
 
-<figure class="alignright"><img alt="" height="127" loading="lazy" src="../../../assets/archive/matrix-chat-5a11ea2d17.png" width="126"/></figure>
+{{< image src="matrix-chat-5a11ea2d17.png" alt="" width=126 align="right" >}}
 
 You’ll notice that the menu links to our support chat and on our website will now take you to a Matrix chat. This is due to the Ubuntu community carving its own space within the Matrix federation.
 

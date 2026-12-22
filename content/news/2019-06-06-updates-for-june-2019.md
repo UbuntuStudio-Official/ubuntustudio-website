@@ -14,7 +14,7 @@ A bug identified in which the ALSA-Jack MIDI bridge was not surviving a reboot w
 
 ## New Features Coming to Ubuntu Studio Controls
 
-<figure class="alignright"><img alt="" height="250" loading="lazy" src="../../../assets/archive/usc-78d3e52438.png" width="337"/></figure>
+{{< image src="usc-78d3e52438.png" alt="" width=337 align="right" >}}
 
 We have already done a lot of work to [Ubuntu Studio Controls](https://help.ubuntu.com/community/UbuntuStudio/UbuntuStudioControls) for 19.10, and as such we have several new features already landing:
 
@@ -27,7 +27,7 @@ These features are currently available in Eoan Ermine’s daily ISO images. Afte
 
 ## LSP-Plugins Coming to Ubuntu Studio 19.10
 
-<figure class="alignright"><img alt="" height="123" loading="lazy" src="../../../assets/archive/lspforblog-f09f5c418f.png" width="123"/></figure>
+{{< image src="lspforblog-f09f5c418f.png" alt="" width=123 align="right" >}}
 
 The [Linux Studio Plugins Projec](https://lsp-plug.in)t is a collection of 91 Ladspa, LV2, and VST audio plugins compatible with Carla, Ardour, and other DAWs. These plugins are to be included by default in Ubuntu Studio 19.10, and are **currently available in the Backports PPA for 18.04, 18.10, and 19.04.** If you feel as though Ubuntu Studio is lacking in audio plugins, this should no longer be the case.
 
