@@ -48,42 +48,46 @@ enableRobotsTXT = true
       cta = true
 
   [[menus.footer]]
-    name = 'Download'
-    url = 'download/'
+    name = 'Features'
+    url = 'tour/'
     weight = 10
   [[menus.footer]]
-    name = 'Getting Started'
-    url = 'getting-started/'
+    name = 'Help'
+    url = 'support/'
     weight = 20
   [[menus.footer]]
-    name = 'Audio Guide'
-    url = 'audio-configuration/'
+    name = 'News'
+    url = 'news/'
     weight = 30
   [[menus.footer]]
-    name = 'Help & Support'
-    url = 'support/'
+    name = 'Get Involved'
+    url = 'contribute/'
     weight = 40
   [[menus.footer]]
-    name = 'Contribute'
-    url = 'contribute/'
+    name = 'Download'
+    url = 'download/'
     weight = 50
-  [[menus.footer]]
-    name = '中文'
-    url = 'https://ubuntustudio.cn'
-    weight = 60
 
+  [[menus.social]]
+    name = 'Mailing List'
+    url = 'https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users'
+    weight = 10
   [[menus.social]]
     name = 'X'
     url = 'https://x.com/ubuntustudio'
-    weight = 10
+    weight = 20
   [[menus.social]]
     name = 'Mastodon'
     url = 'https://mastodon.art/@ubuntustudio'
-    weight = 20
+    weight = 30
   [[menus.social]]
     name = 'Bluesky'
     url = 'https://bsky.app/profile/ubuntustudio.org'
-    weight = 30
+    weight = 40
+  [[menus.social]]
+    name = 'RSS'
+    url = 'news/index.xml'
+    weight = 50
 
 [permalinks]
   [permalinks.page]
