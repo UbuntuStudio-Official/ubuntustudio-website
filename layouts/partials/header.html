@@ -12,7 +12,7 @@
 <div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1">
 <ul id="primary-menu">
 {{- range site.Menus.main }}
-<li class="nav-item{{ if .Params.cta }} nav-download{{ end }}"><a class="nav-link{{ if and (not .Params.cta) (eq $active .Name) }} is-active{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+<li class="nav-item{{ if .Params.cta }} nav-download{{ end }}{{ if eq .Name "Search" }} nav-search{{ end }}"><a class="nav-link{{ if and (not .Params.cta) (eq $active .Name) }} is-active{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a></li>
 {{- end }}
 </ul>
 </div>

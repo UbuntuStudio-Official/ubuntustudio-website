@@ -5,7 +5,7 @@
 <div class="container">
 <div class="us-v-hero-head">
 <div class="us-v-hero-top">
-<p class="us-v-eyebrow">{{ .eyebrow }}</p>
+{{- with .eyebrow }}<p class="us-v-eyebrow">{{ . }}</p>{{- end }}
 <h1>{{ partial "lines.html" .title }}</h1>
 <p class="us-v-hero-lead">
 {{ partial "lines.html" .text }}
@@ -31,7 +31,6 @@
 <div class="container">
 <div class="us-v-rule-header">
 <h2>{{ $home.news.title }}</h2>
-<p><a class="us-link-arrow" href="{{ "news/" | relURL }}">{{ $home.news.link }} &rsaquo;</a></p>
 </div>
 {{- $news := (where .Site.RegularPages "Section" "news").ByDate.Reverse }}
 <div class="us-news-split">
@@ -49,6 +48,7 @@
 {{- end }}
 </div>
 </div>
+<p class="us-news-more"><a class="us-link-arrow" href="{{ "news/" | relURL }}">{{ $home.news.link }} &rsaquo;</a></p>
 </div>
 </section>
 

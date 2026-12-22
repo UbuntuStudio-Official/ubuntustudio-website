@@ -190,7 +190,7 @@ hr {
     background: var(--us-dark);
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     padding: 0;
-    min-height: 56px;
+    min-height: 60px;
     display: flex;
     align-items: stretch;
 }
@@ -203,8 +203,9 @@ hr {
 #masthead .primary-navbar > .container {
     display: flex;
     align-items: stretch;
-    justify-content: space-between;
-    min-height: 56px;
+    justify-content: flex-start;
+    gap: 5rem;
+    min-height: 60px;
 }
 #masthead .navbar-brand {
     display: flex;
@@ -226,21 +227,27 @@ hr {
 #masthead .navbar-collapse {
     display: flex;
     align-items: center;
+    flex: 1 1 auto;
 }
 #primary-menu {
     display: flex;
     align-items: center;
+    justify-content: flex-end;
+    width: 100%;
     gap: 0.45rem;
     list-style: none;
     margin: 0;
     padding: 0;
 }
+#primary-menu .nav-search {
+    margin-left: 4.5rem;
+}
 #primary-menu .nav-link {
     display: block;
     color: rgba(255, 255, 255, 0.9);
-    font-size: 1rem;
+    font-size: 1.125rem;
     font-weight: 400;
-    padding: 0.48rem 0.82rem;
+    padding: 0.5rem 0.9rem;
     border-radius: 2px;
     text-decoration: none;
     white-space: nowrap;
@@ -279,7 +286,7 @@ hr {
     border-radius: 0;
     padding: 0 1rem;
     margin: 0 -24px 0 auto;
-    min-height: 56px;
+    min-height: 60px;
     color: #ffffff;
     font-size: 1rem;
     font-weight: 400;
@@ -301,6 +308,13 @@ hr {
 }
 
 @media (max-width: 991.98px) {
+    #masthead .primary-navbar > .container {
+        justify-content: space-between;
+        gap: 0;
+    }
+    #primary-menu .nav-search {
+        margin-left: 0;
+    }
     #masthead .navbar-toggler {
         display: inline-flex;
     }
@@ -444,17 +458,17 @@ hr {
 }
 .us-v-hero-head {
     display: grid;
-    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
-    gap: 3.5rem;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 2rem;
     align-items: center;
 }
 .us-v-hero-top {
-    max-width: 680px;
+    max-width: 580px;
 }
 .us-v-hero-art {
     position: relative;
     width: 100%;
-    max-width: 560px;
+    max-width: 760px;
     justify-self: end;
     filter: drop-shadow(0 20px 44px rgba(0, 0, 0, 0.42));
 }
@@ -480,18 +494,18 @@ hr {
 }
 .us-v-hero h1 {
     font-weight: 200;
-    font-size: clamp(2.85rem, 4.1vw, 3.95rem);
-    line-height: 1.08;
-    letter-spacing: -0.025em;
+    font-size: clamp(2.15rem, 3vw, 2.75rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
     color: #ffffff;
-    margin: 0 0 1.35rem;
+    margin: 0 0 2.15rem;
 }
 .us-v-hero-lead {
     font-size: var(--us-fs-lead);
-    line-height: 1.55;
+    line-height: 1.72;
     color: rgba(255, 255, 255, 0.86);
     max-width: 640px;
-    margin: 0 0 1.85rem;
+    margin: 0 0 3.25rem;
     font-weight: 400;
 }
 .us-v-hero-actions {
@@ -531,10 +545,10 @@ hr {
     margin-bottom: 2.75rem;
 }
 .us-v-rule-header h2 {
-    font-size: var(--us-fs-h2);
-    font-weight: 275;
-    line-height: 1.22;
-    letter-spacing: -0.015em;
+    font-size: clamp(2.15rem, 3vw, 2.75rem);
+    font-weight: 200;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
     margin: 0;
 }
 .us-v-rule-header p {
@@ -646,6 +660,18 @@ hr {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+.us-news-more {
+    margin: 1.5rem 0 0;
+    text-align: right;
+    font-size: var(--us-fs-card);
+}
+.us-news-more .us-link-arrow {
+    color: var(--us-text-muted);
+}
+.us-news-more .us-link-arrow:hover,
+.us-news-more .us-link-arrow:focus {
+    color: #ffffff;
 }
 .us-news-list-item {
     border-top: 1px solid var(--us-border);
@@ -1468,6 +1494,15 @@ hr {
     color: rgba(255, 255, 255, 0.85);
     margin-bottom: 0.35rem;
 }
+.footer-copyright a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.footer-copyright a:hover,
+.footer-copyright a:focus {
+    color: #ffffff;
+}
 
 /* Responsive */
 @media (max-width: 1199.98px) {
@@ -1492,6 +1527,9 @@ hr {
     .us-side-layout {
         grid-template-columns: 1fr;
         gap: 1.25rem;
+    }
+    .us-news-more {
+        text-align: left;
     }
     .us-side-nav {
         position: static;
