@@ -67,10 +67,6 @@ enableRobotsTXT = true
     name = 'Download'
     url = 'download/'
     weight = 50
-  [[menus.footer]]
-    name = '中文'
-    url = 'https://ubuntustudio.cn'
-    weight = 60
 
   [[menus.social]]
     name = 'Mailing List'

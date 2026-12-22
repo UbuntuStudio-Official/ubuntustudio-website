@@ -35,6 +35,7 @@ For questions about a specific creative program or KDE Plasma, these upstream co
 - [LMMS Forums](https://lmms.io/forum/)
 - [Scribus Wiki](https://wiki.scribus.net/canvas/Scribus)
 - [LinuxDAW](https://linuxdaw.org/) (third-party Linux audio plugins, not endorsed by Ubuntu Studio)
+- [Ubuntu Studio CN (中文)](https://ubuntustudio.cn/) - community-maintained Chinese wiki and guide (unofficial)
 {{< /links >}}
 
 {{< /tab >}}
