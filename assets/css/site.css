@@ -551,6 +551,12 @@ hr {
     gap: 2.75rem;
     align-items: stretch;
 }
+.us-news-lead-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
 .us-news-meta-row {
     display: flex;
     flex-wrap: wrap;
@@ -621,8 +627,7 @@ hr {
     font-size: var(--us-fs-body);
     line-height: 1.6;
     color: var(--us-text-muted);
-    margin: 0 0 1.25rem;
-    flex-grow: 1;
+    margin: 0 0 1.1rem;
 }
 .us-news-featured--wide {
     display: grid;
@@ -640,6 +645,7 @@ hr {
 .us-news-list {
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 }
 .us-news-list-item {
     border-top: 1px solid var(--us-border);

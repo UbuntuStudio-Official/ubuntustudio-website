@@ -35,11 +35,16 @@
 </div>
 {{- $news := (where .Site.RegularPages "Section" "news").ByDate.Reverse }}
 <div class="us-news-split">
+<div class="us-news-lead-col">
 {{- range first 1 $news }}
 {{- partial "news-card.html" (dict "page" . "variant" "featured" "heading" "h3") }}
 {{- end }}
+{{- range first 1 (after 1 $news) }}
+{{- partial "news-card.html" (dict "page" . "variant" "list" "heading" "h3") }}
+{{- end }}
+</div>
 <div class="us-news-list">
-{{- range first 3 (after 1 $news) }}
+{{- range first 3 (after 2 $news) }}
 {{- partial "news-card.html" (dict "page" . "variant" "list" "heading" "h3") }}
 {{- end }}
 </div>
