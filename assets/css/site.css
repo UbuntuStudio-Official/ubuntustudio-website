@@ -494,7 +494,7 @@ hr {
 }
 .us-v-hero h1 {
     font-weight: 200;
-    font-size: clamp(2.15rem, 3vw, 2.75rem);
+    font-size: clamp(2.25rem, 3.4vw, 3.375rem);
     line-height: 1.2;
     letter-spacing: -0.02em;
     color: #ffffff;
@@ -545,7 +545,7 @@ hr {
     margin-bottom: 2.75rem;
 }
 .us-v-rule-header h2 {
-    font-size: clamp(2.15rem, 3vw, 2.75rem);
+    font-size: clamp(2.25rem, 3.4vw, 3.375rem);
     font-weight: 200;
     line-height: 1.15;
     letter-spacing: -0.02em;
