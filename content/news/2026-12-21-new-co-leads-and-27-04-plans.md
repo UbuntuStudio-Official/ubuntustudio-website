@@ -3,6 +3,8 @@ title: "Ubuntu Studio: New Co-Leads and 27.04 Plans"
 date: 2026-12-21
 slug: new-co-leads-and-27-04-plans
 category: Announcement
+tags:
+  - help-wanted
 summary: >-
   Ubuntu Studio continues forward with a new co-lead team - Eylul Dogruel and
   Viktor Pashaiev - building on Erich Eickmeyer's 8 years of leadership. Ubuntu

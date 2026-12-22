@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{- $label := .Title | replaceRE "-" " " | title -}}
+<div class="site-content-header">
+<div class="container">
+<h1 class="page-title">News: {{ $label }}</h1>
+</div>
+</div>
+<div class="container site-content-body">
+{{- if .Pages }}
+<div class="us-news-archive-grid">
+{{- range .Pages.ByDate.Reverse }}
+{{- partial "news-card.html" (dict "page" . "variant" "archive" "heading" "h2") }}
+{{- end }}
+</div>
+{{- else }}
+<p>No posts tagged with {{ $label }} yet.</p>
+{{- end }}
+{{- partial "next-bar.html" (dict
+  "label" "Get Involved"
+  "title" "Want to help Ubuntu Studio?"
+  "text" "Say hello in Matrix or Ubuntu Discourse to connect with the team."
+  "heading" "h3"
+  "primary_label" "Get Involved" "primary_url" ("contribute/" | relURL)
+  "secondary_label" "All News" "secondary_url" ("news/" | relURL)) }}
+</div>
+{{ end }}

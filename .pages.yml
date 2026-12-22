@@ -37,6 +37,10 @@ content:
         type: select
         options:
           values: [Announcement, Release, Community, End of life]
+      - name: tags
+        label: Tags (optional, e.g. help-wanted)
+        type: string
+        list: true
       - name: summary
         label: Short Summary (shown on Home & News list)
         type: string
