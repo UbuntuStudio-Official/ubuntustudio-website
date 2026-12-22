@@ -1,0 +1,25 @@
+{{- /* App cards and the "Also included" list of one suite: {{< apps "audio" >}}, see data/apps.yaml. */ -}}
+{{- $suite := index site.Data.apps (.Get 0) -}}
+{{- if not $suite }}{{ errorf "apps: unknown suite %q: %s" (.Get 0) .Position }}{{ end -}}
+{{- $page := .Page -}}
+<div class="us-app-grid">
+{{- range $suite.apps }}
+<div class="us-app-card">
+<div class="us-app-card-media">{{ partial "app-image.html" . }}</div>
+<div class="us-app-card-body">
+<h3>{{ if .kde }}🟦 {{ end }}<a href="{{ .url }}">{{ .name }}</a></h3>
+<p>{{ $page.RenderString .text }}</p>
+</div>
+</div>
+{{- end }}
+</div>
+{{- with $suite.also }}
+<div class="us-also-box">
+<strong>Also included in {{ $suite.title }}:</strong>
+<ul class="us-also-list">
+{{- range . }}
+<li><strong>{{ if .kde }}🟦 {{ end }}{{ .name }}:</strong> {{ $page.RenderString .text }}</li>
+{{- end }}
+</ul>
+</div>
+{{- end }}

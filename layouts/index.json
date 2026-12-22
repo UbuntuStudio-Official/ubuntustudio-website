@@ -1,0 +1,7 @@
+[
+{{- $pages := where .Site.RegularPages "Params.search_exclude" "ne" true -}}
+{{- range $i, $p := $pages -}}
+{{- if $i }},{{ end -}}
+[{{ $p.Title | jsonify }},{{ $p.RelPermalink | jsonify }},{{ ($p.Plain | replaceRE "\\s+" " ") | jsonify }}]
+{{- end -}}
+]

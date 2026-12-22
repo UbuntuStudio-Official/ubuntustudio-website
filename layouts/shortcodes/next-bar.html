@@ -1,0 +1,8 @@
+{{- $actions := slice -}}
+{{- with .Get "primary_label" -}}
+  {{- $actions = $actions | append (dict "class" "us-btn-primary" "label" . "url" ($.Get "primary_url")) -}}
+{{- end -}}
+{{- with .Get "secondary_label" -}}
+  {{- $actions = $actions | append (dict "class" "us-btn-secondary" "label" . "url" ($.Get "secondary_url")) -}}
+{{- end -}}
+{{- partial "next-bar.html" (dict "label" (.Get "label") "title" (.Get "title") "text" (.Get "text") "heading" (.Get "heading" | default "h2") "actions" $actions) -}}

@@ -1,0 +1,6 @@
+{{- /* Image from static/assets/archive with its real size. "small" is an optional smaller copy for narrow screens. */ -}}
+{{- $dir := "assets/archive/" -}}
+{{- $full := imageConfig (printf "static/%s%s" $dir .src) -}}
+<img alt="{{ .alt }}" decoding="async" src="{{ printf "%s%s" $dir .src | relURL }}" width="{{ $full.Width }}" height="{{ $full.Height }}"
+{{- with .small }}{{ $s := imageConfig (printf "static/%s%s" $dir .) }} sizes="(max-width: {{ $full.Width }}px) 100vw, {{ $full.Width }}px" srcset="{{ printf "%s%s" $dir $.src | relURL }} {{ $full.Width }}w, {{ printf "%s%s" $dir . | relURL }} {{ $s.Width }}w"{{ end }}/>
+{{- /**/ -}}

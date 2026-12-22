@@ -1,0 +1,41 @@
+# Single source for release versions, support dates and ISO links.
+# Edit this file on release day; Download, Help, guides and the home page follow it.
+# ISO, torrent and checksum URLs are built from "codename" and "version".
+
+lts:
+  version: "26.04.1"
+  series: "26.04"
+  lts: true
+  name: Resolute Raccoon
+  codename: resolute
+  supported_until: April 2029
+  support_length: 3 years
+  notes: ubuntu-studio-26-04-lts-release-notes/
+
+interim:
+  version: "26.10"
+  series: "26.10"
+  lts: false
+  name: Stonking Stingray
+  codename: stonking
+  supported_until: July 2027
+  support_length: 9 months
+  notes: ubuntu-studio-26-10-release-notes/
+
+previous_lts:
+  version: "24.04"
+  series: "24.04"
+  lts: true
+  name: Noble Numbat
+  codename: noble
+  supported_until: April 2027
+  support_length: 3 years
+  notes: ubuntu-studio-24-04-lts-release-notes/
+
+# Release in development, used in "Test ... ISOs" texts.
+dev:
+  version: "27.04"
+
+# Newest release that no longer gets updates.
+end_of_life:
+  version: "25.10"

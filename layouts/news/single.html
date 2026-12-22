@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="site-content-header">
+<div class="container">
+<h1 class="page-title">{{ .Title }}</h1>
+<p class="us-post-header-date">Published on {{ .Date.Format "January 2, 2006" }}</p>
+</div>
+</div>
+<div class="container site-content-body">
+<article class="post">
+<div class="entry-content">
+{{ .Content }}
+{{- $f := site.Data.site.news_footer -}}
+{{- partial "next-bar.html" (dict
+  "label" $f.label
+  "title" (partial "fill.html" $f.title)
+  "text" (partial "fill.html" $f.text)
+  "heading" "h2"
+  "actions" (slice
+    (dict "class" "us-btn-primary" "label" "Get Involved" "url" "contribute/")
+    (dict "class" "us-btn-secondary" "label" "All News" "url" "news/")
+  )
+) }}
+</div>
+</article>
+</div>
+{{ end }}

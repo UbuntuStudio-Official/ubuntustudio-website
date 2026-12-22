@@ -1,0 +1,4 @@
+{{- /* Text from a data file: fills {dev} and {lts}, a new line in the form becomes a new line on the page. */ -}}
+{{- $text := partial "fill.html" . | strings.TrimSpace | htmlEscape -}}
+{{- $html := replaceRE `\s*\n\s*` "<br/>" $text | safeHTML -}}
+{{- return $html -}}

@@ -1,0 +1,91 @@
+baseURL = 'https://ubuntustudio-official.github.io/ubuntustudio-website-new/'
+languageCode = 'en-us'
+title = 'Ubuntu Studio'
+disableKinds = ['taxonomy', 'term']
+enableRobotsTXT = true
+
+[outputs]
+  home = ['HTML', 'JSON']
+
+[params]
+  noindex = true
+
+[menus]
+  [[menus.main]]
+    name = 'Features'
+    url = 'tour/'
+    weight = 10
+  [[menus.main]]
+    name = 'Help'
+    url = 'support/'
+    weight = 20
+  [[menus.main]]
+    name = 'News'
+    url = 'news/'
+    weight = 30
+  [[menus.main]]
+    name = 'Get Involved'
+    url = 'contribute/'
+    weight = 40
+  [[menus.main]]
+    name = 'Search'
+    url = 'search/'
+    weight = 50
+  [[menus.main]]
+    name = 'Download'
+    url = 'download/'
+    weight = 60
+    [menus.main.params]
+      cta = true
+
+  [[menus.footer]]
+    name = 'Download'
+    url = 'download/'
+    weight = 10
+  [[menus.footer]]
+    name = 'Getting Started'
+    url = 'getting-started/'
+    weight = 20
+  [[menus.footer]]
+    name = 'Audio Guide'
+    url = 'audio-configuration/'
+    weight = 30
+  [[menus.footer]]
+    name = 'Help & Support'
+    url = 'support/'
+    weight = 40
+  [[menus.footer]]
+    name = 'Contribute'
+    url = 'contribute/'
+    weight = 50
+  [[menus.footer]]
+    name = '中文'
+    url = 'https://ubuntustudio.cn'
+    weight = 60
+
+  [[menus.social]]
+    name = 'X'
+    url = 'https://x.com/ubuntustudio'
+    weight = 10
+  [[menus.social]]
+    name = 'Mastodon'
+    url = 'https://mastodon.art/@ubuntustudio'
+    weight = 20
+  [[menus.social]]
+    name = 'Bluesky'
+    url = 'https://bsky.app/profile/ubuntustudio.org'
+    weight = 30
+
+[permalinks]
+  [permalinks.page]
+    news = '/:year/:month/:slug/'
+
+[markup]
+  [markup.highlight]
+    codeFences = false
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      typographer = false
+      linkify = false
+    [markup.goldmark.renderer]
+      unsafe = true

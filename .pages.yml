@@ -1,0 +1,753 @@
+media:
+  input: assets/screenshots
+  output: /screenshots
+
+settings:
+  content:
+    # Keep front matter keys that have no field in the forms below.
+    merge: true
+
+content:
+  - name: news
+    label: News
+    type: collection
+    path: content/news
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Publish Date
+        type: date
+        required: true
+      - name: slug
+        label: URL Slug (optional)
+        type: string
+      - name: category
+        label: Category (optional)
+        type: select
+        options:
+          values: [Announcement, Release, Community, End of life]
+      - name: summary
+        label: Short Summary (shown on Home & News list)
+        type: string
+        required: true
+      - name: draft
+        label: Draft (hide from live site)
+        type: boolean
+        default: false
+      - name: body
+        label: Post Body
+        # Plain text editor: the visual one drops picture size and alignment on save.
+        type: code
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: content
+    subfolders: false
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+      - name: url
+        label: Page URL
+        type: string
+        required: true
+      - name: nav_active
+        label: Active Menu Item
+        type: select
+        options:
+          values: ["", "Features", "Help", "News", "Get Involved", "Search"]
+      - name: summary
+        label: Page Summary (SEO)
+        type: string
+      - name: body
+        label: Content
+        # Plain text editor: these pages use Hugo shortcodes, a visual editor could break them.
+        type: code
+
+  - name: data
+    label: Site Data
+    type: group
+    items:
+      - name: releases
+        label: Releases
+        type: file
+        path: data/releases.yaml
+        fields:
+          - name: lts
+            label: Current LTS
+            type: object
+            fields:
+              - name: version
+                label: Version
+                type: string
+                description: "Full version, used in ISO links, like 26.04.1"
+                required: true
+              - name: series
+                label: Series
+                type: string
+                description: "Version without the point release, like 26.04"
+                required: true
+              - name: lts
+                label: LTS release
+                type: boolean
+              - name: name
+                label: Release name
+                type: string
+                description: "Like Resolute Raccoon"
+                required: true
+              - name: codename
+                label: Codename in ISO links
+                type: string
+                description: "Like resolute"
+                required: true
+              - name: supported_until
+                label: Supported until
+                type: string
+                description: "Like April 2029"
+                required: true
+              - name: support_length
+                label: Support length
+                type: string
+                description: "Like 3 years"
+                required: true
+              - name: notes
+                label: Release notes page
+                type: string
+                description: "Like ubuntu-studio-26-04-lts-release-notes/"
+                required: true
+          - name: interim
+            label: Interim release
+            type: object
+            fields:
+              - name: version
+                label: Version
+                type: string
+                description: "Full version, used in ISO links, like 26.04.1"
+                required: true
+              - name: series
+                label: Series
+                type: string
+                description: "Version without the point release, like 26.04"
+                required: true
+              - name: lts
+                label: LTS release
+                type: boolean
+              - name: name
+                label: Release name
+                type: string
+                description: "Like Resolute Raccoon"
+                required: true
+              - name: codename
+                label: Codename in ISO links
+                type: string
+                description: "Like resolute"
+                required: true
+              - name: supported_until
+                label: Supported until
+                type: string
+                description: "Like April 2029"
+                required: true
+              - name: support_length
+                label: Support length
+                type: string
+                description: "Like 3 years"
+                required: true
+              - name: notes
+                label: Release notes page
+                type: string
+                description: "Like ubuntu-studio-26-04-lts-release-notes/"
+                required: true
+          - name: previous_lts
+            label: Previous LTS
+            type: object
+            fields:
+              - name: version
+                label: Version
+                type: string
+                description: "Full version, used in ISO links, like 26.04.1"
+                required: true
+              - name: series
+                label: Series
+                type: string
+                description: "Version without the point release, like 26.04"
+                required: true
+              - name: lts
+                label: LTS release
+                type: boolean
+              - name: name
+                label: Release name
+                type: string
+                description: "Like Resolute Raccoon"
+                required: true
+              - name: codename
+                label: Codename in ISO links
+                type: string
+                description: "Like resolute"
+                required: true
+              - name: supported_until
+                label: Supported until
+                type: string
+                description: "Like April 2029"
+                required: true
+              - name: support_length
+                label: Support length
+                type: string
+                description: "Like 3 years"
+                required: true
+              - name: notes
+                label: Release notes page
+                type: string
+                description: "Like ubuntu-studio-26-04-lts-release-notes/"
+                required: true
+          - name: dev
+            label: In development
+            type: object
+            fields:
+              - name: version
+                label: Version
+                type: string
+                required: true
+          - name: end_of_life
+            label: Newest end-of-life release
+            type: object
+            fields:
+              - name: version
+                label: Version
+                type: string
+                required: true
+
+      - name: home
+        label: Home Page
+        type: file
+        path: data/home.yaml
+        fields:
+          - name: hero
+            label: Top banner
+            type: object
+            fields:
+              - name: eyebrow
+                label: Small text above the title
+                type: string
+              - name: title
+                label: Title
+                type: text
+                description: "Each line starts on a new line on the page"
+                required: true
+              - name: text
+                label: Text
+                type: text
+              - name: button
+                label: Button text
+                type: string
+              - name: button_url
+                label: Button address
+                type: string
+                description: "Page address without the first slash, like download/, or a full https:// link"
+              - name: link
+                label: Link text
+                type: string
+              - name: link_url
+                label: Link address
+                type: string
+                description: "Page address without the first slash, like download/, or a full https:// link"
+              - name: image
+                label: Picture
+                type: image
+              - name: alt
+                label: Picture description
+                type: string
+                description: "{dev} becomes the version in development, {lts} the current LTS"
+          - name: news
+            label: Latest news
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: link
+                label: Link text
+                type: string
+          - name: suites
+            label: Creative suites
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: items
+                label: Suites
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: subtitle
+                    label: Subtitle
+                    type: string
+                  - name: description
+                    label: Description
+                    type: text
+                  - name: link_label
+                    label: Link text
+                    type: string
+                  - name: link_url
+                    label: Link address
+                    type: string
+                    description: "Page address without the first slash, like download/, or a full https:// link"
+                  - name: guides
+                    label: Guides
+                    type: object
+                    list:
+                      collapsible:
+                        collapsed: true
+                        summary: '{label}'
+                    fields:
+                      - name: label
+                        label: Text
+                        type: string
+                        required: true
+                      - name: url
+                        label: Address
+                        type: string
+                        description: "Page address without the first slash, like download/, or a full https:// link"
+                        required: true
+          - name: compare
+            label: Coming from Windows or macOS
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: link
+                label: Link text
+                type: string
+              - name: items
+                label: Table rows
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{legacy}'
+                fields:
+                  - name: legacy
+                    label: If you use
+                    type: string
+                    required: true
+                  - name: app
+                    label: In Ubuntu Studio
+                    type: string
+                    required: true
+                  - name: url
+                    label: Link address (optional)
+                    type: string
+                    description: "Page address without the first slash, like download/, or a full https:// link"
+                  - name: covers
+                    label: What it covers
+                    type: text
+          - name: community
+            label: Community
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: items
+                label: Cards
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{title}'
+                fields:
+                  - name: title
+                    label: Title
+                    type: string
+                    description: "{dev} becomes the version in development, {lts} the current LTS"
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "{dev} becomes the version in development, {lts} the current LTS"
+                  - name: link
+                    label: Link text
+                    type: string
+                  - name: url
+                    label: Link address
+                    type: string
+                    description: "Page address without the first slash, like download/, or a full https:// link"
+
+      - name: apps
+        label: Apps on Features
+        type: file
+        path: data/apps.yaml
+        fields:
+          - name: audio
+            label: Audio
+            type: object
+            fields:
+              - name: title
+                label: Name
+                type: string
+                required: true
+              - name: apps
+                label: Cards with a picture
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: url
+                    label: Website
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: image
+                    label: Screenshot
+                    type: image
+                    required: true
+                  - name: alt
+                    label: Picture description
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+              - name: also
+                label: Also included
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+          - name: graphics
+            label: Graphics
+            type: object
+            fields:
+              - name: title
+                label: Name
+                type: string
+                required: true
+              - name: apps
+                label: Cards with a picture
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: url
+                    label: Website
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: image
+                    label: Screenshot
+                    type: image
+                    required: true
+                  - name: alt
+                    label: Picture description
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+              - name: also
+                label: Also included
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+          - name: video
+            label: Video
+            type: object
+            fields:
+              - name: title
+                label: Name
+                type: string
+                required: true
+              - name: apps
+                label: Cards with a picture
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: url
+                    label: Website
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: image
+                    label: Screenshot
+                    type: image
+                    required: true
+                  - name: alt
+                    label: Picture description
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+              - name: also
+                label: Also included
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+          - name: photography
+            label: Photography
+            type: object
+            fields:
+              - name: title
+                label: Name
+                type: string
+                required: true
+              - name: apps
+                label: Cards with a picture
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: url
+                    label: Website
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: image
+                    label: Screenshot
+                    type: image
+                    required: true
+                  - name: alt
+                    label: Picture description
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+              - name: also
+                label: Also included
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+          - name: publishing
+            label: Publishing
+            type: object
+            fields:
+              - name: title
+                label: Name
+                type: string
+                required: true
+              - name: apps
+                label: Cards with a picture
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: url
+                    label: Website
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: image
+                    label: Screenshot
+                    type: image
+                    required: true
+                  - name: alt
+                    label: Picture description
+                    type: string
+                    required: true
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+              - name: also
+                label: Also included
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: '{name}'
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                    required: true
+                  - name: kde
+                    label: KDE app
+                    type: boolean
+                  - name: text
+                    label: Text
+                    type: text
+                    description: "Can use Markdown"
+                    required: true
+
+      - name: site
+        label: Common Texts
+        type: file
+        path: data/site.yaml
+        fields:
+          - name: tagline
+            label: Site description
+            type: string
+            description: "Shown in search results and in the browser tab of the home page"
+          - name: news_footer
+            label: Box under every news post
+            type: object
+            fields:
+              - name: label
+                label: Small label
+                type: string
+              - name: title
+                label: Title
+                type: string
+                description: "{dev} becomes the version in development, {lts} the current LTS"
+              - name: text
+                label: Text
+                type: text
+          - name: not_found
+            label: Page not found (404)
+            type: object
+            fields:
+              - name: title
+                label: Title
+                type: string
+              - name: text
+                label: Text
+                type: text
+              - name: box_title
+                label: Box title
+                type: string
+              - name: box_text
+                label: Box text
+                type: text

@@ -1,0 +1,4 @@
+{{- /* {{< button "Label" "download/" >}} */ -}}
+{{- $url := .Get 1 -}}
+<a class="us-dl-primary-btn" href="{{ if hasPrefix $url "http" }}{{ $url }}{{ else }}{{ $url | relURL }}{{ end }}">{{ .Get 0 }}</a>
+{{- /**/ -}}

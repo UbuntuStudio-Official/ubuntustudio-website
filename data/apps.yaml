@@ -1,0 +1,190 @@
+audio:
+  title: Audio
+  apps:
+    - name: Ardour
+      url: https://ardour.org/
+      image: /screenshots/ardour_upstream.png
+      alt: Ardour digital audio workstation
+      text: Ardour is a multi-channel digital audio workstation, allowing you to record, edit, mix and master audio and MIDI projects.
+    - name: Carla
+      url: https://kx.studio/Applications:Carla
+      image: /screenshots/carla_upstream.png
+      alt: Carla audio plugin host and patchbay
+      text: Carla is a fully-featured audio plugin host, with support for many audio drivers and plugin formats.
+    - name: Audacity
+      url: https://www.audacityteam.org/
+      image: /screenshots/audacity_upstream.png
+      alt: Audacity waveform audio editor
+      text: Audacity is the world’s most popular audio editing and recording app.
+    - name: LMMS
+      url: https://lmms.io/
+      image: /screenshots/lmms_upstream.png
+      alt: LMMS beatmaker and electronic music DAW
+      text: LMMS is a free, open source music production application for creating melodies and beats, synthesizing and mixing sounds, and arranging samples.
+  also:
+    - name: Mixxx
+      text: live DJ mixing and MIDI controller suite
+    - name: MuseScore
+      text: sheet music notation and composition
+    - name: Guitarix & Rakarrack
+      text: virtual guitar amplifiers and pedalboard effects
+    - name: Qtractor
+      text: lightweight MIDI and audio DAW
+    - name: Hydrogen
+      text: pattern-based drum machine with acoustic & electronic kits
+    - name: BespokeSynth & Yoshimi
+      text: modular and polyphonic synthesizers
+    - name: Patchance, Helvum & RaySession
+      text: PipeWire/JACK patchbays and session manager
+    - name: Sonic Pi, SuperCollider, Pure Data, Csound
+      text: live coding & audio synthesis
+    - name: Kid3 & KMetronome
+      kde: true
+      text: bulk audio tag editor and MIDI metronome
+    - name: QjackCtl, JACK Mixer, Meterbridge
+      text: JACK controls, mixer, and level meters
+    - name: JackTrip & IDJC
+      text: low-latency network jamming and internet radio console
+    - name: SooperLooper & Freewheeling
+      text: live looping instruments
+    - name: DrumGizmo, Polyphone, QSynth, VMPK
+      text: drum sampler, SoundFont editor, virtual MIDI keyboard
+    - name: SynthV1, SamplV1, DrumkV1, PadthV1, WhySynth, DIN
+      text: studio synthesizers & samplers
+    - name: FMIT, GxTuner, JNoise, GMIDIMonitor
+      text: instrument tuners, test noise & MIDI monitor
+    - name: 200+ audio plugins
+      text: LSP, Calf, Zam, Dragonfly Reverb via `ubuntustudio-audio-plugins`
+graphics:
+  title: Graphics
+  apps:
+    - name: Krita
+      url: https://krita.org
+      kde: true
+      image: /screenshots/krita_upstream.png
+      alt: Krita digital painting workspace
+      text: Krita is a professional free and open source painting program made by artists for concept art, illustrations, comics, and 2D animation.
+    - name: Blender
+      url: https://www.blender.org/
+      image: /screenshots/blender_upstream.png
+      alt: Blender 3D creation suite
+      text: Blender is the free and open source 3D creation suite, supporting modeling, rigging, animation, simulation, rendering, compositing, and motion tracking.
+    - name: Inkscape
+      url: https://inkscape.org/
+      image: /screenshots/inkscape_upstream.png
+      alt: Inkscape vector graphics editor
+      text: A free and open source vector graphics editor for illustrators, designers, and anyone creating scalable SVG artwork.
+    - name: GIMP
+      url: https://www.gimp.org/
+      image: /screenshots/gimp_upstream.png
+      alt: GIMP image editor
+      text: High-end image creation and manipulation for photo retouching, image composition, and image authoring.
+  also:
+    - name: MyPaint
+      text: distraction-free canvas for freehand digital painting
+    - name: Pencil2D
+      text: lightweight hand-drawn 2D animation
+    - name: Synfig Studio
+      text: vector-based 2D animation and tweening
+    - name: PikoPixel
+      text: dedicated pixel-art editor with layers and grid tools
+    - name: Skanpage
+      kde: true
+      text: multi-page document and artwork scanner
+    - name: KColorChooser
+      kde: true
+      text: screen color picker and palette utility
+video:
+  title: Video
+  apps:
+    - name: Kdenlive
+      url: https://kdenlive.org
+      kde: true
+      image: /screenshots/kdenlive_upstream.png
+      alt: Kdenlive multi-track video editor
+      text: Kdenlive is a free and open source video editing application with multi-track editing and support for almost any audio and video format.
+    - name: OBS Studio
+      url: https://obsproject.com
+      image: /screenshots/obs_upstream.png
+      alt: OBS Studio live streaming and recording
+      text: Free and open source software for video capturing, recording, and live streaming.
+  also:
+    - name: Blender
+      text: 3D animation, motion graphics, and VFX compositing
+    - name: QPrompt
+      text: teleprompter for YouTube, talks, and studio shoots
+    - name: QLC+
+      text: DMX stage and studio lighting controller
+    - name: OpenLP
+      text: live presentation and lyrics projection for stages & churches
+    - name: Subtitle Editor
+      text: create and sync video subtitles
+    - name: FFmpeg
+      text: command-line transcoding, muxing, and streaming toolkit
+    - name: K3b & DeVeDe
+      kde: true
+      text: CD, DVD, and Blu-ray authoring and disc creation
+    - name: Synfig Studio
+      text: 2D vector animation for video overlays
+    - name: xjadeo
+      text: JACK-synced video monitor for film scoring
+photography:
+  title: Photography
+  apps:
+    - name: Darktable
+      url: https://www.darktable.org/
+      image: /screenshots/darktable_upstream.png
+      alt: Darktable RAW photo developer
+      text: darktable manages your camera raw files and images in a database, lets you view them through lighttable mode and develop and enhance them in darkroom mode.
+    - name: digiKam
+      url: https://digikam.org
+      kde: true
+      image: /screenshots/digikam_upstream.png
+      alt: digiKam photo management suite
+      text: digiKam is an advanced open source digital photo management application for importing, organizing, editing, and sharing photos.
+  also:
+    - name: GIMP
+      text: pixel-level photo retouching and compositing
+    - name: Hugin
+      text: panorama photo stitcher and HDR alignment
+    - name: Rapid Photo Downloader
+      text: fast batch import from cameras and memory cards
+    - name: Entangle
+      text: tethered shooting and live camera control over USB
+    - name: DisplayCAL & ArgyllCMS
+      text: display color profiling and monitor calibration
+    - name: PhotoCollage
+      text: quick print-ready photo collages
+    - name: PicPlanner
+      text: sun, moon, and Milky Way photography planner
+publishing:
+  title: Publishing
+  apps:
+    - name: LibreOffice Writer
+      url: https://www.libreoffice.org/
+      image: /screenshots/libreoffice_upstream.png
+      alt: LibreOffice Writer word processor
+      text: LibreOffice is a powerful office suite with Writer for documents and manuscripts, clean PDF export, and MS Office compatibility.
+    - name: Scribus
+      url: https://www.scribus.net/canvas/Scribus
+      image: /screenshots/scribus_upstream.png
+      alt: Scribus desktop publishing layout
+      text: Scribus is an open source page layout program which produces commercial-grade output in PDF and PostScript.
+  also:
+    - name: Calibre
+      text: e-book manager, editor, and converter for EPUB, Kindle, and tablets
+    - name: FontForge
+      text: open-source font editor and typeface designer
+    - name: Font Manager
+      text: organize, preview, and compare installed font families
+    - name: PDF Arranger
+      text: merge, split, crop, and reorder PDF document pages
+    - name: gImageReader & Tesseract OCR
+      text: extract editable text from scanned pages
+    - name: Plume Creator
+      text: structured writing workspace for novels and long manuscripts
+    - name: MuseScore
+      text: sheet music typesetting and PDF export
+    - name: Skanpage & GIMP
+      kde: true
+      text: document scanning and image prep for print

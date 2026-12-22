@@ -1,0 +1,21 @@
+{{- $active := .Params.nav_active | default "" -}}
+{{- if eq .Section "news" }}{{ $active = "News" }}{{ end -}}
+<header class="site-header" id="masthead">
+<nav class="primary-navbar" aria-label="Main navigation">
+<div class="container">
+<div class="navbar-brand">
+<a class="custom-logo-link" href="{{ "" | relURL }}" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="{{ "assets/archive/Logo2022-8a6136f290.png" | relURL }}" width="281"/></a>
+</div>
+<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" type="button">
+<span class="us-menu-label">Menu</span>
+</button>
+<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1">
+<ul id="primary-menu">
+{{- range site.Menus.main }}
+<li class="nav-item{{ if .Params.cta }} nav-download{{ end }}"><a class="nav-link{{ if and (not .Params.cta) (eq $active .Name) }} is-active{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+{{- end }}
+</ul>
+</div>
+</div>
+</nav>
+</header>

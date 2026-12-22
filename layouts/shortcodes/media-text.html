@@ -1,0 +1,8 @@
+{{- /* Picture next to Markdown text: src, alt, small (optional smaller copy), side="right" to put the picture on the right. */ -}}
+{{- $right := eq (.Get "side") "right" -}}
+{{- $text := .Page.RenderString (dict "display" "block") (trim .Inner "\n ") -}}
+<div class="wp-block-media-text">
+{{- if $right }}<div>{{ $text }}</div>{{ end -}}
+<figure>{{ partial "archive-image.html" (dict "src" (.Get "src") "alt" (.Get "alt") "small" (.Get "small")) }}</figure>
+{{- if not $right }}<div>{{ $text }}</div>{{ end -}}
+</div>

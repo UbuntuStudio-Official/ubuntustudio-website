@@ -1,0 +1,11 @@
+{{- /* Usage: {{< release "lts" "label" >}}. "label" is the version plus "LTS", "series_label" the same without the point release. */ -}}
+{{- $key := .Get 0 -}}
+{{- $field := .Get 1 | default "version" -}}
+{{- $r := index site.Data.releases $key -}}
+{{- if not $r }}{{ errorf "release: unknown release %q: %s" $key .Position }}{{ end -}}
+{{- $suffix := cond (eq $r.lts true) " LTS" "" -}}
+{{- if eq $field "label" -}}{{ $r.version }}{{ $suffix }}
+{{- else if eq $field "series_label" -}}{{ $r.series }}{{ $suffix }}
+{{- else -}}
+{{- with index $r $field }}{{ . }}{{ else }}{{ errorf "release: no field %q in %q: %s" $field $key $.Position }}{{ end -}}
+{{- end -}}

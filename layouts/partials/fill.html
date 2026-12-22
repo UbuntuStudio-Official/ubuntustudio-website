@@ -1,0 +1,2 @@
+{{- /* Replaces {dev} with the version in development and {lts} with the current LTS. */ -}}
+{{- return replace (replace . "{dev}" site.Data.releases.dev.version) "{lts}" site.Data.releases.lts.version -}}

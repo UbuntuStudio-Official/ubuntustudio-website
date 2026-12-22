@@ -1,0 +1,13 @@
+{{- $isH3 := eq (.heading | default "h2") "h3" -}}
+<div class="us-next-bar">
+<div>
+<span class="us-next-bar-label">{{ .label }}</span>
+{{- if $isH3 }}<h3>{{ .title }}</h3>{{ else }}<h2>{{ .title }}</h2>{{ end }}
+<p>{{ .text }}</p>
+</div>
+<div class="us-next-bar-actions">
+{{- range .actions }}
+<a class="{{ .class }}" href="{{ if hasPrefix .url "http" }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}">{{ .label }}</a>
+{{- end }}
+</div>
+</div>

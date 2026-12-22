@@ -1,0 +1,13 @@
+{{- /* Side navigation with panels: {{< tabs label="Help sections" title="Help Topics" >}}{{< tab ... >}}...{{< /tab >}}{{< /tabs >}} */ -}}
+{{- $inner := .Inner -}}
+<div class="us-side-layout">
+<nav aria-label="{{ .Get "label" }}" class="us-side-nav" role="tablist">
+<div class="us-side-nav-heading">{{ .Get "title" }}</div>
+{{- range $i, $t := .Store.Get "tabs" }}
+<a aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"{{ if eq $i 0 }} class="is-active"{{ end }} id="tab-{{ $t.id }}" aria-controls="{{ $t.id }}" data-tab="{{ $t.id }}" href="#{{ $t.id }}" role="tab"><strong>{{ $t.title }}</strong><span>{{ $t.subtitle }}</span></a>
+{{- end }}
+</nav>
+<div class="us-side-main">
+{{ $inner }}
+</div>
+</div>

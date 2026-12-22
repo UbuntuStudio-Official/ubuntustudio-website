@@ -1,0 +1,151 @@
+hero:
+  eyebrow: Free & Open Source Operating System · Official Ubuntu Flavor
+  title: |-
+    Creative freedom.
+    Studio performance.
+  text: >-
+    A complete, free Linux operating system preconfigured for audio, video,
+    graphics, photography, and publishing - ready out of the box. 
+
+    Built on Ubuntu LTS stability.
+  button: Download Ubuntu Studio
+  button_url: download/
+  link: Getting Started
+  link_url: getting-started/
+  image: /screenshots/hero_final_2.png
+  alt: >-
+    Ubuntu Studio {dev} on KDE Plasma 6 running Ardour 9, LSP Gate Mono,
+    Patchance PipeWire, and Krita
+news:
+  title: Latest news
+  link: Read all announcements and release updates
+suites:
+  title: Five creative suites, ready out of the box
+  text: >-
+    Every creative discipline is preconfigured with open-source tools and role
+    guides - pick your area to see apps or workflow setups.
+  items:
+    - name: Audio
+      subtitle: Record · Mix · Master
+      description: >-
+        PipeWire low-latency audio with Ardour, Audacity, Carla, Hydrogen,
+        Guitarix, and 200+ free plugins.
+      link_label: All audio apps
+      link_url: tour/#audio
+      guides:
+        - label: Musicians
+          url: ubuntu-studio-for-musicians/
+        - label: Audio Engineers
+          url: ubuntu-studio-for-audio-engineers/
+        - label: Studios
+          url: ubuntu-studio-for-recording-studios/
+        - label: Houses of Worship
+          url: ubuntu-studio-for-houses-of-worship/
+    - name: Graphics
+      subtitle: Draw · Design · 3D
+      description: >-
+        Digital painting, vector illustration, photo retouching, and 3D modeling
+        with Krita, Inkscape, GIMP, and Blender.
+      link_label: All graphics apps
+      link_url: tour/#graphics
+      guides:
+        - label: Graphic Artists
+          url: ubuntu-studio-for-graphic-artists/
+    - name: Video
+      subtitle: Edit · Animate · Stream
+      description: >-
+        Multi-track timeline editing, visual effects, and live streaming with
+        Kdenlive, OBS Studio, Blender, and FFmpeg.
+      link_label: All video apps
+      link_url: tour/#video
+      guides:
+        - label: Video & Streaming
+          url: ubuntu-studio-for-video-production/
+    - name: Photography
+      subtitle: RAW · Edit · Organize
+      description: >-
+        Import from your camera, manage large photo libraries, and develop RAW
+        files with Darktable, digiKam, and GIMP.
+      link_label: All photo apps
+      link_url: tour/#photography
+      guides:
+        - label: Photographers
+          url: ubuntu-studio-for-photographers/
+    - name: Publishing
+      subtitle: Layout · Print · E-books
+      description: >-
+        Design print books, posters, brochures, and e-books for any reader using
+        Scribus, LibreOffice, and Calibre.
+      link_label: All publishing apps
+      link_url: tour/#publishing
+      guides:
+        - label: Publishers
+          url: ubuntu-studio-for-publishers/
+compare:
+  title: Coming from Windows or macOS?
+  text: >-
+    Switch without starting from scratch. Ubuntu Studio ships open-source
+    equivalents to industry-standard creative software, and runs many
+    cross-platform tools natively.
+  link: Browse all included apps
+  items:
+    - legacy: Adobe Photoshop / Affinity Photo
+      app: GIMP & Krita
+      url: tour/#graphics
+      covers: Photo retouching, digital painting, layers, and graphics tablets
+    - legacy: Premiere Pro / Final Cut
+      app: Kdenlive
+      url: tour/#video
+      covers: Multi-track video editing, effects, and hardware-accelerated export
+    - legacy: Pro Tools / Logic Pro / Cubase
+      app: Ardour & Carla
+      url: tour/#audio
+      covers: Multi-track recording, mixing, mastering, MIDI, and LV2/VST plugins
+    - legacy: Adobe Audition
+      app: Audacity
+      url: tour/#audio
+      covers: Waveform editing, podcast production, noise reduction, and batch export
+    - legacy: Maya / 3ds Max / Cinema 4D
+      app: Blender
+      url: tour/#graphics
+      covers: 3D modeling, sculpting, animation, VFX, and GPU rendering
+    - legacy: Adobe Lightroom / Capture One
+      app: Darktable & digiKam
+      url: tour/#photography
+      covers: Non-destructive RAW photo development and photo library management
+    - legacy: Illustrator / Affinity Designer
+      app: Inkscape
+      url: tour/#graphics
+      covers: Vector graphics, logos, SVG design, and print layouts
+    - legacy: Adobe InDesign / Affinity Publisher
+      app: Scribus & LibreOffice
+      url: tour/#publishing
+      covers: Desktop publishing, print-ready PDFs, books, and e-book production
+    - legacy: Reaper, Bitwig, OBS, Blender
+      app: Same apps, native on Linux
+      covers: Run natively on Ubuntu Studio with preconfigured PipeWire audio
+community:
+  title: Built by the community. For creators.
+  text: >-
+    Ubuntu Studio is an official community-maintained Ubuntu flavor. Help test
+    releases, maintain packages, improve documentation, or support fellow
+    creators.
+  items:
+    - title: Code & Packaging
+      text: >-
+        Maintain multimedia packages in Debian and Ubuntu, improve Ubuntu Studio
+        Installer and Audio Configuration, or triage bugs on Launchpad.
+      link: Get Involved
+      url: contribute/
+    - title: Test {dev} ISOs
+      text: >-
+        Try daily {dev} images on your hardware, verify audio and creative
+        workflows, and report issues before release.
+      link: ISO Testing Guide
+      url: https://wiki.ubuntu.com/Ubuntu_Studio/dev/testing
+    - title: Help Other Creators
+      text: >-
+        Share your studio setup, answer questions on Ubuntu Discourse and
+        Matrix, or help improve user documentation and artwork.
+      link: Community & Support
+      url: support/

@@ -1,0 +1,11 @@
+{{- /* Two-column list of links. With a title it gets a box: {{< links "Title" >}}- [a](/a/){{< /links >}} */ -}}
+{{- $list := .Page.RenderString (dict "display" "block") (trim .Inner "\n ") -}}
+{{- $list = replace $list "<ul>" `<ul class="us-also-list">` | safeHTML -}}
+{{- with .Get 0 -}}
+<div class="us-also-box">
+<strong>{{ . }}</strong>
+{{ $list }}
+</div>
+{{- else -}}
+{{ $list }}
+{{- end }}

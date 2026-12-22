@@ -1,0 +1,8 @@
+{{- /* App screenshot as WebP in two sizes. */ -}}
+{{- with resources.Get (strings.TrimPrefix "/" .image) -}}
+  {{- $w800 := .Resize (printf "%dx webp q82" (cond (gt .Width 800) 800 .Width)) -}}
+  {{- $w1600 := .Resize (printf "%dx webp q82" (cond (gt .Width 1600) 1600 .Width)) -}}
+  <img src="{{ $w800.RelPermalink }}" srcset="{{ $w800.RelPermalink }} {{ $w800.Width }}w, {{ $w1600.RelPermalink }} {{ $w1600.Width }}w" sizes="(max-width: 767px) 100vw, 50vw" alt="{{ $.alt }}" width="{{ $w800.Width }}" height="{{ $w800.Height }}" loading="lazy" decoding="async"/>
+{{- else -}}
+  {{- errorf "apps: picture %q not found in assets" .image -}}
+{{- end -}}

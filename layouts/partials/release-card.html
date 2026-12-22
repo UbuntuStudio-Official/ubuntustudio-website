@@ -1,0 +1,14 @@
+{{- $key := .key -}}
+{{- $r := .release -}}
+{{- $dir := printf "https://cdimage.ubuntu.com/ubuntustudio/releases/%s/release/" $r.codename -}}
+{{- $iso := printf "%subuntustudio-%s-desktop-amd64.iso" $dir $r.version -}}
+<div class="us-dl-card{{ if $r.lts }} us-dl-card--primary{{ end }}" id="{{ $key }}">
+<h2>Ubuntu Studio {{ $r.version }}{{ if $r.lts }} LTS <span class="us-badge-recommended">Recommended</span>{{ end }}</h2>
+<p class="us-dl-meta">{{ if $r.lts }}Long-Term Support{{ else }}Interim{{ end }} release ({{ $r.name }}) · Supported until {{ $r.supported_until }} · 64-bit PC (Intel/AMD)</p>
+<a class="us-dl-primary-btn" href="{{ $iso }}">Direct Download (ISO, ~7 GB)</a>
+<ul class="us-dl-links">
+<li><a href="{{ $iso }}.torrent">Torrent</a></li>
+<li><a href="{{ $dir }}">Checksums &amp; Mirrors</a></li>
+<li><a href="{{ $r.notes | relURL }}">Release Notes</a></li>
+</ul>
+</div>

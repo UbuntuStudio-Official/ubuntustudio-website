@@ -1,0 +1,13 @@
+{{- /* Call to download the current LTS. Optional: label, title. */ -}}
+{{- $r := site.Data.releases.lts -}}
+{{- $label := printf "%s LTS" $r.version -}}
+{{- partial "next-bar.html" (dict
+  "label" (.Get "label" | default "Ready to start?")
+  "title" (.Get "title" | default "Try Ubuntu Studio live from USB before installing")
+  "text" (printf "Download %s (supported until %s) or follow the 5-step Getting Started guide." $label $r.supported_until)
+  "heading" "h3"
+  "actions" (slice
+    (dict "class" "us-btn-primary" "label" (printf "Download %s" $label) "url" "download/#lts")
+    (dict "class" "us-btn-secondary" "label" "Getting Started" "url" "getting-started/")
+  )
+) -}}

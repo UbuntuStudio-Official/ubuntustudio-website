@@ -1,0 +1,13 @@
+{{- /* Table of supported releases from data/releases.yaml. */ -}}
+<table>
+<thead>
+<tr><th>Release</th><th>Type</th><th>Supported until</th><th>Release Notes</th></tr>
+</thead>
+<tbody>
+{{- range $row := slice (slice "lts" "Long-Term Support (Recommended)") (slice "interim" "Interim Release") (slice "previous_lts" "Previous LTS") -}}
+{{- $r := index site.Data.releases (index $row 0) -}}
+{{- $label := printf "%s%s" $r.series (cond $r.lts " LTS" "") -}}
+<tr><td><strong>Ubuntu Studio {{ $label }}</strong> ({{ $r.name }})</td><td>{{ index $row 1 }}</td><td>{{ $r.supported_until }}</td><td><a href="{{ $r.notes | relURL }}">{{ $label }} Release Notes</a></td></tr>
+{{ end -}}
+</tbody>
+</table>

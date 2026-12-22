@@ -1,0 +1,5 @@
+{{- /* Highlighted box with a question and an answer in Markdown: {{< choice "Question?" >}}...{{< /choice >}} */ -}}
+<div class="us-choice-guide">
+<strong>{{ .Get 0 }}</strong>
+{{ .Page.RenderString (dict "display" "block") (trim .Inner "\n ") }}
+</div>

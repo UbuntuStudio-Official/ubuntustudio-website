@@ -1,0 +1,5 @@
+{{- /* Highlighted box with a heading: {{< box title="..." id="anchor" >}}Markdown{{< /box >}} */ -}}
+<div class="us-upgrade-box"{{ with .Get "id" }} id="{{ . }}"{{ end }}>
+<h3>{{ .Get "title" }}</h3>
+{{ .Page.RenderString (dict "display" "block") (trim .Inner "\n ") }}
+</div>

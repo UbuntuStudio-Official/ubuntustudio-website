@@ -1,0 +1,17 @@
+{{- $dest := .Destination -}}
+{{- $alt := .Text -}}
+{{- $title := .Title -}}
+{{- $res := resources.Get (strings.TrimPrefix "/" $dest) -}}
+{{- if and $res (eq $res.MediaType.SubType "svg") -}}
+  <img src="{{ $res.RelPermalink }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async"/>
+{{- else if $res -}}
+  {{- $w := $res.Width -}}
+  {{- $h := $res.Height -}}
+  {{- $webp := $res.Resize (printf "%dx webp q82" (cond (gt $w 1600) 1600 $w)) -}}
+  <img src="{{ $webp.RelPermalink }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} width="{{ $webp.Width }}" height="{{ $webp.Height }}" loading="lazy" decoding="async"/>
+{{- else -}}
+  {{- if hasPrefix $dest "/" -}}
+    {{- $dest = strings.TrimPrefix "/" $dest | relURL -}}
+  {{- end -}}
+  <img src="{{ $dest }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async"/>
+{{- end -}}

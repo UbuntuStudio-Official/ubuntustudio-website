@@ -1,0 +1,9 @@
+{{- /* Two pictures side by side with labels: left, right, left_label, right_label, alt. */ -}}
+<div class="wp-block-columns">
+<div><p>{{ .Get "left_label" }}</p></div>
+<div><p>{{ .Get "right_label" }}</p></div>
+</div>
+<div class="tiled-gallery__row">
+<figure class="tiled-gallery__item">{{ partial "archive-image.html" (dict "src" (.Get "left") "alt" (.Get "alt")) }}</figure>
+<figure class="tiled-gallery__item">{{ partial "archive-image.html" (dict "src" (.Get "right") "alt" (.Get "alt")) }}</figure>
+</div>

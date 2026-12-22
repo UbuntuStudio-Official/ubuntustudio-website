@@ -1,0 +1,47 @@
+{{- $page := .page -}}
+{{- $variant := .variant | default "archive" -}}
+{{- $isH3 := eq (.heading | default "h2") "h3" -}}
+{{- if eq $variant "featured" -}}
+<article class="us-news-featured">
+<div class="us-news-meta-row">
+<span class="us-news-chip">{{ $page.Params.category | default "Latest" }}</span>
+<span class="us-v-news-date">{{ $page.Date.Format "02 Jan 2006" }}</span>
+</div>
+{{- if $isH3 }}<h3><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h3>{{ else }}<h2><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h2>{{ end }}
+<p>{{ $page.Params.summary | default $page.Summary }}</p>
+<a class="us-link-arrow" href="{{ $page.RelPermalink }}">Read announcement &rsaquo;</a>
+</article>
+{{- else if eq $variant "featured-wide" -}}
+<article class="us-news-featured us-news-featured--wide">
+<div class="us-news-featured-head">
+<div class="us-news-meta-row">
+<span class="us-news-chip">{{ $page.Params.category | default "Latest" }}</span>
+<span class="us-v-news-date">{{ $page.Date.Format "02 Jan 2006" }}</span>
+</div>
+{{- if $isH3 }}<h3><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h3>{{ else }}<h2><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h2>{{ end }}
+</div>
+<div class="us-news-featured-body">
+<p>{{ $page.Params.summary | default $page.Summary }}</p>
+<a class="us-link-arrow" href="{{ $page.RelPermalink }}">Read announcement &rsaquo;</a>
+</div>
+</article>
+{{- else if eq $variant "list" -}}
+<article class="us-news-list-item">
+<div class="us-news-meta-row">
+{{- with $page.Params.category }}<span class="us-news-chip us-news-chip--muted">{{ . }}</span>{{- end }}
+<span class="us-v-news-date">{{ $page.Date.Format "02 Jan 2006" }}</span>
+</div>
+{{- if $isH3 }}<h3><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h3>{{ else }}<h2><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h2>{{ end }}
+<p>{{ $page.Params.summary | default $page.Summary }}</p>
+</article>
+{{- else -}}
+<article class="us-news-archive-card">
+<div class="us-news-meta-row">
+{{- with $page.Params.category }}<span class="us-news-chip us-news-chip--muted">{{ . }}</span>{{- end }}
+<span class="us-v-news-date">{{ $page.Date.Format "02 Jan 2006" }}</span>
+</div>
+{{- if $isH3 }}<h3><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h3>{{ else }}<h2><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h2>{{ end }}
+<p>{{ $page.Params.summary | default $page.Summary }}</p>
+<a class="us-link-arrow" href="{{ $page.RelPermalink }}">Read announcement &rsaquo;</a>
+</article>
+{{- end -}}

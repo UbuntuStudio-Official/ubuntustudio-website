@@ -1,0 +1,8 @@
+{{- /* A version saved without quotes turns 26.10 into 26.1, so stop the build. */ -}}
+{{- range $key, $r := site.Data.releases -}}
+{{- range $field := slice "version" "series" -}}
+{{- with index $r $field -}}
+{{- if ne (printf "%T" .) "string" }}{{ errorf "data/releases.yaml: %s.%s must be in quotes, like \"26.10\"" $key $field }}{{ end -}}
+{{- end -}}
+{{- end -}}
+{{- end -}}

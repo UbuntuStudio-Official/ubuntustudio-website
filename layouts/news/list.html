@@ -1,0 +1,41 @@
+{{ define "main" }}
+<div class="site-content-header">
+<div class="container">
+<h1 class="page-title">News</h1>
+</div>
+</div>
+<div class="container site-content-body">
+{{- $paginator := .Paginate .Pages.ByDate.Reverse 12 }}
+{{- if eq $paginator.PageNumber 1 }}
+{{- range first 1 $paginator.Pages }}
+{{- partial "news-card.html" (dict "page" . "variant" "featured-wide" "heading" "h2") }}
+{{- end }}
+<div class="us-news-archive-grid">
+{{- range after 1 $paginator.Pages }}
+{{- partial "news-card.html" (dict "page" . "variant" "archive" "heading" "h2") }}
+{{- end }}
+</div>
+{{- else }}
+<div class="us-news-archive-grid">
+{{- range $paginator.Pages }}
+{{- partial "news-card.html" (dict "page" . "variant" "archive" "heading" "h2") }}
+{{- end }}
+</div>
+{{- end }}
+{{- if gt $paginator.TotalPages 1 }}
+<nav aria-label="News pages" class="us-pagination">
+{{- if $paginator.HasPrev }}
+<a class="us-btn-secondary" href="{{ $paginator.Prev.URL }}">&lsaquo; Newer</a>
+{{- else }}
+<span class="us-pagination-spacer"></span>
+{{- end }}
+<span class="us-pagination-info">Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</span>
+{{- if $paginator.HasNext }}
+<a class="us-btn-secondary" href="{{ $paginator.Next.URL }}">Older &rsaquo;</a>
+{{- else }}
+<span class="us-pagination-spacer"></span>
+{{- end }}
+</nav>
+{{- end }}
+</div>
+{{ end }}

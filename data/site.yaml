@@ -1,0 +1,10 @@
+tagline: A free and open operating system for creative people.
+news_footer:
+  label: Join the community
+  title: Want to help with {dev} testing, docs, or packaging?
+  text: See all ways to contribute or browse more Ubuntu Studio announcements.
+not_found:
+  title: Page not found
+  text: The page you are looking for may have been moved, renamed, or removed.
+  box_title: Looking for something specific?
+  box_text: Try searching the site or head back to the home page.
