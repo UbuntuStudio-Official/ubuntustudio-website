@@ -29,6 +29,13 @@ Improve user guides, create wallpapers and themes, share your creative workflow,
 - [Community Support Chat (Matrix)](https://matrix.to/#/#ubuntustudio:ubuntu.com)
 {{< /card >}}
 
+{{< card tag="Mailing List" title="Ubuntu Studio Users List" >}}
+Join `ubuntu-studio-users@lists.ubuntu.com` for community discussions, volunteer updates, and Call for Testing announcements.
+
+- [Subscribe to ubuntu-studio-users](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users)
+- [Browse Mailing List Archive](https://lists.ubuntu.com/archives/ubuntu-studio-users/)
+{{< /card >}}
+
 {{< /cards >}}
 
 {{< next-bar
