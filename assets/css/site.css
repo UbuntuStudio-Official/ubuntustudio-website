@@ -330,6 +330,7 @@ hr {
         margin: 0;
         background: #262626;
         border-top: 1px solid rgba(255, 255, 255, 0.14);
+        overflow-x: hidden;
         overflow-y: auto;
         z-index: 1040;
     }
@@ -1504,7 +1505,7 @@ hr {
 }
 
 /* Responsive */
-@media (max-width: 1199.98px) {
+@media (min-width: 992px) and (max-width: 1199.98px) {
     #masthead .primary-navbar > .container {
         gap: 1.5rem;
     }
@@ -1515,6 +1516,8 @@ hr {
         font-size: 1rem;
         padding: 0.45rem 0.65rem;
     }
+}
+@media (max-width: 1199.98px) {
     .us-v-suites {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
