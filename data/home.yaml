@@ -22,8 +22,8 @@ news:
 suites:
   title: Five creative suites, ready out of the box
   text: >-
-    Every creative discipline is preconfigured with open-source tools and role
-    guides - pick your area to see apps or workflow setups.
+    Every creative discipline is preconfigured with open-source tools - pick
+    your area to explore the included apps.
   items:
     - name: Audio
       subtitle: Record · Mix · Master
@@ -32,15 +32,6 @@ suites:
         Guitarix, and 200+ free plugins.
       link_label: All audio apps
       link_url: tour/#audio
-      guides:
-        - label: Musicians
-          url: ubuntu-studio-for-musicians/
-        - label: Audio Engineers
-          url: ubuntu-studio-for-audio-engineers/
-        - label: Studios
-          url: ubuntu-studio-for-recording-studios/
-        - label: Houses of Worship
-          url: ubuntu-studio-for-houses-of-worship/
     - name: Graphics
       subtitle: Draw · Design · 3D
       description: >-
@@ -48,9 +39,6 @@ suites:
         with Krita, Inkscape, GIMP, and Blender.
       link_label: All graphics apps
       link_url: tour/#graphics
-      guides:
-        - label: Graphic Artists
-          url: ubuntu-studio-for-graphic-artists/
     - name: Video
       subtitle: Edit · Animate · Stream
       description: >-
@@ -58,9 +46,6 @@ suites:
         Kdenlive, OBS Studio, Blender, and FFmpeg.
       link_label: All video apps
       link_url: tour/#video
-      guides:
-        - label: Video & Streaming
-          url: ubuntu-studio-for-video-production/
     - name: Photography
       subtitle: RAW · Edit · Organize
       description: >-
@@ -68,9 +53,6 @@ suites:
         files with Darktable, digiKam, and GIMP.
       link_label: All photo apps
       link_url: tour/#photography
-      guides:
-        - label: Photographers
-          url: ubuntu-studio-for-photographers/
     - name: Publishing
       subtitle: Layout · Print · E-books
       description: >-
@@ -78,9 +60,6 @@ suites:
         Scribus, LibreOffice, and Calibre.
       link_label: All publishing apps
       link_url: tour/#publishing
-      guides:
-        - label: Publishers
-          url: ubuntu-studio-for-publishers/
 compare:
   title: Coming from Windows or macOS?
   text: >-

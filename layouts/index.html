@@ -59,11 +59,13 @@
 <h3>{{ .name }}</h3>
 <span class="us-v-suite-sub">{{ .subtitle }}</span>
 <p>{{ partial "lines.html" .description }}</p>
+{{- with .guides }}
 <ul class="us-suite-guides">
-{{- range .guides }}
+{{- range . }}
 <li><a href="{{ .url | relURL }}">{{ .label }} &rsaquo;</a></li>
 {{- end }}
 </ul>
+{{- end }}
 <a class="us-link-arrow" href="{{ .link_url | relURL }}">{{ .link_label }} &rsaquo;</a>
 </div>
 {{- end }}

@@ -16,7 +16,7 @@ Whatever you create - music, video, art, photos, or books - Ubuntu Studio gives 
 
 {{< tab id="audio" title="Audio" subtitle="Music & Sound" >}}
 
-Preconfigured with PipeWire low-latency routing and JACK compatibility for recording, mixing, mastering, and live performance. See workflow guides for [Musicians](/ubuntu-studio-for-musicians/), [Audio Engineers](/ubuntu-studio-for-audio-engineers/), [Recording Studios](/ubuntu-studio-for-recording-studios/), and [Houses of Worship](/ubuntu-studio-for-houses-of-worship/).
+Preconfigured with PipeWire low-latency routing and JACK compatibility for recording, mixing, mastering, and live performance.
 
 {{< apps "audio" >}}
 
@@ -28,7 +28,7 @@ Preconfigured with PipeWire low-latency routing and JACK compatibility for recor
 
 {{< tab id="graphics" title="Graphics" subtitle="2D, Vector & 3D" >}}
 
-Raster painting, vector design, 2D animation, photo retouching, and 3D modeling with graphics tablet support out of the box. See [Ubuntu Studio for Graphic Artists](/ubuntu-studio-for-graphic-artists/).
+Raster painting, vector design, 2D animation, photo retouching, and 3D modeling with graphics tablet support out of the box.
 
 {{< apps "graphics" >}}
 
@@ -36,7 +36,7 @@ Raster painting, vector design, 2D animation, photo retouching, and 3D modeling 
 
 {{< tab id="video" title="Video" subtitle="Editing & Streaming" >}}
 
-Timeline editing, live streaming, screen recording, stage lighting, and teleprompter tools. See [Ubuntu Studio for Video Production](/ubuntu-studio-for-video-production/).
+Timeline editing, live streaming, screen recording, stage lighting, and teleprompter tools.
 
 {{< apps "video" >}}
 
@@ -44,7 +44,7 @@ Timeline editing, live streaming, screen recording, stage lighting, and teleprom
 
 {{< tab id="photography" title="Photography" subtitle="RAW & Catalogs" >}}
 
-RAW image development, tethered camera shooting, monitor calibration, and photo library management. See [Ubuntu Studio for Photographers](/ubuntu-studio-for-photographers/).
+RAW image development, tethered camera shooting, monitor calibration, and photo library management.
 
 {{< apps "photography" >}}
 
@@ -52,7 +52,7 @@ RAW image development, tethered camera shooting, monitor calibration, and photo 
 
 {{< tab id="publishing" title="Publishing" subtitle="Books & Print" >}}
 
-Print layout, manuscripts, font design, PDF tools, OCR scanning, and e-book production. See [Ubuntu Studio for Publishers](/ubuntu-studio-for-publishers/).
+Print layout, manuscripts, font design, PDF tools, OCR scanning, and e-book production.
 
 {{< apps "publishing" >}}
 
