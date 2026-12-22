@@ -1512,7 +1512,7 @@ hr {
 }
 @media (max-width: 991.98px) {
     .us-v-hero {
-        padding: 5.75rem 0 3rem;
+        padding: 6.75rem 0 3.75rem;
     }
     .us-v-hero-head {
         grid-template-columns: 1fr;
@@ -1669,32 +1669,32 @@ hr {
 }
 @media (max-width: 575.98px) {
     .site-content-header {
-        padding: 4.5rem 0 1.35rem;
+        padding: 5.25rem 0 1.5rem;
         margin-bottom: 1.5rem;
     }
     .us-v-hero {
-        padding: 4.5rem 0 2.5rem;
+        padding: 6.5rem 0 3.25rem;
     }
     .us-v-hero-head {
-        margin-bottom: 1.35rem;
+        margin-bottom: 0;
     }
     .us-v-eyebrow {
         margin-bottom: 0.6rem;
     }
     .us-v-hero h1 {
         font-size: clamp(1.85rem, 9.2vw, 2.75rem);
-        line-height: 1.08;
+        line-height: 1.15;
         letter-spacing: -0.02em;
-        margin-bottom: 0.85rem;
+        margin-bottom: 1.35rem;
     }
     .us-v-hero-lead,
     .us-tour-intro p,
     .us-v-rule-header p {
         font-size: 0.98rem;
-        line-height: 1.5;
+        line-height: 1.62;
     }
     .us-v-hero-lead {
-        margin-bottom: 1.15rem;
+        margin-bottom: 1.85rem;
     }
     .us-v-hero-actions {
         gap: 0.6rem 0.85rem;
