@@ -34,11 +34,3 @@ Join `ubuntu-studio-users@lists.ubuntu.com` for community discussions, volunteer
 - [{{< release "dev" "version" >}} Roadmap](https://wiki.ubuntu.com/Ubuntu_Studio/dev/roadmap) - current cycle goals and priorities
 - [Create a Launchpad account](https://help.launchpad.net/YourAccount/NewAccount) - required for bug triage and Ubuntu packaging
 {{< /links >}}
-
-{{< next-bar
-  label="First time contributing?"
-  title="Say hello on Matrix or Ubuntu Discourse"
-  text="Tell the team what you use Ubuntu Studio for (audio, video, graphics, packaging, testing) and we will point you to a good first task."
-  heading="h3"
-  primary_label="Join Matrix Chat" primary_url="https://matrix.to/#/#ubuntustudio:ubuntu.com"
-  secondary_label="Help & Support" secondary_url="support/" >}}
