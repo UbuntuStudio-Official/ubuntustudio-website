@@ -28,6 +28,9 @@ Upstream application forums, workflow communities, and regional resources mainta
 {{< links >}}
 - [Linux Musicians](https://linuxmusicians.com/) - Linux audio production forum
 - [Ardour Forums](https://community.ardour.org/forums)
+- [PIXLS.US](https://discuss.pixls.us/) - open-source photography and graphics community forum
+- [Krita Artists](https://krita-artists.org/) - Krita community forum
+- [Open Source Design](https://discourse.opensourcedesign.net/) - open-source design community
 - [Blender Manual](https://www.blender.org/manual/)
 - [Krita Documentation](https://docs.krita.org)
 - [GIMP Tutorials](https://www.gimp.org/tutorials/)
@@ -35,9 +38,6 @@ Upstream application forums, workflow communities, and regional resources mainta
 - [LMMS Forums](https://lmms.io/forum/)
 - [Scribus Wiki](https://wiki.scribus.net/canvas/Scribus)
 - [LinuxDAW](https://linuxdaw.org/) (third-party Linux audio plugins, not endorsed by Ubuntu Studio)
-- [PIXLS.US](https://discuss.pixls.us/) - open-source photography and graphics community forum
-- [Krita Artists](https://krita-artists.org/) - Krita community forum
-- [Open Source Design](https://discourse.opensourcedesign.net/) - open-source design community
 - [Ubuntu Studio CN (中文)](https://ubuntustudio.cn/) - community-maintained Chinese wiki and guide (unofficial)
 {{< /links >}}
 
