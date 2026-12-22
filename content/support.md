@@ -21,9 +21,9 @@ Open-source community chat room (`#ubuntustudio:ubuntu.com`). Good for quick que
 {{< /card >}}
 {{< /cards >}}
 
-## Application-Specific Communities
+## External Resources
 
-For questions about a specific creative program or KDE Plasma, these upstream communities are the fastest source of help:
+Upstream application forums, workflow communities, and regional resources maintained outside Ubuntu Studio:
 
 {{< links >}}
 - [Linux Musicians](https://linuxmusicians.com/) - Linux audio production forum
