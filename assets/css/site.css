@@ -67,7 +67,7 @@
     box-sizing: border-box;
 }
 html {
-    scroll-padding-top: 76px;
+    scroll-padding-top: 84px;
     overflow-x: clip;
     scrollbar-gutter: stable;
 }
@@ -220,7 +220,7 @@ hr {
     margin-top: -1px;
 }
 #masthead .custom-logo-link img {
-    height: 36px;
+    height: 42px;
     width: auto;
     display: block;
 }
@@ -321,7 +321,7 @@ hr {
     #masthead .offcanvas-collapse {
         display: none;
         position: fixed;
-        top: var(--us-menu-top, 54px);
+        top: var(--us-menu-top, 60px);
         left: 0;
         right: 0;
         bottom: 0;
@@ -448,13 +448,13 @@ hr {
 .us-v-hero {
     position: relative;
     background:
-        radial-gradient(ellipse 68% 64% at 48% 58%, rgba(0, 155, 249, 0.34) 0%, rgba(0, 155, 249, 0.12) 42%, transparent 72%),
-        radial-gradient(ellipse 46% 42% at 76% 42%, rgba(92, 200, 255, 0.14) 0%, transparent 66%),
-        linear-gradient(180deg, #262626 0%, #232323 100%);
+        linear-gradient(to bottom, transparent 68%, #1f1f1f 100%),
+        radial-gradient(ellipse 58% 52% at 54% 48%, rgba(0, 155, 249, 0.32) 0%, rgba(0, 155, 249, 0.1) 42%, transparent 72%),
+        radial-gradient(ellipse 42% 40% at 74% 44%, rgba(92, 200, 255, 0.14) 0%, transparent 66%),
+        linear-gradient(180deg, #262626 0%, #1f1f1f 100%);
     color: #ffffff;
     padding: 7.5rem 0 4.5rem;
     overflow: hidden;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 .us-v-hero-head {
     display: grid;
@@ -532,7 +532,6 @@ hr {
     background: var(--us-bg);
     color: var(--us-text);
     padding: 5.25rem 0;
-    border-top: 1px solid var(--us-border);
 }
 .us-v-section--alt {
     background: var(--us-bg-alt);
@@ -865,14 +864,14 @@ hr {
 /* Subpages */
 .site-content-header {
     background: var(--us-dark);
-    padding: 6.25rem 0 2.5rem;
+    padding: 6.75rem 0 2.75rem;
     margin-bottom: 2.75rem;
     border-bottom: 1px solid var(--us-border);
     text-align: left;
 }
 .site-content-header .page-title {
-    font-size: var(--us-fs-h1);
-    font-weight: 275;
+    font-size: clamp(2rem, 3.2vw, 3rem);
+    font-weight: 200;
     line-height: 1.15;
     letter-spacing: -0.02em;
     margin: 0;
@@ -1468,11 +1467,11 @@ hr {
 .us-v-footer-social {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.6rem 1.25rem;
+    gap: 0.75rem 1.75rem;
     list-style: none;
     margin: 0;
     padding: 0;
-    font-size: 0.92rem;
+    font-size: 1.125rem;
 }
 .us-v-footer-links a,
 .us-v-footer-social a {
@@ -1506,6 +1505,16 @@ hr {
 
 /* Responsive */
 @media (max-width: 1199.98px) {
+    #masthead .primary-navbar > .container {
+        gap: 1.5rem;
+    }
+    #primary-menu .nav-search {
+        margin-left: 1.5rem;
+    }
+    #primary-menu .nav-link {
+        font-size: 1rem;
+        padding: 0.45rem 0.65rem;
+    }
     .us-v-suites {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
@@ -1541,8 +1550,8 @@ hr {
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
         gap: 0.25rem;
-        padding: 0 15px 0.5rem;
-        margin: 0 -15px;
+        padding: 0 24px 0.5rem;
+        margin: 0 -24px;
     }
     .us-side-nav::-webkit-scrollbar {
         display: none;
@@ -1570,6 +1579,10 @@ hr {
     }
     #masthead .navbar-toggler {
         margin-right: -16px;
+    }
+    .us-side-nav {
+        padding: 0 16px 0.5rem;
+        margin: 0 -16px;
     }
     .us-v-section {
         padding: 2.35rem 0;
@@ -1785,8 +1798,8 @@ hr {
     }
     .us-v-footer-links,
     .us-v-footer-social {
-        gap: 0.45rem 1rem;
-        font-size: 0.86rem;
+        gap: 0.55rem 1.15rem;
+        font-size: 0.96rem;
     }
 }
 
