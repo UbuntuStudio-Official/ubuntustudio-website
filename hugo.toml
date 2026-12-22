@@ -72,18 +72,7 @@ enableRobotsTXT = true
     name = 'Mailing List'
     url = 'https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users'
     weight = 10
-  [[menus.social]]
-    name = 'X'
-    url = 'https://x.com/ubuntustudio'
-    weight = 20
-  [[menus.social]]
-    name = 'Mastodon'
-    url = 'https://mastodon.art/@ubuntustudio'
-    weight = 30
-  [[menus.social]]
-    name = 'Bluesky'
-    url = 'https://bsky.app/profile/ubuntustudio.org'
-    weight = 40
+  # Add verified social media links here once accounts are confirmed
   [[menus.social]]
     name = 'RSS'
     url = 'news/index.xml'
