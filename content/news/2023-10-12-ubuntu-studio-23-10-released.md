@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="223" loading="lazy" src="../../../assets/archive/finalbanner-74c896587c.png" width="600"/></figure>
+{{< image src="finalbanner-74c896587c.png" alt="" width=600 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 23.10, code-named “Mantic Minotaur”. This marks Ubuntu Studio’s 33rd release. This release is a regular release and as such, it is supported for 9 months (until July 2024).
 

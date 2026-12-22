@@ -5,21 +5,25 @@ audio:
       url: https://ardour.org/
       image: /screenshots/ardour_upstream.png
       alt: Ardour digital audio workstation
+      benefit: 'The one for recording a whole band. Every instrument gets its own track, so you can fix the bass and leave the drums alone.'
       text: Ardour is a multi-channel digital audio workstation, allowing you to record, edit, mix and master audio and MIDI projects.
     - name: Carla
       url: https://kx.studio/Applications:Carla
       image: /screenshots/carla_upstream.png
       alt: Carla audio plugin host and patchbay
+      benefit: 'Got a pile of synth and effect plugins? Open them here and wire them together.'
       text: Carla is a fully-featured audio plugin host, with support for many audio drivers and plugin formats.
     - name: Audacity
       url: https://www.audacityteam.org/
       image: /screenshots/audacity_upstream.png
       alt: Audacity waveform audio editor
+      benefit: 'The quick one. Record your voice, cut out the coughs, save the file.'
       text: Audacity is the world’s most popular audio editing and recording app.
     - name: LMMS
       url: https://lmms.io/
       image: /screenshots/lmms_upstream.png
       alt: LMMS beatmaker and electronic music DAW
+      benefit: 'Make beats even if you own no instruments. The synths are already inside.'
       text: LMMS is a free, open source music production application for creating melodies and beats, synthesizing and mixing sounds, and arranging samples.
   also:
     - name: Mixxx
@@ -39,7 +43,6 @@ audio:
     - name: Sonic Pi, SuperCollider, Pure Data, Csound
       text: live coding & audio synthesis
     - name: Kid3 & KMetronome
-      kde: true
       text: bulk audio tag editor and MIDI metronome
     - name: QjackCtl, JACK Mixer, Meterbridge
       text: JACK controls, mixer, and level meters
@@ -60,24 +63,27 @@ graphics:
   apps:
     - name: Krita
       url: https://krita.org
-      kde: true
       image: /screenshots/krita_upstream.png
       alt: Krita digital painting workspace
+      benefit: 'Made for drawing with a tablet. Lots of brushes, and you can animate in it too.'
       text: Krita is a professional free and open source painting program made by artists for concept art, illustrations, comics, and 2D animation.
     - name: Blender
       url: https://www.blender.org/
       image: /screenshots/blender_upstream.png
       alt: Blender 3D creation suite
+      benefit: '3D models, animation, even whole films. It takes time to learn, but there are plenty of tutorials.'
       text: Blender is the free and open source 3D creation suite, supporting modeling, rigging, animation, simulation, rendering, compositing, and motion tracking.
     - name: Inkscape
       url: https://inkscape.org/
       image: /screenshots/inkscape_upstream.png
       alt: Inkscape vector graphics editor
+      benefit: 'For logos and icons. Print your drawing as big as you like, it will not get blurry.'
       text: A free and open source vector graphics editor for illustrators, designers, and anyone creating scalable SVG artwork.
     - name: GIMP
       url: https://www.gimp.org/
       image: /screenshots/gimp_upstream.png
       alt: GIMP image editor
+      benefit: 'If you are looking for something like Photoshop, start here. Fix a photo, cut out the background, add some text.'
       text: High-end image creation and manipulation for photo retouching, image composition, and image authoring.
   also:
     - name: MyPaint
@@ -89,24 +95,23 @@ graphics:
     - name: PikoPixel
       text: dedicated pixel-art editor with layers and grid tools
     - name: Skanpage
-      kde: true
       text: multi-page document and artwork scanner
     - name: KColorChooser
-      kde: true
       text: screen color picker and palette utility
 video:
   title: Video
   apps:
     - name: Kdenlive
       url: https://kdenlive.org
-      kde: true
       image: /screenshots/kdenlive_upstream.png
       alt: Kdenlive multi-track video editor
+      benefit: 'Cut your video, add titles, put some music under it. Good for a YouTube clip, and for longer films too.'
       text: Kdenlive is a free and open source video editing application with multi-track editing and support for almost any audio and video format.
     - name: OBS Studio
       url: https://obsproject.com
       image: /screenshots/obs_upstream.png
       alt: OBS Studio live streaming and recording
+      benefit: 'Many streamers use it. It is also handy if you just want to record your screen.'
       text: Free and open source software for video capturing, recording, and live streaming.
   also:
     - name: Blender
@@ -122,7 +127,6 @@ video:
     - name: FFmpeg
       text: command-line transcoding, muxing, and streaming toolkit
     - name: K3b & DeVeDe
-      kde: true
       text: CD, DVD, and Blu-ray authoring and disc creation
     - name: Synfig Studio
       text: 2D vector animation for video overlays
@@ -135,12 +139,13 @@ photography:
       url: https://www.darktable.org/
       image: /screenshots/darktable_upstream.png
       alt: Darktable RAW photo developer
+      benefit: 'For photos shot in RAW. Play with light and color as much as you want, the original file does not change.'
       text: darktable manages your camera raw files and images in a database, lets you view them through lighttable mode and develop and enhance them in darkroom mode.
     - name: digiKam
       url: https://digikam.org
-      kde: true
       image: /screenshots/digikam_upstream.png
       alt: digiKam photo management suite
+      benefit: 'For when you have years of photos in random folders and need to find that one picture.'
       text: digiKam is an advanced open source digital photo management application for importing, organizing, editing, and sharing photos.
   also:
     - name: GIMP
@@ -164,11 +169,13 @@ publishing:
       url: https://www.libreoffice.org/
       image: /screenshots/libreoffice_upstream.png
       alt: LibreOffice Writer word processor
+      benefit: 'A normal word processor. It opens Word files and saves to PDF.'
       text: LibreOffice is a powerful office suite with Writer for documents and manuscripts, clean PDF export, and MS Office compatibility.
     - name: Scribus
       url: https://www.scribus.net/canvas/Scribus
       image: /screenshots/scribus_upstream.png
       alt: Scribus desktop publishing layout
+      benefit: 'For magazines, books and flyers, when a text editor is not enough. You get a PDF you can send to a print shop.'
       text: Scribus is an open source page layout program which produces commercial-grade output in PDF and PostScript.
   also:
     - name: Calibre
@@ -186,5 +193,4 @@ publishing:
     - name: MuseScore
       text: sheet music typesetting and PDF export
     - name: Skanpage & GIMP
-      kde: true
       text: document scanning and image prep for print

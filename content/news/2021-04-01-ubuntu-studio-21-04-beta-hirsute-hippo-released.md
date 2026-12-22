@@ -44,6 +44,6 @@ Additionally, the main Ubuntu release notes contain more generic issues: <https:
 
 ## Please Test!
 
-<figure class="alignright"><img alt="" height="256" loading="lazy" sizes="(max-width: 256px) 100vw, 256px" src="../../../assets/archive/beta-testing-cof-eca0f1c990.png" srcset="../../../assets/archive/beta-testing-cof-eca0f1c990.png 256w" width="256"/></figure>
+{{< image src="beta-testing-cof-eca0f1c990.png" alt="" align="right" >}}
 
 If you have some time, we’d love for you to join us in testing. Testing begins…. NOW!

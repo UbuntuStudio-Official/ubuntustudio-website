@@ -38,11 +38,11 @@ Open **Ubuntu Studio Audio Configuration** from the menu. Changes apply system-w
 
 ## Advanced: PipeWire Quantum & Kernel Boot Parameters
 
-{{< media-text side="right" src="Screenshot_20240429_130216-f7f1c25152.png" small="Screenshot_20240429_130216-300x254-7139309c1e.png" alt="PipeWire Quantum configuration dialog" >}}
+{{< media-text side="right" src="Screenshot_20240429_130216-f7f1c25152.png" alt="PipeWire Quantum configuration dialog" >}}
 **PipeWire Quantum / Sample Rate:** Enter values in the format shown in the prompt, or leave blank to restore defaults. Not all audio interfaces support every sample rate.
 {{< /media-text >}}
 
-{{< media-text src="Screenshot_20241010_181100-96e1194f32.png" small="Screenshot_20241010_181100-768x414-c556a6537b.png" alt="Kernel boot parameters configuration dialog" >}}
+{{< media-text src="Screenshot_20241010_181100-96e1194f32.png" alt="Kernel boot parameters configuration dialog" >}}
 **Kernel boot parameters (24.10 and newer):** Ubuntu Studio uses the Ubuntu Generic kernel with low-latency boot parameters enabled by default (<kbd>preempt=full</kbd> and <kbd>threadirqs</kbd>), replacing the older separate low-latency kernel.
 {{< /media-text >}}
 

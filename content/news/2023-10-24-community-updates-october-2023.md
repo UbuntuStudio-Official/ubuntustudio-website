@@ -16,7 +16,7 @@ Unfortunately, as of this writing, upgrades to 23.10 have not yet been enabled d
 
 ## Closure of Matrix Rooms
 
-<figure class="alignright"><img alt="" height="85" loading="lazy" src="../../../assets/archive/1200px-Matrix_logo.svg_-faf021093a.png" width="198"/></figure>
+{{< image src="1200px-Matrix_logo.svg_-faf021093a.png" alt="" width=198 align="right" >}}
 
 Due to the disabling of Libera’s Matrix to IRC bridge, we had to make the hard decision to close the Matrix rooms since we want to keep our support and communication rooms unified. While we would like to return to Matrix someday, this is something that is on hold for now. There are plans in the larger Ubuntu community, in cooperation with Canonical, to unify all communication platforms between the community and Canonical, so stay tuned for that.
 

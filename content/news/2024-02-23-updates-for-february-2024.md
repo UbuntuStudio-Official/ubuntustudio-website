@@ -30,13 +30,13 @@ Additionally, while we do appreciate testing, no amount of testing or bug report
 
 ## Wallpaper Competition
 
-<figure class="aligncenter"><img alt="" height="360" loading="lazy" src="../../../assets/archive/wallpapercompetition-24826a50a6.png" width="640"/></figure>
+{{< image src="wallpapercompetition-24826a50a6.png" alt="" width=640 align="center" >}}
 
 Our [Wallpaper Competition](/2024/02/ubuntu-studio-24-04-lts-wallpaper-competition/) for Ubuntu Studio 24.04 LTS is underway! We’ve received a handful of submissions but would love to see more!
 
 ## Moving from IRC back to Matrix
 
-<figure class="alignright"><img alt="" height="129" loading="lazy" src="../../../assets/archive/1200px-Matrix_logo.svg_-faf021093a.png" width="300"/></figure>
+{{< image src="1200px-Matrix_logo.svg_-faf021093a.png" alt="" width=300 align="right" >}}
 
 Our support chat is moving back from IRC to Matrix! As you may recall, we had a Matrix room as our support chat until recently. However, the entire Ubuntu community has now begun a migration to Matrix for our communication needs, and Ubuntu Studio will be following. Stay tuned for more information to that, but also our links will be changing on the website, and the menu links will default to Matrix in Ubuntu Studio 24.04 LTS’s release.
 

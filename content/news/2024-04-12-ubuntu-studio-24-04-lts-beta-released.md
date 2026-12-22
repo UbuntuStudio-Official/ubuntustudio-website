@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="223" loading="lazy" src="../../../assets/archive/betabanner-ea518a1ef3.png" width="600"/></figure>
+{{< image src="betabanner-ea518a1ef3.png" alt="" width=600 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 24.04 LTS, codenamed “Noble Numbat”.
 

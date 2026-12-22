@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="262" loading="lazy" src="../../../assets/archive/betabanner-f8afd9549a.png" width="708"/></figure>
+{{< image src="betabanner-f8afd9549a.png" alt="" width=708 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 23.10, codenamed “Mantic Minotaur”.
 

@@ -19,7 +19,7 @@ sudo apt full-upgrade
 
 Here’s what has been updated:
 
-<figure class="alignright"><img alt="" height="128" loading="lazy" src="../../../assets/archive/studio-controls-ae0d6c0574.png" width="128"/></figure>
+{{< image src="studio-controls-ae0d6c0574.png" alt="" align="right" >}}
 
 - Ubuntu Studio Controls is now known as [Studio Controls](https://github.com/ovenwerks/studio-controls/wiki) and is updated to version 2.0. As such, ubuntustudio-controls is now a dummy transition package to get you to the new version.
 - Ubuntu Studio Installer, since it depends on Ubuntu Studio Controls, is updated to depend on Studio Controls instead.

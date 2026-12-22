@@ -6,7 +6,7 @@ summary: "Ubuntu Studio 20.04 will be Ubuntu Studio’s first LTS release in fou
 draft: false
 ---
 
-<figure class="alignright"><img alt="" height="124" loading="lazy" sizes="(max-width: 124px) 100vw, 124px" src="../../../assets/archive/beta-testing-cof-eca0f1c990.png" srcset="../../../assets/archive/beta-testing-cof-eca0f1c990.png 256w" width="124"/></figure>
+{{< image src="beta-testing-cof-eca0f1c990.png" alt="" width=124 align="right" >}}
 
 Ubuntu Studio 20.04 will be Ubuntu Studio’s first LTS release in four years. While we are working hard on the final polish for this, our 27th release, we would like to enlist your help with testing.
 

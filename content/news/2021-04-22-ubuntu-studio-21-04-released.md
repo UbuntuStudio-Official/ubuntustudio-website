@@ -28,13 +28,13 @@ This release includes Plasma 5.21.4, the full-featured desktop environment made 
 
 ### Audio
 
-<figure class="alignright"><img alt="" height="69" loading="lazy" src="../../../assets/archive/studio-controls-ae0d6c0574.png" width="69"/></figure>
+{{< image src="studio-controls-ae0d6c0574.png" alt="" width=69 align="right" >}}
 
 **Studio Controls** has seen further development as its own independent project and has been updated to verison 2.1.4.
 
 #### Ardour 6.6+ (Future 6.7 Snapshot)
 
-<figure class="alignright"><img alt="" height="153" loading="lazy" src="../../../assets/archive/ardour-592d549db9.png" width="176"/></figure>
+{{< image src="ardour-592d549db9.png" alt="" width=176 align="right" >}}
 
 Ardour has been updated to version 6.6+, meaning this is a git snapshot of what will eventually be Ardour 6.7. This had to be done because Ardour 6.5 started to fail to build with a newer library introduced into the Ubuntu archives, and could only be resolved with this snapshot. We hope to have Ardour 6.7 in via official updates once released.
 
@@ -52,7 +52,7 @@ Carla has been upgraded to version 2.3. [Full release announcement at kx.studio.
 
 #### OBS Studio
 
-<figure class="alignright"><img alt="" height="200" loading="lazy" src="../../../assets/archive/new_icon_small-689f155387.png" width="200"/></figure>
+{{< image src="new_icon_small-689f155387.png" alt="" width=200 align="right" >}}
 
 Included this cycle is OBS Studio 26.1.2, which includes the ability to **use OBS as a virtual webcam in another application!** (requires administrative access to machine to create loopback device)
 

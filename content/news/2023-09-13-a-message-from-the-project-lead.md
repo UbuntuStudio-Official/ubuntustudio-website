@@ -6,7 +6,7 @@ summary: "Dear Ubuntu Studio Community, I want to thank you all for the amazing 
 draft: false
 ---
 
-<figure class="alignright"><img alt="" height="231" loading="lazy" src="../../../assets/archive/studiotag-a00a2b631e.png" width="150"/></figure>
+{{< image src="studiotag-a00a2b631e.png" alt="" width=150 align="right" >}}
 
 Dear Ubuntu Studio Community,
 

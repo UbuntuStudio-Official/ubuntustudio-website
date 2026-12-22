@@ -8,8 +8,8 @@ draft: false
 
 ## Changes With This Release
 
-<p><a href="https://web.archive.org/web/*/https://ubuntustudio.org/2013/04/ubuntu-studio-13-04-released/ubuntu_studio_logo_improved-version/"><img alt="" class="alignnone" decoding="async" height="220" sizes="(max-width: 220px) 100vw, 220px" src="../../../assets/archive/ubuntu_studio_logo_improved-version-d252cdf242.png" srcset="../../../assets/archive/ubuntu_studio_logo_improved-version-d252cdf242.png 256w, ../../../assets/archive/ubuntu_studio_logo_improved-version-150x150-4dae199132.png 150w" title="ubuntu_studio_logo_improved-version" width="220"/></a><br/>
-A new release of Ubuntu Studio is out. This release marks a turning point as it will only be supported for 9 months. Check out our <a href="../../../download/" title="https://ubuntustudio.org/download/">download</a> section to get the ISOs.</p>
+{{< image src="ubuntu_studio_logo_improved-version-d252cdf242.png" alt="" width=220 link="https://web.archive.org/web/*/https://ubuntustudio.org/2013/04/ubuntu-studio-13-04-released/ubuntu_studio_logo_improved-version/" inline=true >}}\
+A new release of Ubuntu Studio is out. This release marks a turning point as it will only be supported for 9 months. Check out our [download](/download/) section to get the ISOs.
 
 #### Support for non LTS releases down to 9 months
 

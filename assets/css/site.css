@@ -51,8 +51,8 @@
     --us-link-hover: #b8ecff;
     --us-font: "Ubuntu variable", "Ubuntu", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     --us-mono: "Ubuntu Mono variable", "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    --us-fs-h1: clamp(1.85rem, 3.6vw, 2.75rem);
-    --us-fs-h2: clamp(1.45rem, 2.4vw, 2rem);
+    --us-fs-h1: clamp(1.625rem, 3.6vw, 2.75rem);
+    --us-fs-h2: clamp(1.35rem, 2.4vw, 2rem);
     --us-fs-h3: 1.2rem;
     --us-fs-h4: 1.05rem;
     --us-fs-lead: 1.125rem;
@@ -1086,6 +1086,14 @@ hr {
     font-size: var(--us-fs-card);
     line-height: 1.55;
 }
+.us-app-card-body p.us-app-benefit {
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+}
+.us-app-card-body .us-app-benefit + p {
+    font-size: 0.875rem;
+    color: #a8a8a8;
+}
 .us-also-box {
     background: var(--us-bg-alt);
     border: 1px solid var(--us-border);
@@ -1135,6 +1143,7 @@ hr {
     padding: 1.25rem;
 }
 .us-dl-card h2,
+.us-info-card h2,
 .us-help-card h2,
 .us-help-card h3,
 .us-info-card h3 {

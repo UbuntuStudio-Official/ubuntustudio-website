@@ -32,7 +32,7 @@ This release includes Plasma 5.22.5, the full-featured desktop environment made 
 
 <figure></figure>
 
-<figure class="alignright"><img alt="Logo of Ardour featuring a red triangular shape above stylized soundwave lines and the word 'ARDOUR' in bold black letters." decoding="async" height="256" loading="lazy" src="../../../assets/archive/ardour-592d549db9.png" width="295"/></figure>
+{{< image src="ardour-592d549db9.png" alt="Logo of Ardour featuring a red triangular shape above stylized soundwave lines and the word 'ARDOUR' in bold black letters." align="right" >}}
 
 #### Ardour 6.9
 

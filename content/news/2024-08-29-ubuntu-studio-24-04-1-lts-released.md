@@ -8,7 +8,7 @@ draft: false
 
 ## Upgrades from 22.04 LTS also enabled!
 
-<figure class="aligncenter"><img alt="" height="223" loading="lazy" src="../../../assets/archive/finalbanner-37cd954bb1.png" width="600"/></figure>
+{{< image src="finalbanner-37cd954bb1.png" alt="" width=600 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the first service release of Ubuntu Studio 24.04 LTS, 24.04.1. This also marks the opening of upgrades from Ubuntu Studio 22.04 LTS to 24.04 LTS.
 

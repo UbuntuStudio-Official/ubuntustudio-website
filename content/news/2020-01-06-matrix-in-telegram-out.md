@@ -16,9 +16,9 @@ We have a few reasons for this:
 
 We will be transitioning the Telegram groups out before 7:00pm US Pacific Time on January 12, 2020.
 
-<div class="wp-block-media-text alignwide"><figure class="wp-block-media-text__media"><img alt="" height="516" loading="lazy" src="../../../assets/archive/1200px-Matrix_logo.svg_-faf021093a.png" width="1200"/></figure><div class="wp-block-media-text__content">
-<p> However, we don’t wish to remove one method of easy access without replacing it. As such, we are introducing Matrix as an official support channel.</p>
-</div></div>
+{{< media-text src="1200px-Matrix_logo.svg_-faf021093a.png" alt="" >}}
+However, we don’t wish to remove one method of easy access without replacing it. As such, we are introducing Matrix as an official support channel.
+{{< /media-text >}}
 
 Matrix is a messaging platform similar to IRC. The reason this acts better is because it can be accessed from a web interface or desktop client, and each individual user in Matrix shows up in IRC and vice-versa.
 

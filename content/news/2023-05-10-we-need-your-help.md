@@ -6,7 +6,7 @@ summary: "It’s not very often that we come to you, our users, asking for finan
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="140" loading="lazy" src="../../../assets/archive/UbuntuStudio-logo-2022_RGB-bcedaf9a9f.png" width="806"/></figure>
+{{< image src="UbuntuStudio-logo-2022_RGB-bcedaf9a9f.png" alt="" width=806 align="center" >}}
 
 It’s not very often that we come to you, our users, asking for financial donations, yet here we are. We have fallen on some rough times here at the Ubuntu Studio project.
 

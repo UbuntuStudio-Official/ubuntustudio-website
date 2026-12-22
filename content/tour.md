@@ -5,7 +5,7 @@ nav_active: "Features"
 ---
 
 {{< intro >}}
-Whatever you create - music, video, art, photos, or books - Ubuntu Studio gives you a ready-to-use toolkit on **KDE Plasma** (KDE apps are marked with 🟦).
+Whatever you create - music, video, art, photos, or books - Ubuntu Studio gives you a ready-to-use toolkit on **KDE Plasma**.
 
 {{< callout >}}
 **Install only what you need:** during setup you can pick a single creative suite, combine two, or install all five if you work across multiple disciplines. You can always add or remove suites later with [Ubuntu Studio Installer](/ubuntu-studio-installer/).

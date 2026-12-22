@@ -10,4 +10,4 @@ Ubuntu Studio is participating in Ubuntu Testing Week starting today through Fri
 
 This is a coordinated effort with all flavors of Ubuntu. To see how to get involved, [follow this link](https://discourse.ubuntu.com/t/ubuntu-23-10-testing-week/37862)!
 
-<figure class="aligncenter"><img alt="" height="90" loading="lazy" src="../../../assets/archive/UbuntuStudio-logo-2022_RGB-bcedaf9a9f.png" width="517"/></figure>
+{{< image src="UbuntuStudio-logo-2022_RGB-bcedaf9a9f.png" alt="" width=517 align="center" >}}

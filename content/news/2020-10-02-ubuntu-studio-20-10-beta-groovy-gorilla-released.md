@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="202" loading="lazy" src="../../../assets/archive/2010BetaBanner-6a19ea3a20.png" width="800"/></figure>
+{{< image src="2010BetaBanner-6a19ea3a20.png" alt="" align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 20.10, codenamed Groovy Gorilla.
 
@@ -28,7 +28,7 @@ Ubuntu Studio 20.10 is the first release of Ubuntu Studio to use the **KDE Plasm
 
 **New Session Manager,** the continuation/fork of Non Session Manager, is included by default.
 
-<figure><img alt="" height="1080" loading="lazy" src="../../../assets/archive/Screenshot_20200930_103123-e1dd50a765.png" width="1920"/></figure>
+{{< image src="Screenshot_20200930_103123-e1dd50a765.png" alt="" >}}
 
 ## Known Issues
 
@@ -40,6 +40,6 @@ Additionally, the main Ubuntu release notes contain more generic issues: [https:
 
 ## Please Test!
 
-<figure class="alignright"><img alt="" height="256" loading="lazy" sizes="(max-width: 256px) 100vw, 256px" src="../../../assets/archive/beta-testing-cof-eca0f1c990.png" srcset="../../../assets/archive/beta-testing-cof-eca0f1c990.png 256w" width="256"/></figure>
+{{< image src="beta-testing-cof-eca0f1c990.png" alt="" align="right" >}}
 
 If you have some time, we’d love for you to join us in testing. Testing begins…. NOW!

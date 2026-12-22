@@ -6,7 +6,7 @@ summary: "Default wallpaper for Ubuntu Studio 18.10 As we begin getting closer t
 draft: false
 ---
 
-<figure class="alignright"><img alt="Ubuntu Studio 18.10 Default" height="156" loading="lazy" src="../../../assets/archive/UbuntuStudio1810_main_small-71da0d27b0.jpg" width="278"/><figcaption>Default wallpaper for Ubuntu Studio 18.10</figcaption></figure>
+{{< image src="UbuntuStudio1810_main_small-71da0d27b0.jpg" alt="Ubuntu Studio 18.10 Default" width=278 align="right" caption=`Default wallpaper for Ubuntu Studio 18.10` >}}
 
 As we begin getting closer to the next release date of Ubuntu Studio 20.04 LTS, now is a great time to show what the best of the Ubuntu Studio Community has to offer! We know that many of our users are graphic artists and photographers and we would like to see their/your talent also reflected more directly in the upcoming version.
 

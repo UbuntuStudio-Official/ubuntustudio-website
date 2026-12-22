@@ -6,7 +6,7 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="Ubuntu Studio 24.04 LTS logo featuring the title 'Noble Numbat' with a stylized crown in the background." decoding="async" fetchpriority="high" height="297" sizes="(max-width: 800px) 100vw, 800px" src="../../../assets/archive/finalbanner-37cd954bb1.png" srcset="../../../assets/archive/finalbanner-37cd954bb1.png 800w, ../../../assets/archive/finalbanner-768x285-e81d86afe5.png 768w" width="800"/></figure>
+{{< image src="finalbanner-37cd954bb1.png" alt="Ubuntu Studio 24.04 LTS logo featuring the title 'Noble Numbat' with a stylized crown in the background." align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.04.3 LTS. This is a minor release which wraps-up the security and bug fixes into one .iso image, available for download now.
 

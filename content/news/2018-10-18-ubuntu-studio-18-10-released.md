@@ -27,7 +27,7 @@ Ubuntu Studio Controls now, for the first time ever for any JACK configuration G
 
 Future plans for Ubuntu Studio Controls includes configuration of WACOM Tablets, which is something currently not available in our default Xfce desktop environment.
 
-<p><img alt="" class="alignnone" decoding="async" fetchpriority="high" height="236" src="../../../assets/archive/Screenshot_2018-10-17_08-54-35-55cc74c572.png" width="306"/> <img alt="" class="alignnone" decoding="async" height="237" src="../../../assets/archive/Screenshot_2018-10-17_08-54-57-7caa75f1de.png" width="307"/></p>
+{{< image src="Screenshot_2018-10-17_08-54-35-55cc74c572.png" alt="" width=306 inline=true >}} {{< image src="Screenshot_2018-10-17_08-54-57-7caa75f1de.png" alt="" width=307 inline=true >}}
 
 ## Inclusion of PikoPixel
 
@@ -40,7 +40,7 @@ Future plans for Ubuntu Studio Controls includes configuration of WACOM Tablets,
 - Export upscaled images
 - Supports linear (gamma-correct) color blending
 
-<p><img alt="" class="alignnone" decoding="async" height="326" src="../../../assets/archive/pikopixel-23807dca5a.png" width="600"/></p>
+{{< image src="pikopixel-23807dca5a.png" alt="" width=600 inline=true >}}
 
 ## Other Changes
 

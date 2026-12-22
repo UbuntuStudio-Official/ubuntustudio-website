@@ -6,7 +6,7 @@ summary: "Our friends at Ardour have released Version 7.1 , and we would like to
 draft: false
 ---
 
-<figure class="aligncenter"><img alt="" height="256" loading="lazy" src="../../../assets/archive/ardour-592d549db9.png" width="295"/></figure>
+{{< image src="ardour-592d549db9.png" alt="" align="center" >}}
 
 Our friends at **Ardour** have released **Version 7.1**, and we would like to offer them huge congratulations! While the source code and their own builds were available on release day, many of you have been waiting for Ardour 7 to come to Ubuntu’s repositories.
 

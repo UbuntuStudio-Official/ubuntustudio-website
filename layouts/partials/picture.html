@@ -1,0 +1,28 @@
+{{- /*
+  Picture from assets/archive or assets/screenshots as WebP, in sizes for phones, normal and sharp screens.
+  src    file name
+  alt    description
+  width  width on the page, the real one by default
+  sizes  optional, for pictures in columns
+*/ -}}
+{{- $name := strings.TrimPrefix "/" .src -}}
+{{- $img := or (resources.Get (printf "archive/%s" $name)) (resources.Get (printf "screenshots/%s" $name)) (resources.Get $name) -}}
+{{- if not $img }}{{ errorf "picture %q not found in assets/archive or assets/screenshots" .src }}{{ end -}}
+{{- $width := int (.width | default $img.Width) -}}
+{{- $height := int (math.Round (div (mul $img.Height (float $width)) $img.Width)) -}}
+{{- /* Photos hide compression well, screenshots with text do not. */ -}}
+{{- $quality := cond (eq $img.MediaType.SubType "jpeg") 75 85 -}}
+{{- $sizes := slice -}}
+{{- range slice 480 800 }}{{ if lt . (mul 0.85 $width) }}{{ $sizes = $sizes | append (math.Min . $img.Width) }}{{ end }}{{ end -}}
+{{- $sizes = $sizes | append (math.Min $width $img.Width) -}}
+{{- if ge $img.Width (mul 1.3 $width) }}{{ $sizes = $sizes | append (math.Min (mul 2 $width) $img.Width 1600) }}{{ end -}}
+{{- $srcset := slice -}}
+{{- $src := "" -}}
+{{- range $w := uniq $sizes -}}
+  {{- $w = int $w -}}
+  {{- $r := $img.Process (printf "resize %dx webp q%d" $w $quality) -}}
+  {{- $srcset = $srcset | append (printf "%s %dw" $r.RelPermalink $w) -}}
+  {{- if le $w $width }}{{ $src = $r.RelPermalink }}{{ end -}}
+{{- end -}}
+<img src="{{ $src }}"{{ if gt (len $srcset) 1 }} srcset="{{ delimit $srcset ", " }}" sizes="{{ .sizes | default (printf "(max-width: %dpx) 100vw, %dpx" $width $width) }}"{{ end }} alt="{{ .alt }}" width="{{ $width }}" height="{{ $height }}" loading="lazy" decoding="async"/>
+{{- /**/ -}}
