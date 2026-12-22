@@ -3,6 +3,7 @@
 {{- with $home.hero }}
 <section class="us-v-hero">
 <div class="container">
+<div class="us-v-hero-head">
 <div class="us-v-hero-top">
 <p class="us-v-eyebrow">{{ .eyebrow }}</p>
 <h1>{{ partial "lines.html" .title }}</h1>
@@ -12,6 +13,14 @@
 <div class="us-v-hero-actions">
 <a class="us-btn-primary" href="{{ .button_url | relURL }}">{{ .button }}</a>
 <a class="us-link-arrow" href="{{ .link_url | relURL }}">{{ .link }} &rsaquo;</a>
+</div>
+</div>
+<div aria-hidden="true" class="us-v-hero-art">
+<img alt="" class="us-art-base" decoding="async" src="{{ "assets/hero/base.svg" | relURL }}"/>
+<img alt="" class="us-art-layer us-art-l1" decoding="async" src="{{ "assets/hero/objects1.svg" | relURL }}"/>
+<img alt="" class="us-art-layer us-art-l2" decoding="async" src="{{ "assets/hero/objects2.svg" | relURL }}"/>
+<img alt="" class="us-art-layer us-art-l3" decoding="async" src="{{ "assets/hero/objects3.svg" | relURL }}"/>
+<img alt="" class="us-art-layer us-art-light" decoding="async" src="{{ "assets/hero/light.svg" | relURL }}"/>
 </div>
 </div>
 <div class="us-v-hero-stage">
