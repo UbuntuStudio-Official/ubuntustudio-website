@@ -23,15 +23,6 @@
 <img alt="" class="us-art-layer us-art-light" decoding="async" src="{{ "assets/hero/light.svg" | relURL }}"/>
 </div>
 </div>
-<div class="us-v-hero-stage">
-{{- $alt := partial "fill.html" .alt }}
-{{- with resources.Get (strings.TrimPrefix "/" .image) }}
-{{- $h800 := .Resize "800x webp q82" -}}
-{{- $h1600 := .Resize "1600x webp q82" -}}
-<img alt="{{ $alt }}" decoding="async" fetchpriority="high" height="{{ $h1600.Height }}" sizes="(max-width: 767px) 100vw, 1310px" src="{{ $h1600.RelPermalink }}" srcset="{{ $h800.RelPermalink }} 800w, {{ $h1600.RelPermalink }} 1600w" width="{{ $h1600.Width }}"/>
-{{- else }}{{ errorf "data/home.yaml: picture %q not found in assets" .image }}
-{{- end }}
-</div>
 </div>
 </section>
 {{- end }}
@@ -77,6 +68,17 @@
 </div>
 {{- end }}
 </div>
+{{- with $home.hero }}
+<div class="us-v-hero-stage">
+{{- $alt := partial "fill.html" .alt }}
+{{- with resources.Get (strings.TrimPrefix "/" .image) }}
+{{- $h800 := .Resize "800x webp q82" -}}
+{{- $h1600 := .Resize "1600x webp q82" -}}
+<img alt="{{ $alt }}" decoding="async" fetchpriority="high" height="{{ $h1600.Height }}" sizes="(max-width: 767px) 100vw, 1310px" src="{{ $h1600.RelPermalink }}" srcset="{{ $h800.RelPermalink }} 800w, {{ $h1600.RelPermalink }} 1600w" width="{{ $h1600.Width }}"/>
+{{- else }}{{ errorf "data/home.yaml: picture %q not found in assets" .image }}
+{{- end }}
+</div>
+{{- end }}
 </div>
 </section>
 
