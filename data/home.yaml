@@ -5,9 +5,8 @@ hero:
     Studio performance.
   text: >-
     A complete, free Linux operating system preconfigured for audio, video,
-    graphics, photography, and publishing - ready out of the box. 
-
-    Built on Ubuntu LTS stability.
+    graphics, photography, and publishing - ready out of the box. Built on
+    Ubuntu LTS stability.
   button: Download Ubuntu Studio
   button_url: download/
   link: Getting Started
@@ -32,6 +31,7 @@ suites:
         Guitarix, and 200+ free plugins.
       link_label: All audio apps
       link_url: tour/#audio
+      guides: []
     - name: Graphics
       subtitle: Draw · Design · 3D
       description: >-
@@ -39,6 +39,7 @@ suites:
         with Krita, Inkscape, GIMP, and Blender.
       link_label: All graphics apps
       link_url: tour/#graphics
+      guides: []
     - name: Video
       subtitle: Edit · Animate · Stream
       description: >-
@@ -46,6 +47,7 @@ suites:
         Kdenlive, OBS Studio, Blender, and FFmpeg.
       link_label: All video apps
       link_url: tour/#video
+      guides: []
     - name: Photography
       subtitle: RAW · Edit · Organize
       description: >-
@@ -53,6 +55,7 @@ suites:
         files with Darktable, digiKam, and GIMP.
       link_label: All photo apps
       link_url: tour/#photography
+      guides: []
     - name: Publishing
       subtitle: Layout · Print · E-books
       description: >-
@@ -60,6 +63,7 @@ suites:
         Scribus, LibreOffice, and Calibre.
       link_label: All publishing apps
       link_url: tour/#publishing
+      guides: []
 compare:
   title: Coming from Windows or macOS?
   text: >-
