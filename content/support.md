@@ -15,6 +15,13 @@ aliases:
   - /help/content/community/UbuntuStudio--SilentIRC/
   - /help/content/handbook/
   - /help/content/tips/
+  - /help/content/support/ubuntustudio-findingsoftware/
+  - /help/content/support/ubuntustudio-realtimekernel/
+  - /help/content/support/ubuntustudio-supportedhardware/
+  - /help/content/support/ubuntustudio-troubleshooting/
+  - /help/content/support/ubuntustudio-usingtheterminal/
+  - /help/content/community/ubuntustudio-silentirc/
+  - /help/content/reference/ubuntustudio-resources/
 ---
 
 {{< intro >}}

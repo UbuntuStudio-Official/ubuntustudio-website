@@ -4,6 +4,8 @@ url: "/get-involved/"
 aliases:
   - /contribute/
   - /merchandise/
+  - /community/
+  - /help/content/community/
   - /help/content/community/UbuntuStudio--Community/
   - /help/content/community/UbuntuStudio--JoinTheTeam/
 nav_active: "Get Involved"
