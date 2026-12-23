@@ -30,7 +30,7 @@ Thank you to everyone who has already reached out and offered help during this t
 
 ### 1. Share your creative workflow
 
-Whether you use Ubuntu Studio every day as an artist, designer, musician, audio producer, livestreamer, or educator - or you are thinking about switching to Linux for creative work - we would love to hear your story. Reach out to **@eylul** on Matrix or Discourse. Your real-world experience helps us see what works well and what we should improve.
+Whether you use Ubuntu Studio every day as an artist, designer, musician, audio producer, livestreamer, or educator - or you are thinking about switching to Linux for creative work - we would love to hear your story. Reach out to Eylul on Matrix or Discourse. Your real-world experience helps us see what works well and what we should improve.
 
 ### 2. Help test 27.04 ISOs
 
