@@ -950,6 +950,10 @@ hr {
     font-size: var(--us-fs-card);
     color: var(--us-text-muted);
 }
+.entry-content th,
+.entry-content td {
+    overflow-wrap: break-word;
+}
 
 /* Legacy guide blocks */
 .wp-block-media-text {
@@ -1681,6 +1685,36 @@ hr {
         display: block;
         overflow-x: auto;
         max-width: 100%;
+    }
+    .entry-content .us-table-cards thead {
+        display: none;
+    }
+    .entry-content .us-table-cards tbody {
+        display: block;
+    }
+    .entry-content .us-table-cards tr {
+        display: block;
+        padding: 0.9rem 1rem;
+        border-bottom: 1px solid var(--us-border);
+    }
+    .entry-content table.us-table-cards:not(.us-v-compare-table) td {
+        display: grid;
+        grid-template-columns: 7.5rem minmax(0, 1fr);
+        gap: 0.75rem;
+        padding: 0.2rem 0;
+        border: 0;
+    }
+    .entry-content .us-table-cards td::before {
+        content: attr(data-label);
+        color: rgba(255, 255, 255, 0.7);
+    }
+    .entry-content table.us-table-cards:not(.us-v-compare-table) td:first-child {
+        display: block;
+        font-size: 1rem;
+        padding-top: 0;
+    }
+    .entry-content .us-table-cards td:first-child::before {
+        content: none;
     }
 }
 @media (max-width: 575.98px) {

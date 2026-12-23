@@ -2,7 +2,7 @@
 title: "Ubuntu Studio's Transition: New Website and Wiki Updates"
 date: 2026-05-10
 slug: "ubuntu-studios-new-home-whats-changing-and-why"
-summary: "Ubuntu Studio’s web presence has been spread across several Canonical-hosted systems for a long time: the main website on an old Canonical web server, the Ubuntu Community Help..."
+summary: "The website has a new home, and the help pages are moving off the old Canonical-hosted wikis. Here is what changes and why."
 draft: false
 ---
 

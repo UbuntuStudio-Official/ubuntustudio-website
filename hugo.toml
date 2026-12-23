@@ -1,9 +1,10 @@
 baseURL = 'https://ubuntustudio-official.github.io/ubuntustudio-website-new/'
 languageCode = 'en-us'
 title = 'Ubuntu Studio'
+enableRobotsTXT = true
+
 [taxonomies]
   tag = 'tags'
-enableRobotsTXT = true
 
 # Folders for guides and release notes only sort the files, they are not pages.
 [[cascade]]

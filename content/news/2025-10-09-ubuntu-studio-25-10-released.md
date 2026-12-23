@@ -2,7 +2,7 @@
 title: "Ubuntu Studio 25.10 Released"
 date: 2025-10-09
 slug: "ubuntu-studio-25-10-released"
-summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 25.10 code-named “Questing Quokka”. This marks Ubuntu Studio’s 37th release. This release is a Regular..."
+summary: "Ubuntu Studio 25.10 “Questing Quokka” is out, with 9 months of support until July 2026."
 draft: false
 ---
 
