@@ -2,7 +2,7 @@
 title: "Ubuntu Studio 26.04 LTS Beta Released"
 date: 2026-03-26
 slug: "ubuntu-studio-26-04-lts-beta-released"
-summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 26.04 LTS, codenamed “Resolute Raccoon”. While this beta is reasonably free of any showstopper..."
+summary: "The 26.04 LTS beta is ready to test. Try it and report bugs before the final release."
 draft: false
 ---
 

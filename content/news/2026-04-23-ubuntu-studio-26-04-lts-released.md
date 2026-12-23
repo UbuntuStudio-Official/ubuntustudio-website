@@ -2,7 +2,7 @@
 title: "Discover Ubuntu Studio 26.04 LTS: Key Features & Improvements"
 date: 2026-04-23
 slug: "ubuntu-studio-26-04-lts-released"
-summary: "The Ubuntu Studio team is pleased to announce Ubuntu Studio 26.04 LTS, code-named “Resolute Raccoon.” This marks Ubuntu Studio’s 38th release. This Long-Term Support (LTS) release..."
+summary: "Ubuntu Studio 26.04 LTS “Resolute Raccoon” is out, with 3 years of support until April 2029."
 draft: false
 ---
 

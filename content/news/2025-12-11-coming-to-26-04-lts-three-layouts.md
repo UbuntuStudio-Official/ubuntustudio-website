@@ -2,7 +2,7 @@
 title: "Coming to 26.04 LTS: Three Layouts"
 date: 2025-12-11
 slug: "coming-to-26-04-lts-three-layouts"
-summary: "Xfce Legacy A lot of people have asked us why Ubuntu Studio comes with a panel on top as the default. For that, it’s a simple answer: Legacy. When Ubuntu Studio 12.04 LTS (Precise..."
+summary: "Panel on top, macOS-like, or Windows-like: 26.04 LTS will have three desktop layouts to choose from."
 draft: false
 ---
 

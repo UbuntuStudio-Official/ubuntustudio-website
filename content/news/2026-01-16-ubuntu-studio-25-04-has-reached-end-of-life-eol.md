@@ -2,11 +2,11 @@
 title: "Ubuntu Studio 25.04 Has Reached End-Of-Life (EOL)"
 date: 2026-01-16
 slug: "ubuntu-studio-25-04-has-reached-end-of-life-eol"
-summary: "As of January 15, 2025, all flavors of Ubuntu 25.04, including Ubuntu Studio 25.04, codenamed “Plucky Puffin”, have reached end-of-life (EOL). There will be no more updates of any..."
+summary: "Ubuntu Studio 25.04 no longer gets updates or security fixes. Please move to a newer release."
 draft: false
 ---
 
-As of January 15, 2025, all flavors of Ubuntu 25.04, including Ubuntu Studio 25.04, codenamed “Plucky Puffin”, have reached end-of-life (EOL). There will be no more updates of any kind, including security updates, for this release of Ubuntu.
+As of January 15, 2026, all flavors of Ubuntu 25.04, including Ubuntu Studio 25.04, codenamed “Plucky Puffin”, have reached end-of-life (EOL). There will be no more updates of any kind, including security updates, for this release of Ubuntu.
 
 If you have not already done so, please upgrade to Ubuntu Studio 25.10 via the instructions [provided here](https://discourse.ubuntu.com/t/ubuntu-studio-25-10-release-notes/67578#p-175511-upgrading-to-ubuntu-studio-2510-5). If you do not do so as soon as possible, you will lose the ability without additional advanced configuration.
 
