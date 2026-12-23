@@ -27,6 +27,8 @@ Menu links are in `hugo.toml`. News posts go into `content/news/YYYY-MM-DD-slug.
 
 Add a page in Pages CMS under **Help**, or a file in `content/help/`. It needs `title`, `topic` and `weight`, the order inside the topic. The address is `/help/file-name/`. The page shows up in the menu on the left and on the Documentation tab of Help by itself. Topics and their order are in `data/help.yaml`.
 
+`content/help/audio-handbook/` is an older book, kept as an archive. Its pages have a note at the top and are hidden from search engines. Once a chapter is checked and updated, move its file to `content/help/`, set `topic`, and the note is gone. The note is in `data/help.yaml`, the pictures are in `assets/handbook/`.
+
 ## Styles
 
 - `assets/scss/_setup.scss` - Vanilla settings we change: the blue color, the largest heading, our own fonts

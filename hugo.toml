@@ -15,6 +15,16 @@ enableRobotsTXT = true
     kind = 'section'
     path = '{/guides,/help,/release-notes}'
 
+# The old Audio Handbook: a note on every page, not in search engines, last in the site search.
+[[cascade]]
+  [cascade.params]
+    topic = 'Audio Handbook (archive)'
+    archive = true
+  [cascade.sitemap]
+    disable = true
+  [cascade._target]
+    path = '/help/audio-handbook/**'
+
 [outputs]
   home = ['HTML', 'JSON']
 

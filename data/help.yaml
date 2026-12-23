@@ -3,5 +3,15 @@
 topics:
   - Getting started
   - Audio
-  - Audio Handbook
   - FAQ
+  - Audio Handbook (archive)
+
+# Pages in content/help/audio-handbook/ show this note at the top and this credit at the bottom.
+archive_note: >-
+  **This is an older guide.** Peter Reppert wrote it before Ubuntu Studio moved to PipeWire,
+  so some steps and screenshots will not match your system.
+  To set up audio today, see [Ubuntu Studio Audio Configuration](/audio-configuration/).
+archive_credit: >-
+  By Peter Reppert, from the [Ubuntu Community Help Wiki](https://help.ubuntu.com/community/UbuntuStudio/AudioHandbook),
+  under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+  We changed the layout, fixed a few typos and removed links that no longer work or that we could not check.
