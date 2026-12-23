@@ -6,14 +6,14 @@ enableRobotsTXT = true
 [taxonomies]
   tag = 'tags'
 
-# Folders for guides, help and release notes only sort the files, they are not pages.
+# Folders for guides, help, development and release notes only sort the files, they are not pages.
 [[cascade]]
   [cascade.build]
     render = 'never'
     list = 'never'
   [cascade._target]
     kind = 'section'
-    path = '{/guides,/help,/release-notes}'
+    path = '{/development,/guides,/help,/release-notes}'
 
 # The old Audio Handbook: a note on every page, not in search engines, last in the site search.
 [[cascade]]

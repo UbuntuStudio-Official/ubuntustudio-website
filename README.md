@@ -15,6 +15,7 @@ Search is static as well: Hugo generates `index.json` on every build and `/searc
 - `layouts/` - Hugo templates and shortcodes
 - `assets/` - styles, JS, and pictures
 - `static/` - fonts and older post images
+- `scripts/sync_wiki.py` - copies the development pages from the Ubuntu Wiki
 - `scripts/check_site.py` - checks built HTML for broken links, anchors, unused files, and `<h1>`/`<main>` tags
 
 ## Editing
@@ -28,6 +29,12 @@ Menu links are in `hugo.toml`. News posts go into `content/news/YYYY-MM-DD-slug.
 Add a page in Pages CMS under **Help**, or a file in `content/help/`. It needs `title`, `topic` and `weight`, the order inside the topic. The address is `/help/file-name/`. The page shows up in the menu on the left and on the Documentation tab of Help by itself. Topics and their order are in `data/help.yaml`.
 
 `content/help/audio-handbook/` is an older book, kept as an archive. Its pages have a note at the top and are hidden from search engines. Once a chapter is checked and updated, move its file to `content/help/`, set `topic`, and the note is gone. The note is in `data/help.yaml`, the pictures are in `assets/handbook/`.
+
+## Development pages
+
+`content/development/` is a copy of the [Ubuntu Wiki pages](https://wiki.ubuntu.com/Ubuntu_Studio/dev). Edit them on the wiki, changes made here are lost. Once a day `.github/workflows/sync-wiki.yml` runs `scripts/sync_wiki.py` and opens a pull request if something changed. Anyone can edit the wiki, so read the changes before you merge. To run it by hand: **Actions - Copy pages from the Ubuntu Wiki - Run workflow**.
+
+The list of pages is in `data/wiki.yaml`.
 
 ## Styles
 

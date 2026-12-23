@@ -1,0 +1,54 @@
+name: Copy pages from the Ubuntu Wiki
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: "sync-wiki"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: wiki-sync
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install tools
+        run: sudo apt-get update -q && sudo apt-get install -yq pandoc python3-yaml
+      - name: Copy the pages
+        run: /usr/bin/python3 scripts/sync_wiki.py
+      - name: Open or update the pull request
+        run: |
+          git add content/development
+          if git diff --cached --quiet; then
+            echo "No changes on the wiki"
+            exit 0
+          fi
+          # The same changes are already waiting in the pull request
+          if git fetch -q origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD -- content/development; then
+            echo "Nothing new since the last run"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git switch -c "$BRANCH"
+            git commit -m "Update development pages from the wiki"
+            git push --force origin "$BRANCH"
+            # Pull requests opened by a workflow do not start the build check, so start it here
+            gh workflow run hugo.yml --ref "$BRANCH"
+          fi
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$BRANCH" \
+              --title "Update development pages from the wiki" \
+              --body "The pages changed on the Ubuntu Wiki. Anyone can edit the wiki, so please read the changes before you merge."
+          fi

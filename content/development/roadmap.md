@@ -1,0 +1,74 @@
+---
+# Copied from the Ubuntu Wiki by scripts/sync_wiki.py. Edit the wiki page, not this file.
+title: "Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap"
+linkTitle: "Roadmap"
+url: "/development/roadmap/"
+weight: 20
+summary: "Dates and tasks for the next release."
+wiki: "Ubuntu_Studio/dev/roadmap"
+wiki_edited: "2026-12-21"
+---
+
+Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused on stability, seed/package maintenance, and team transition (larger application changes are planned for 27.10).
+
+## 2026-12-17 - Snapshot 2
+
+- [x] **Tech:** Fix failing tenacious daily ISO (`core26` / `gnome-core26` / `mesa-2604`, [MP #517904](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/517904) - restored green daily builds)
+- [x] **Tech:** Verify 20261215 ISO install and log Pass on [Test Observer](https://tests.ubuntu.com/#/images/42771)
+
+## 2026-12-17 to 2026-12-31 - Post-Snapshot 2 Cleanup
+
+- [x] **Tech:** Clean up tenacious seeds ([MP #518617](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518617) merged - removed typos, dead and transitional packages)
+- [x] **Tech:** Rebuild `ubuntustudio-meta` (27.04.3) against updated tenacious seeds ([LP #2193391](https://bugs.launchpad.net/bugs/2193391) - keeps metapackages in sync with cleaned seeds)
+- [x] **Tech:** Verify 20261219 tenacious ISO clean install and creative apps on [Test Observer](https://tests.ubuntu.com)
+- [ ] **Tech:** Fix `cpupower-gui` Balanced CPU frequency lock ([LP #2178313](https://bugs.launchpad.net/bugs/2178313) - stops CPU from getting stuck at low frequency; `1.0.0-6ubuntu5` in `tenacious-proposed`, SRUs ready for 26.10 and 26.04 LTS)
+- [ ] **Tech:** Sync `cpupower-gui` 1.0.2 from Debian ([Debian #1158327](https://bugs.debian.org/1158327) - brings upstream fixes and drops Ubuntu delta; `1.0.2-1` in Debian `unstable`, sync planned on `1.0.2-2`)
+- [ ] **Tech:** Sync `rtirq` 20240905 from Debian ([Salsa MR !3](https://salsa.debian.org/multimedia-team/rtirq/-/merge_requests/3), [LP #1914110](https://bugs.launchpad.net/bugs/1914110) - updates real-time audio IRQ priority handling for lower latency)
+- [ ] **Tech:** Fix `ubuntustudio-default-settings` panel and boot issues ([LP #2193454](https://bugs.launchpad.net/bugs/2193454), [LP #2193456](https://bugs.launchpad.net/bugs/2193456), [LP #2193458](https://bugs.launchpad.net/bugs/2193458) - fixes Plasma panel layout and default session setup)
+- [ ] **Tech:** Fix `blender` Extensions add-on error ([Debian #1151174](https://bugs.debian.org/1151174) - fixes Extensions tab failing to load out of the box, found in 27.04 testing)
+
+## 2027-01-01 to 2027-02-25 - Feature Freeze / Debian Import Freeze
+
+- [ ] **Creative:** Flag abandoned or broken apps in the current seed
+- [ ] **Creative:** Decide on remaining third-party snap in the seed (`gtk-theme-orchis`; `freeshow` dropped in [MP #518650](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518650) because it broke `core26` ISO builds)
+- [ ] **Creative:** Review website content (workflows section / blog series)
+- [ ] **Tech:** Add [`rtcqs`](https://codeberg.org/rtcqs/rtcqs) audio diagnostics tool to `ubuntustudio-audio-core` ([Debian #1158383](https://bugs.debian.org/1158383) - lets users check real-time audio readiness in one command)
+- [ ] **Tech:** Drop leftover `core24` snaps from tenacious seed once `firefox` settles on `core26` (reduces ISO size and removes duplicate runtime)
+- [ ] **Tech:** Test `ubuntustudio-installer` and `ubuntustudio-audio-config` on tenacious (verify out-of-the-box setup tools)
+- [ ] **Tech:** Monitor `update_excuses` for FTBFS / autopkgtest blockers (keep packages migrating cleanly into 27.04)
+- [ ] **Tech:** Test Snapshot 3 (2027-01-28) on [Test Observer](https://tests.ubuntu.com)
+
+## 2027-02-25 to 2027-03-18 - UI Freeze
+
+- [ ] **Creative:** Update current wallpaper with the 27.04 mascot
+- [ ] **Creative:** Review installer slides
+- [ ] **Tech:** Package updated artwork into `ubuntustudio-look`
+- [ ] **Tech:** Refresh `ubuntustudio-meta` after Debian Import Freeze
+
+## 2027-03-29 to 2027-04-01 - Beta Freeze / Beta Release
+
+- [ ] **Creative:** Onboard testers with access to team channels
+- [ ] **Joint:** Test Beta ISO (UEFI install, 26.10 -\> 27.04 upgrade, creative workflows) on [Test Observer](https://tests.ubuntu.com)
+- [ ] **Joint:** Review bugs together and fix release blockers
+
+## 2027-04-08 (Kernel Freeze) -\> 2027-04-15 (RC) -\> 2027-04-22 (Release)
+
+- [ ] **Tech:** Critical bug fixes only
+- [ ] **Tech:** Pull final package versions from ISO manifest
+- [ ] **Tech:** Test RC ISO on [Test Observer](https://tests.ubuntu.com)
+- [ ] **Creative:** Draft 27.04 Release Notes as we go
+- [ ] **Creative:** Sign off on RC in `#flavors:ubuntu.com`
+
+## Ongoing
+
+- Website, documentation, and social media maintenance
+- Onboarding new contributors and testers
+
+## References
+
+- [Official Ubuntu 27.04 (Tenacious T-Rex) Release Schedule](https://documentation.ubuntu.com/release-notes/27.04/schedule/)
+- [Ubuntu Discourse: Ubuntu Studio 27.04 (tenacious) roadmap discussion](https://discourse.ubuntu.com/t/ubuntu-studio-27-04-tenacious-roadmap-discussion/93266)
+- [Ubuntu Studio Access & Resources](/development/access/)
+- [Ubuntu Studio 27.04 Highlights](/development/highlights/)
+- [Ubuntu Studio ISO Testing Guide](/development/testing/)
+- [Ubuntu Test Observer (ISO verification)](https://tests.ubuntu.com)

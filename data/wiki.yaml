@@ -1,0 +1,26 @@
+# Ubuntu Wiki pages that scripts/sync_wiki.py copies to content/development/ once a day.
+# To add a page, add an entry here. When the next cycle starts, change the 27.04 page.
+site: https://wiki.ubuntu.com
+pages:
+  - wiki: Ubuntu_Studio/dev
+    file: overview
+    url: /development/
+    title: Development
+    menu: Overview
+    summary: Release planning, testing, and team resources.
+  - wiki: Ubuntu_Studio/dev/roadmap
+    file: roadmap
+    title: Roadmap
+    summary: Dates and tasks for the next release.
+  - wiki: Ubuntu_Studio/dev/27.04-highlights
+    file: highlights
+    title: 27.04 Highlights
+    summary: What is changing in the next release.
+  - wiki: Ubuntu_Studio/dev/testing
+    file: testing
+    title: ISO Testing Guide
+    summary: How to test daily images and report results.
+  - wiki: Ubuntu_Studio/dev/access
+    file: access
+    title: Access & Resources
+    summary: Launchpad teams, repositories, PPAs, and channels.

@@ -30,7 +30,8 @@ Join `ubuntu-studio-users@lists.ubuntu.com` for community discussions, volunteer
 {{< /cards >}}
 
 {{< links "Technical & testing resources:" >}}
-- [ISO Testing Guide](https://wiki.ubuntu.com/Ubuntu_Studio/dev/testing) - test daily {{< release "dev" "version" >}} images on real hardware
-- [{{< release "dev" "version" >}} Roadmap](https://wiki.ubuntu.com/Ubuntu_Studio/dev/roadmap) - current cycle goals and priorities
+- [ISO Testing Guide](/development/testing/) - test daily {{< release "dev" "version" >}} images on real hardware
+- [{{< release "dev" "version" >}} Roadmap](/development/roadmap/) - current cycle goals and priorities
+- [Development pages](/development/) - highlights of the next release, team repositories, PPAs, and channels
 - [Create a Launchpad account](https://help.launchpad.net/YourAccount/NewAccount) - required for bug triage and Ubuntu packaging
 {{< /links >}}

@@ -125,7 +125,7 @@ community:
         Try daily {dev} images on your hardware, verify audio and creative
         workflows, and report issues before release.
       link: ISO Testing Guide
-      url: https://wiki.ubuntu.com/Ubuntu_Studio/dev/testing
+      url: development/testing/
     - title: Help Other Creators
       text: >-
         Share your studio setup, answer questions on Ubuntu Discourse and
