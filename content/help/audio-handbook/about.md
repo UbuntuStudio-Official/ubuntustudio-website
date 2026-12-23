@@ -8,7 +8,7 @@ aliases:
   - /help/content/handbook/ubuntustudio-audiohandbook/
   - /help/content/handbook/UbuntuStudio--AudioHandbook--AboutThisBook/
 weight: 10
-summary: "An older book by Peter Reppert about recording music at home."
+summary: "Archived book by Peter Reppert about recording music at home."
 ---
 
 Peter Reppert wrote this handbook for people who want to record music at home with Ubuntu Studio. He gave it to the project, and it was kept on the community wiki. Thank you, Peter!
