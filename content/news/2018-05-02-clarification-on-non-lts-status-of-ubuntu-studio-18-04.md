@@ -16,4 +16,4 @@ What this means: There will be no further versions of the Ubuntu Studio 18.04 IS
 
 For the team, this means that our focus is on 18.10 going forward. We want to put a lot of energy into making it great and even looking to making some changes. We did not want to do this for 18.04 because with big changes comes bugs, and we don’t have the manpower to be chasing those bugs. 18.04 is a solid release that is evolutionary from 17.10. Evolutionary, not revolutionary.
 
-Please contribute. Find out how at [https://ubuntustudio.org/contribute](/contribute/)
+Please contribute. Find out how at [https://ubuntustudio.org/contribute](/get-involved/)

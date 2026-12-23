@@ -1,6 +1,8 @@
 ---
 title: "Getting Started"
 url: "/help/audio-handbook/getting-started/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--GettingStarted/
 weight: 20
 summary: "Gear on a budget, installing the system and connecting a sound card."
 ---
@@ -92,7 +94,7 @@ Making connections in JACK is covered in the next chapter. For now, return to JA
 
 ## Ubuntu Studio Audio Configuration
 
-In current Ubuntu Studio releases, Ubuntu Studio Audio Configuration is the main interface for configuring low-latency audio and JACK compatibility. Full documentation: [Ubuntu Studio Audio Configuration](/audio-configuration/).
+In current Ubuntu Studio releases, Ubuntu Studio Audio Configuration is the main interface for configuring low-latency audio and JACK compatibility. Full documentation: [Ubuntu Studio Audio Configuration](/help/audio-configuration/).
 
 ## Patchage
 

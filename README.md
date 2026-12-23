@@ -23,6 +23,8 @@ Search is static as well: Hugo generates `index.json` on every build and `/searc
 
 You can edit pages, news, and release info in the browser with Pages CMS (https://app.pagescms.org/) using your GitHub account, or edit the Markdown/YAML files in Git.
 
+To change the address of a page, change its `url` and add the old one to `aliases`, so old links keep working. Many `aliases` come from the WordPress site, please keep them.
+
 Menu links are in `hugo.toml`. News posts go into `content/news/YYYY-MM-DD-slug.md`.
 
 ## Help pages

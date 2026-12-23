@@ -1,6 +1,8 @@
 ---
 title: "Basic Recording for Musicians"
 url: "/help/audio-handbook/basic-recording/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--BasicRecordingForMusicians/
 weight: 40
 summary: "First recordings in Audacity and Ardour."
 ---

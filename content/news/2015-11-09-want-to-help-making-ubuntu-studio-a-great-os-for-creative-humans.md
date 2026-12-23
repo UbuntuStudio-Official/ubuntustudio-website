@@ -8,7 +8,7 @@ draft: false
 
 Most of the work we do **does not require any special skills**, so more or less **anyone can contribute**!
 
-To **start contributing right away**, simply read [ubuntustudio.org/contribute](/contribute/) and follow instructions. If you’d like to get up to speed on what is happening right now, please read on.
+To **start contributing right away**, simply read [ubuntustudio.org/contribute](/get-involved/) and follow instructions. If you’d like to get up to speed on what is happening right now, please read on.
 
 ## In order to survive as a volunteer project, we need contributors of all skill levels
 
@@ -30,13 +30,13 @@ We will need help in these areas:
 - Artwork (desktop look, website look)
 - Packaging and Application development
 
-If you think you can assist us in any way, please read [ubuntustudio.org/contribute](/contribute/) and begin from there!
+If you think you can assist us in any way, please read [ubuntustudio.org/contribute](/get-involved/) and begin from there!
 
 A more thorough information about the help we require can be found on our mail list at: [lists.ubuntu.com/archives/ubuntu-studio-devel/2015-October/006970.html](https://lists.ubuntu.com/archives/ubuntu-studio-devel/2015-October/006970.html)
 
 ## Project lead vote in January 2016
 
-Would you like to participate in deciding who is to lead the Ubuntu Studio project for a two year period, starting April 2016? Or, are you perhaps someone with the drive to take on the project yourself? In both cases, you should start by involving yourself in the [development process](/contribute/).
+Would you like to participate in deciding who is to lead the Ubuntu Studio project for a two year period, starting April 2016? Or, are you perhaps someone with the drive to take on the project yourself? In both cases, you should start by involving yourself in the [development process](/get-involved/).
 
 During the following weeks we are preparing the procedure for the whole thing. How candidacies are to be announced and evaluated, and how we do the actual vote. All of this is something you can participate in.
 

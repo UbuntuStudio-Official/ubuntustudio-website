@@ -10,7 +10,7 @@ hero:
   button: Download Ubuntu Studio
   button_url: download/
   link: Getting Started
-  link_url: getting-started/
+  link_url: help/getting-started/
   image: /screenshots/hero_final_2.png
   alt: >-
     Ubuntu Studio {dev} on KDE Plasma 6 running Ardour 9, LSP Gate Mono,
@@ -30,7 +30,7 @@ suites:
         PipeWire low-latency audio with Ardour, Audacity, Carla, Hydrogen,
         Guitarix, and 200+ free plugins.
       link_label: All audio apps
-      link_url: tour/#audio
+      link_url: features/#audio
       guides: []
     - name: Graphics
       subtitle: Draw · Design · 3D
@@ -38,7 +38,7 @@ suites:
         Digital painting, vector illustration, photo retouching, and 3D modeling
         with Krita, Inkscape, GIMP, and Blender.
       link_label: All graphics apps
-      link_url: tour/#graphics
+      link_url: features/#graphics
       guides: []
     - name: Video
       subtitle: Edit · Animate · Stream
@@ -46,7 +46,7 @@ suites:
         Multi-track timeline editing, visual effects, and live streaming with
         Kdenlive, OBS Studio, Blender, and FFmpeg.
       link_label: All video apps
-      link_url: tour/#video
+      link_url: features/#video
       guides: []
     - name: Photography
       subtitle: RAW · Edit · Organize
@@ -54,7 +54,7 @@ suites:
         Import from your camera, manage large photo libraries, and develop RAW
         files with Darktable, digiKam, and GIMP.
       link_label: All photo apps
-      link_url: tour/#photography
+      link_url: features/#photography
       guides: []
     - name: Publishing
       subtitle: Layout · Print · E-books
@@ -62,7 +62,7 @@ suites:
         Design print books, posters, brochures, and e-books for any reader using
         Scribus, LibreOffice, and Calibre.
       link_label: All publishing apps
-      link_url: tour/#publishing
+      link_url: features/#publishing
       guides: []
 compare:
   title: Coming from Windows or macOS?
@@ -74,35 +74,35 @@ compare:
   items:
     - legacy: Adobe Photoshop / Affinity Photo
       app: GIMP & Krita
-      url: tour/#graphics
+      url: features/#graphics
       covers: Photo retouching, digital painting, layers, and graphics tablets
     - legacy: Premiere Pro / Final Cut
       app: Kdenlive
-      url: tour/#video
+      url: features/#video
       covers: Multi-track video editing, effects, and hardware-accelerated export
     - legacy: Pro Tools / Logic Pro / Cubase
       app: Ardour & Carla
-      url: tour/#audio
+      url: features/#audio
       covers: Multi-track recording, mixing, mastering, MIDI, and LV2/VST plugins
     - legacy: Adobe Audition
       app: Audacity
-      url: tour/#audio
+      url: features/#audio
       covers: Waveform editing, podcast production, noise reduction, and batch export
     - legacy: Maya / 3ds Max / Cinema 4D
       app: Blender
-      url: tour/#graphics
+      url: features/#graphics
       covers: 3D modeling, sculpting, animation, VFX, and GPU rendering
     - legacy: Adobe Lightroom / Capture One
       app: Darktable & digiKam
-      url: tour/#photography
+      url: features/#photography
       covers: Non-destructive RAW photo development and photo library management
     - legacy: Illustrator / Affinity Designer
       app: Inkscape
-      url: tour/#graphics
+      url: features/#graphics
       covers: Vector graphics, logos, SVG design, and print layouts
     - legacy: Adobe InDesign / Affinity Publisher
       app: Scribus & LibreOffice
-      url: tour/#publishing
+      url: features/#publishing
       covers: Desktop publishing, print-ready PDFs, books, and e-book production
     - legacy: Reaper, Bitwig, OBS, Blender
       app: Same apps, native on Linux
@@ -119,16 +119,16 @@ community:
         Maintain multimedia packages in Debian and Ubuntu, improve Ubuntu Studio
         Installer and Audio Configuration, or triage bugs on Launchpad.
       link: Get Involved
-      url: contribute/
+      url: get-involved/
     - title: Test {dev} ISOs
       text: >-
         Try daily {dev} images on your hardware, verify audio and creative
         workflows, and report issues before release.
       link: ISO Testing Guide
-      url: development/testing/
+      url: get-involved/development/testing/
     - title: Help Other Creators
       text: >-
         Share your studio setup, answer questions on Ubuntu Discourse and
         Matrix, or help improve user documentation and artwork.
       link: Community & Support
-      url: support/
+      url: help/

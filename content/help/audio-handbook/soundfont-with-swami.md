@@ -1,6 +1,8 @@
 ---
 title: "Creating Your Own SoundFont with Swami"
 url: "/help/audio-handbook/soundfont-with-swami/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--CreateSoundFontSwami/
 weight: 80
 summary: "Turning your own samples into an instrument."
 ---

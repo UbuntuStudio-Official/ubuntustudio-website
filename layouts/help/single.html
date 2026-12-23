@@ -1,4 +1,4 @@
 {{ define "main" }}
-{{- $crumbs := slice (dict "name" "Help" "url" "support/") (dict "name" (.Params.topic | default "Documentation") "url" "support/#docs") }}
+{{- $crumbs := slice (dict "name" "Help" "url" "help/") (dict "name" (.Params.topic | default "Documentation") "url" "help/#docs") }}
 {{- partial "docs-page.html" (dict "page" . "topics" (partialCached "help-topics.html" "help") "label" "Help topics" "crumbs" $crumbs) }}
 {{ end }}

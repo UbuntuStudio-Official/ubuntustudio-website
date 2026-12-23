@@ -30,7 +30,7 @@ A common piece of feedback we hear is that people prefer to start with a lean ba
 
 Ubuntu Studio includes a **minimal install** option in the installer, and has since 24.10! This gives you the Ubuntu Studio desktop experience: the theme, the audio configuration and the optimized settings without the full suite of creative applications. From there, you can use **Ubuntu Studio Installer** to add exactly the workflows you want: audio, graphics, video, photography, or publishing; à la carte.
 
-Alternatively, if you’re already running Kubuntu, Ubuntu, Lubuntu, Xubuntu, or any other [official Ubuntu flavor](https://ubuntu.com/desktop/flavours), you don’t have to reinstall at all. Just install the [Ubuntu Studio Installer](/ubuntu-studio-installer/) package and pick the components you need. This has always been an option, but we want to make sure everyone knows about it.
+Alternatively, if you’re already running Kubuntu, Ubuntu, Lubuntu, Xubuntu, or any other [official Ubuntu flavor](https://ubuntu.com/desktop/flavours), you don’t have to reinstall at all. Just install the [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) package and pick the components you need. This has always been an option, but we want to make sure everyone knows about it.
 
 The full install remains available for those who want a complete creative workstation out of the box, and that’s a perfectly valid choice too.
 
@@ -77,7 +77,7 @@ There are many other improvements, too numerous to list here. We encourage you t
 
 Please test using the test cases on [https://iso.qa.ubuntu.com](https://iso.qa.ubuntu.com/). All you need is a [Launchpad](https://launchpad.net/) account to get started.
 
-Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. [Go here](/contribute/) to see how you can contribute financially (options are also in the sidebar).
+Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. [Go here](/get-involved/) to see how you can contribute financially (options are also in the sidebar).
 
 ## Frequently Asked Questions {#frequently-asked-questions}
 
@@ -93,6 +93,6 @@ We are working with Canonical to make sure that the quality of snaps goes up wit
 
 **Q: If I install this Beta release, will I have to reinstall when the final release comes out?** A: No. If you keep it updated, your installation will automatically become the final release.
 
-**Q: Will you make an ISO with {my favorite desktop environment}?** A: To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/ubuntu-studio-installer/) to get Ubuntu Studio — which does *not* convert that flavor to Ubuntu Studio but adds its benefits.
+**Q: Will you make an ISO with {my favorite desktop environment}?** A: To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) to get Ubuntu Studio — which does *not* convert that flavor to Ubuntu Studio but adds its benefits.
 
 **Q: What if I don’t want all these packages installed on my machine?** A: See the “Only Install What You Need” section above. Use the minimal install option and then add only the workflows you want with Ubuntu Studio Installer.

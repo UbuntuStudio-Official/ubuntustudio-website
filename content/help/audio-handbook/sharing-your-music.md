@@ -1,6 +1,8 @@
 ---
 title: "Sharing Your Music"
 url: "/help/audio-handbook/sharing-your-music/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--SharingMusic/
 weight: 90
 summary: "Licences, royalties, CDs and sheet music."
 ---

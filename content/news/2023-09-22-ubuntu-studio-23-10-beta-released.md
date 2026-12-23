@@ -23,7 +23,7 @@ Full updated information, including **Upgrade Instructions,** are available in t
 ## New Features This Release
 
 - **PipeWire**‘s JACK support is now drastically improved and includes a real-time bridge between the JACK and ALSA components of PipeWire, and continues to improve with every release. Version 0.3.79
-- **Ubuntu Studio Installer** now includes an **[Ubuntu Studio Audio Configuration](/audio-configuration/)** utility for fine-tuning the PipeWire setup or changing the configuration altogether. Version 1.9
+- **Ubuntu Studio Installer** now includes an **[Ubuntu Studio Audio Configuration](/help/audio-configuration/)** utility for fine-tuning the PipeWire setup or changing the configuration altogether. Version 1.9
 - **QPrompt** is now, while not included in the Ubuntu Studio .iso image, available in the repositories. QPrompt is free teleprompter software for video recording and television studios. Version 1.1.6
 
 ## Major Package Upgrades
@@ -52,7 +52,7 @@ Additionally, the main Ubuntu release notes contain more generic issues: <https:
 
 Please test using the test cases on <https://iso.qa.ubuntu.com>. All you need is a [Launchpad](https://launchpad.net) account to get started.
 
-Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. See [this post](/2023/09/a-message-from-the-project-lead/) as to the reasons why and [go here](/contribute/) to see how you can contribute financially (options are also in the sidebar).
+Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. See [this post](/2023/09/a-message-from-the-project-lead/) as to the reasons why and [go here](/get-involved/) to see how you can contribute financially (options are also in the sidebar).
 
 ## Frequently Asked Questions
 
@@ -65,7 +65,7 @@ Additionally, Freeshow is an Electron-based application. Electron-based applicat
 **A:** No. If you keep it updated, your installation will automatically become the final release. However, if Audacity returns to the Ubuntu repositories before final release, then you might end-up with a double-installation of Audacity. Removal instructions of one or the other will be made available in a future post.
 
 **Q**: Will you make an ISO with {my favorite desktop environment}?  
-**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/ubuntu-studio-installer/) to get Ubuntu Studio.
+**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) to get Ubuntu Studio.
 
 **Q:** What if I don’t want all these packages installed on my machine?  
 **A:** Simply use the **Ubuntu Studio Installer** to remove the features of Ubuntu Studio you don’t want or need!

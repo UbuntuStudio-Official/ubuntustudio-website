@@ -57,7 +57,7 @@ Additionally, the main Ubuntu release notes contain more generic issues: <https:
 
 Please test using the test cases on <https://iso.qa.ubuntu.com>. All you need is a [Launchpad](https://launchpad.net) account to get started.
 
-**Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. [Go here](/contribute/) to see how you can contribute financially (options are also here in the sidebar).**
+**Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. [Go here](/get-involved/) to see how you can contribute financially (options are also here in the sidebar).**
 
 ## Frequently Asked Questions
 
@@ -76,7 +76,7 @@ We are working with Canonical to make sure that the quality of snaps goes up wit
 **A:** No. If you keep it updated, your installation will automatically become the final release.
 
 **Q**: Will you make an ISO with {my favorite desktop environment}?  
-**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
+**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
 
 **Q:** What if I don’t want all these packages installed on my machine?  
 **A:** We now include a minimal install option. Install using the minimal install option, then use **Ubuntu Studio Installer** to install what you need for your very own content creation studio.

@@ -1,6 +1,8 @@
 ---
 title: "Mixing and Mastering"
 url: "/help/audio-handbook/mixing-and-mastering/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--MixingMastering/
 weight: 70
 summary: "What mastering is and how it differs from mixing."
 ---

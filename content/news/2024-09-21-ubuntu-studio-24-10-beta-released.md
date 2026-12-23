@@ -24,10 +24,10 @@ Full updated information, including **Upgrade Instructions,** are available in t
 
 - **Plasma 6.1** is now the default desktop environment, an upgrade from Plasma 5.27. This may have some unknown bugs that we’re ironing out as we go along, along with theming.
 - **Ubuntu’s Generic Kernel** is now capable of the same low latency processing as Ubuntu’s lowlatency kernel when certain boot parameters are used. Additionally, the lowlatency kernel is eventually going to be deprecated. With this in mind, we have switched to the generic kernel with the low latency boot parameters enabled by default. These boot parameters can be tweaked in **Ubuntu Studio Audio Configuation**.
-- **Minimal Install Option** for new installations. This allows users to install Ubuntu Studio and customize what they need later with **[Ubuntu Studio Installer](/ubuntu-studio-installer/)**.
+- **Minimal Install Option** for new installations. This allows users to install Ubuntu Studio and customize what they need later with **[Ubuntu Studio Installer](/help/ubuntu-studio-installer/)**.
 - **Orchis** is now our default theme, which replaces Materia, our default theme since 19.04. Materia has stopped development, so we decided to
 - **PipeWire** continues to improve with every release and now includes FFADO support. Version 1.2.3
-- **Ubuntu Studio Installer**‘s included **[Ubuntu Studio Audio Configuration](/audio-configuration/)** utility for fine-tuning the PipeWire setup now includes the ability to create or remove a dummy audio input device. Version 1.30
+- **Ubuntu Studio Installer**‘s included **[Ubuntu Studio Audio Configuration](/help/audio-configuration/)** utility for fine-tuning the PipeWire setup now includes the ability to create or remove a dummy audio input device. Version 1.30
 - The legacy **PulseAudio/JACK** has been deprecated and discontinued, is no longer supported, and is no longer an option to use. Going forward, PipeWire or JACK are the only options. PipeWire’s JACK integration can be disabled from Ubuntu Studio Audio Configuration to use JACK by itself with QJackCtl, or via other means.
 
 ## Major Package Upgrades
@@ -58,7 +58,7 @@ Additionally, the main Ubuntu release notes contain more generic issues: <https:
 
 Please test using the test cases on <https://iso.qa.ubuntu.com>. All you need is a [Launchpad](https://launchpad.net) account to get started.
 
-Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. [Go here](/contribute/) to see how you can contribute financially (options are also in the sidebar).
+Additionally, we need financial contributions. Our project lead, Erich Eickmeyer, is working long hours on this project and trying to generate a part-time income. [Go here](/get-involved/) to see how you can contribute financially (options are also in the sidebar).
 
 ## Frequently Asked Questions
 
@@ -77,7 +77,7 @@ We are working with Canonical to make sure that the quality of snaps goes up wit
 **A:** No. If you keep it updated, your installation will automatically become the final release. However, if Audacity returns to the Ubuntu repositories before final release, then you might end-up with a double-installation of Audacity. Removal instructions of one or the other will be made available in a future post.
 
 **Q**: Will you make an ISO with {my favorite desktop environment}?  
-**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
+**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
 
 **Q:** What if I don’t want all these packages installed on my machine?  
 **A:** We now include a minimal install option. Install using the minimal install option, then use **Ubuntu Studio Installer** to install what you need for your very own content creation studio.

@@ -2,7 +2,7 @@
 # Copied from the Ubuntu Wiki by scripts/sync_wiki.py. Edit the wiki page, not this file.
 title: "Access & Resources"
 linkTitle: "Access & Resources"
-url: "/development/access/"
+url: "/get-involved/development/access/"
 weight: 50
 summary: "Launchpad teams, repositories, PPAs, and channels."
 wiki: "Ubuntu_Studio/dev/access"

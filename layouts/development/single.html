@@ -1,5 +1,5 @@
 {{ define "main" }}
 {{- $topics := slice (dict "name" "Development" "pages" (sort (where site.RegularPages "Section" "development") "Weight")) }}
-{{- $crumbs := slice (dict "name" "Get Involved" "url" "contribute/") (dict "name" "Development" "url" "development/") }}
+{{- $crumbs := slice (dict "name" "Get Involved" "url" "get-involved/") (dict "name" "Development" "url" "get-involved/development/") }}
 {{- partial "docs-page.html" (dict "page" . "topics" $topics "label" "Development pages" "crumbs" $crumbs "wide" true) }}
 {{ end }}

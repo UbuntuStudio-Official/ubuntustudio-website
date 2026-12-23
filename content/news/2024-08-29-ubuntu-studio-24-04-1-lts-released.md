@@ -38,4 +38,4 @@ Right now we mostly need financial contributions and donations. As stated before
 
 Therefore, if you find Ubuntu Studio useful and can find it in your heart to give what you think it’s worth and then some, please do give.
 
-Ways to donate can be found in the sidebar as well as at [ubuntustudio.org/contribute](/contribute/).
+Ways to donate can be found in the sidebar as well as at [ubuntustudio.org/contribute](/get-involved/).

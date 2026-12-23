@@ -22,7 +22,7 @@ You can get the installation images at our [download](/download/) page!
 
 ## Want to help out?
 
-Ubuntu Studio is maintained by a very small team and we are actively seeking new contributors. We are looking for **developers**, **packagers** and **testers**. Even if you are interested in contributing outside these areas, please do not hesitate to reach out. Your contribution is precious regardless of your field of activity. We are open to volunteers with all expertise levels. Just head over to our [contribute](/contribute/) page to find out how to get started.
+Ubuntu Studio is maintained by a very small team and we are actively seeking new contributors. We are looking for **developers**, **packagers** and **testers**. Even if you are interested in contributing outside these areas, please do not hesitate to reach out. Your contribution is precious regardless of your field of activity. We are open to volunteers with all expertise levels. Just head over to our [contribute](/get-involved/) page to find out how to get started.
 
 ## Found a bug?
 

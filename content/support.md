@@ -1,8 +1,20 @@
 ---
 title: "Help & Support"
-url: "/support/"
+url: "/help/"
 nav_active: "Help"
-aliases: ["/help/"]
+aliases:
+  - /support/
+  - /help/content/support/
+  - /help/content/support/UbuntuStudio--FindingSoftware/
+  - /help/content/support/UbuntuStudio--RealTimeKernel/
+  - /help/content/support/UbuntuStudio--SupportedHardware/
+  - /help/content/support/UbuntuStudio--TroubleShooting/
+  - /help/content/support/UbuntuStudio--UsingTheTerminal/
+  - /help/content/reference/UbuntuStudio--Resources/
+  - /help/content/community/UbuntuStudio--IRC/
+  - /help/content/community/UbuntuStudio--SilentIRC/
+  - /help/content/handbook/
+  - /help/content/tips/
 ---
 
 {{< intro >}}
@@ -69,10 +81,10 @@ Ubuntu Studio is not supported inside virtual machines for production work. Low-
 {{< tab id="start" title="Getting Started" >}}
 
 {{< cards >}}
-{{< card tag="Fresh install" title="Getting Started (5 Steps)" button="Open 5-Step Guide" url="getting-started/" >}}
+{{< card tag="Fresh install" title="Getting Started (5 Steps)" button="Open 5-Step Guide" url="help/getting-started/" >}}
 Step-by-step path from downloading the ISO to creating a bootable USB stick, testing live without touching your drive, checking audio, and opening your first project.
 {{< /card >}}
-{{< card tag="Already on Ubuntu?" title="Ubuntu Studio Installer" button="Open Installer Guide" url="ubuntu-studio-installer/" style="secondary" >}}
+{{< card tag="Already on Ubuntu?" title="Ubuntu Studio Installer" button="Open Installer Guide" url="help/ubuntu-studio-installer/" style="secondary" >}}
 Keep your existing Ubuntu, Kubuntu, or Xubuntu desktop and add Ubuntu Studio creative suites and low-latency audio without reinstalling.
 {{< /card >}}
 {{< /cards >}}
@@ -80,7 +92,7 @@ Keep your existing Ubuntu, Kubuntu, or Xubuntu desktop and add Ubuntu Studio cre
 {{< links "Useful links before installing:" >}}
 - [Download Ubuntu Studio {{< release "lts" "label" >}}](/download/#lts)
 - [System Requirements](/download/#requirements) (CPU, RAM, disk space)
-- [Features & App Tour](/tour/) (see all included creative apps)
+- [Features & App Tour](/features/) (see all included creative apps)
 - [How to create a bootable USB stick](https://ubuntu.com/tutorials/install-ubuntu-desktop#3-create-a-bootable-usb-stick)
 {{< /links >}}
 

@@ -1,6 +1,8 @@
 ---
 title: "Sound Synthesis 101"
 url: "/help/audio-handbook/sound-synthesis/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--SoundSynthesis101/
 weight: 100
 summary: "How synthesizers work, with a few patches to try."
 ---

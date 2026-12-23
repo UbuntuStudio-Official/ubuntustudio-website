@@ -32,7 +32,7 @@ Upgrades from 24.04 LTS should be enabled within a month after release, so we ap
 
 ### Minimal Installation
 
-We have now implemented minimal installations in the system installer. This will let you install a minimal desktop to get going and then install what you need via [Ubuntu Studio Installer](/ubuntu-studio-installer/). This will make a faster installation process and lets you customize what you need for your personal Studio.
+We have now implemented minimal installations in the system installer. This will let you install a minimal desktop to get going and then install what you need via [Ubuntu Studio Installer](/help/ubuntu-studio-installer/). This will make a faster installation process and lets you customize what you need for your personal Studio.
 
 Unfortunately, at least for the time being, we also had to get rid of the default shortcuts in the panel since it would cause an error when loading without the applications being installed. A solution for this is coming in 25.04.
 
@@ -42,7 +42,7 @@ Unfortunately, at least for the time being, we also had to get rid of the defaul
 
 The Generic Ubuntu Kernel is now [fully capable of low-latency workloads](https://discourse.ubuntu.com/t/fine-tuning-the-ubuntu-24-04-kernel-for-low-latency-throughput-and-power-efficiency/44834). As such, with this release, **we have switched from the LowLatency Kernel to the Generic Kernel** with the boot options to enable the low-latency configuration enabled by default.
 
-These options can be changed via [Ubuntu Studio Audio Configuration](/audio-configuration/) and customized depending on your use-case and your workload. If you don’t need the low-latency and wish to have a computer that is more energy-efficient, you may wish to turn off all three options. The choice is yours.
+These options can be changed via [Ubuntu Studio Audio Configuration](/help/audio-configuration/) and customized depending on your use-case and your workload. If you don’t need the low-latency and wish to have a computer that is more energy-efficient, you may wish to turn off all three options. The choice is yours.
 
 ### Plasma 6
 
@@ -62,7 +62,7 @@ As you can see from the screenshot, it has more vivid colors, round corners, and
 
 This release contains **PipeWire 1.2**. With PipeWire 1.2, FireWire devices requiring FFADO are supported. *Do note that the Ubuntu Studio team does not have any FireWire devices and could not test this.*
 
-PipeWire’s JACK compatibility is configured to use out-of-the-box and is zero-latency internally. System latency is configurable via [Ubuntu Studio Audio Configuration](/audio-configuration/).
+PipeWire’s JACK compatibility is configured to use out-of-the-box and is zero-latency internally. System latency is configurable via [Ubuntu Studio Audio Configuration](/help/audio-configuration/).
 
 However, if you would rather use straight JACK 2 instead, that’s also possible. Ubuntu Studio Audio Configuration can disable and enable PipeWire’s JACK compatibility on-the-fly. From there, you can simply use JACK via QJackCtl.
 
@@ -82,7 +82,7 @@ To help support Ardour’s funding, you may obtain later versions directly from 
 
 Ubuntu Studio Audio Configuration’s Dummy Audio Device now also has a much-requested **Dummy Audio Input**.
 
-Additionally as described above, Ubuntu Studio Audio Configuration has an option to configure the default boot parameters that are commonly used to enable the low-latency capabilities of the Linux kernel used in Ubuntu. For more information about that, see the [Ubuntu Studio Audio Configuration](/audio-configuration/) page.
+Additionally as described above, Ubuntu Studio Audio Configuration has an option to configure the default boot parameters that are commonly used to enable the low-latency capabilities of the Linux kernel used in Ubuntu. For more information about that, see the [Ubuntu Studio Audio Configuration](/help/audio-configuration/) page.
 
 ## We’re back on Matrix
 
@@ -106,14 +106,14 @@ Additionally, Freeshow is an Electron-based application. Electron-based applicat
 We have additional snaps that are Ubuntu-specific, such as the Firmware Updater and the Security Center. Contrary to popular myth, Ubuntu does not have any plans to switch all packages to snaps, nor do we.
 
 **Q**: Will you make an ISO with {my favorite desktop environment}?  
-**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
+**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
 
 **Q:** What if I don’t want all these packages installed on my machine?  
 **A:** Simply use the **Ubuntu Studio Installer** to remove the features of Ubuntu Studio you don’t want or need!
 
 ## Get Involved!
 
-A wonderful way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/contribute/)
+A wonderful way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/get-involved/)
 
 Our project leader, Erich Eickmeyer, is now working on Ubuntu Studio at least part-time, and is hoping that the users of Ubuntu Studio can give enough to generate a monthly part-time income. We’re not there, but if every Ubuntu Studio user donated monthly, we’d be there! Your donations are appreciated! If other distributions can do it, surely we can! See the sidebar for ways to give!
 

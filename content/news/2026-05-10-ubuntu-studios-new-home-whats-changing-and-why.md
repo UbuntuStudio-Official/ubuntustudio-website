@@ -54,7 +54,7 @@ We’re also not rewriting the documentation wholesale. The content of the mirro
 
 ## Where to Find Everything
 
-- Help pages: [ubuntustudio.org/help/](/support/)
+- Help pages: [ubuntustudio.org/help/](/help/)
 - Developer wiki: [ubuntustudio.org/wiki/](https://wiki.ubuntu.com/Ubuntu_Studio)
 - GitHub repository: [github.com/UbuntuStudio-Official/ubuntustudio-website](https://github.com/UbuntuStudio-Official/ubuntustudio-website)
 

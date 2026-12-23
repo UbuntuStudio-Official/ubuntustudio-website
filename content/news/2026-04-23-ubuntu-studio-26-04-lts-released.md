@@ -45,7 +45,7 @@ The default layout for new installs was selected by community vote. For backgrou
 
 ### Installer and configuration tools modernized
 
-[Ubuntu Studio Installer](/ubuntu-studio-installer/) and [Ubuntu Studio Audio Configuration](/audio-configuration/) were completely rewritten, with modern interfaces and desktop-aware behavior.
+[Ubuntu Studio Installer](/help/ubuntu-studio-installer/) and [Ubuntu Studio Audio Configuration](/help/audio-configuration/) were completely rewritten, with modern interfaces and desktop-aware behavior.
 
 This is more than a visual refresh. Both tools were rebuilt from the ground up in Python with dual GTK4 and Qt6 frontends, and automatically select the interface that best matches your desktop environment.
 
@@ -53,7 +53,7 @@ Internationalization also took a major leap forward: both tools now include tran
 
 ### Audio production gets more powerful
 
-[Ubuntu Studio Audio Configuration](/audio-configuration/) now includes built-in support for FFADO FireWire devices and simpler PipeWire tuning through menus instead of manual entry.
+[Ubuntu Studio Audio Configuration](/help/audio-configuration/) now includes built-in support for FFADO FireWire devices and simpler PipeWire tuning through menus instead of manual entry.
 
 For musicians and engineers using professional FireWire interfaces, FFADO support improves compatibility with legacy-but-still-essential studio hardware without extra manual setup.
 
@@ -117,7 +117,7 @@ One topic we often see in community discussions is package “bloat”: some use
 
 Both approaches are fully supported.
 
-If you want a lightweight starting point, choose the minimal install option during installation. This option has been available since 24.10. You will get the Ubuntu Studio desktop experience, theming, and core configuration, then add only the workflows you want using [Ubuntu Studio Installer](/ubuntu-studio-installer/) (audio, video, graphics, photography, and publishing).
+If you want a lightweight starting point, choose the minimal install option during installation. This option has been available since 24.10. You will get the Ubuntu Studio desktop experience, theming, and core configuration, then add only the workflows you want using [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) (audio, video, graphics, photography, and publishing).
 
 If you want a complete creative workstation out of the box, the full install remains available.
 
@@ -212,10 +212,10 @@ If Ubuntu Studio helps your creative work, your teaching, your studio, or your c
 
 You can support Ubuntu Studio here:
 
-[https://ubuntustudio.org/contribute/](/contribute/)
+[https://ubuntustudio.org/contribute/](/get-involved/)
 
 ## Get Involved
 
 Ubuntu Studio is a community project driven by volunteers. If you would like to contribute your time through packaging, documentation, testing, user support, or promotion, we would love your help:
 
-[https://ubuntustudio.org/contribute/](/contribute/)
+[https://ubuntustudio.org/contribute/](/get-involved/)
