@@ -19,7 +19,7 @@
 {{- end }}
 {{- with site.GetPage "/news" }}{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="Ubuntu Studio News" href="{{ .Permalink }}"/>{{ end }}{{ end }}
 <meta content="Ubuntu Studio" property="og:site_name"/>
-<meta content="{{ "assets/ubuntu-studio-share.png" | absURL }}" property="og:image"/>
+<meta content="{{ "assets/ubuntu-studio-logo.png" | absURL }}" property="og:image"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="Ubuntu Studio logo" property="og:image:alt"/>
