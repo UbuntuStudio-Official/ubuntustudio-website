@@ -1,7 +1,9 @@
 ---
 title: "Ubuntu Studio Installer"
 url: "/ubuntu-studio-installer/"
-nav_active: ""
+topic: "Getting started"
+weight: 20
+summary: "Add Ubuntu Studio apps to Ubuntu or another flavor you already use."
 ---
 
 **Ubuntu Studio Installer** can add Ubuntu Studio’s benefits to any installation of [**Ubuntu or its official flavors**](https://ubuntu.com/download/flavours)\* so that you can use whatever desktop environment you prefer and gives you a curated selection of packages to fit your workflow, whether you’re a graphic artist, audio engineer, musician, publisher, photographer, or video producer.

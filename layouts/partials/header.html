@@ -1,5 +1,5 @@
 {{- $active := .Params.nav_active | default "" -}}
-{{- if eq .Section "news" }}{{ $active = "News" }}{{ end -}}
+{{- if eq .Section "news" }}{{ $active = "News" }}{{ else if eq .Section "help" }}{{ $active = "Help" }}{{ end -}}
 <header id="navigation" class="p-navigation is-sticky is-dark">
 <div class="p-navigation__row--25-75">
 <div class="p-navigation__banner">

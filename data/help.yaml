@@ -1,0 +1,7 @@
+# Topics of the help pages, in the order they are shown.
+# A new topic also goes to the "topic" list in .pages.yml.
+topics:
+  - Getting started
+  - Audio
+  - Audio Handbook
+  - FAQ

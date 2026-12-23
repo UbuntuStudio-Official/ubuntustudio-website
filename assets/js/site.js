@@ -59,6 +59,25 @@
     menuButton?.addEventListener('click', () => {
         setMenu(menuButton.getAttribute('aria-expanded') !== 'true');
     });
+    const helpMenu = document.getElementById('help-menu');
+    const helpButton = helpMenu?.querySelector('.p-side-navigation__toggle');
+    const helpClose = helpMenu?.querySelector('.p-side-navigation__toggle--in-drawer');
+    function setHelpMenu(open) {
+        helpMenu.classList.toggle('is-drawer-expanded', open);
+        helpMenu.classList.toggle('is-drawer-hidden', !open);
+        helpButton.setAttribute('aria-expanded', String(open));
+        (open ? helpClose : helpButton).focus();
+    }
+    if (helpMenu) {
+        helpMenu.classList.add('is-drawer-hidden');
+        helpButton.addEventListener('click', () => setHelpMenu(true));
+        helpClose.addEventListener('click', () => setHelpMenu(false));
+        helpMenu.querySelector('.p-side-navigation__overlay').addEventListener('click', () => setHelpMenu(false));
+        helpMenu.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && helpMenu.classList.contains('is-drawer-expanded')) setHelpMenu(false);
+        });
+    }
+
     document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && menuButton?.getAttribute('aria-expanded') === 'true') {
             setMenu(false);

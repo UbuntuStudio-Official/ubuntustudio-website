@@ -1,0 +1,13 @@
+{{- /* List of all help pages by topic: {{< help-pages >}}. New pages from content/help show up by themselves. */ -}}
+<div class="us-columns">
+{{- range partialCached "help-topics.html" "help" }}
+<div>
+<h2 class="p-heading--4">{{ .name }}</h2>
+<ul class="p-list--divided">
+{{- range .pages }}
+<li class="p-list__item"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ with .Params.summary }}<br/>{{ . }}{{ end }}</li>
+{{- end }}
+</ul>
+</div>
+{{- end }}
+</div>
