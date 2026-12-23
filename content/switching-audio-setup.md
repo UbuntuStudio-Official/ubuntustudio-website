@@ -2,6 +2,10 @@
 title: "Switching Audio Setup"
 url: "/switching-audio-setup/"
 nav_active: "Help"
+summary: "Old page about switching between PulseAudio, PipeWire, and JACK. Not needed since Ubuntu Studio 24.04."
+noindex: true
+sitemap:
+  disable: true
 ---
 
 ***NOTE: As of Ubuntu Studio 24.04, this page no longer applies as PipeWire has become much more robust. However, this page does exist for historical and contextual purposes.***

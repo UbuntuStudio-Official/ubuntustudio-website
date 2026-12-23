@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Audio Engineers"
 url: "/ubuntu-studio-for-audio-engineers/"
 nav_active: "Features"
+summary: "Record, edit, mix, and master with Ardour and other free tools on a system set up for low-latency audio."
 ---
 
 {{< image src="audio-engineers-hero-6c7d0045a6.jpg" alt="A modern music studio featuring a curved mixing desk, two studio monitors on stands, a computer, and various audio equipment, illuminated by LED lighting." width=1024 align="center" caption=`*Photo: Dayron Villaverde, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Recording_studio_console_for_DAW_work_(2016-03-23_15.01.29_by_DayronV_@pixabay_1290087).jpg)*` >}}

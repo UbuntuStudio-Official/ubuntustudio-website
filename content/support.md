@@ -22,6 +22,7 @@ aliases:
   - /help/content/support/ubuntustudio-usingtheterminal/
   - /help/content/community/ubuntustudio-silentirc/
   - /help/content/reference/ubuntustudio-resources/
+summary: "Guides, answers to common questions, and places to ask for help with Ubuntu Studio."
 ---
 
 {{< intro >}}

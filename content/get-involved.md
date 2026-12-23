@@ -9,6 +9,7 @@ aliases:
   - /help/content/community/UbuntuStudio--Community/
   - /help/content/community/UbuntuStudio--JoinTheTeam/
 nav_active: "Get Involved"
+summary: "Help make Ubuntu Studio better: test images, report bugs, work on the docs, or join the team chat."
 ---
 
 Ubuntu Studio is built by community volunteers. The best way to start is to join Matrix or Ubuntu Discourse and say hello - we prefer working together and mentoring new contributors rather than fly-by submissions.

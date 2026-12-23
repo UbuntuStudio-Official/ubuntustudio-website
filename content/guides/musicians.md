@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Musicians"
 url: "/ubuntu-studio-for-musicians/"
 nav_active: "Features"
+summary: "Write, record, and mix your own music with Ardour and other free apps that are ready from the first boot."
 ---
 
 {{< image src="musicians-hero-cd00439869.jpg" alt="An electric guitar leaning against a guitar amplifier, set against a textured dark background." width=1024 align="center" caption=`*Photo: Markus Spiske, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guitar_and_amplifier.jpg)*` >}}

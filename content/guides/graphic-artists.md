@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Graphic Artists"
 url: "/ubuntu-studio-for-graphic-artists/"
 nav_active: "Features"
+summary: "Paint, draw, animate, and work in 3D with Krita and other free tools that come with Ubuntu Studio."
 ---
 
 {{< image src="graphic-artists-hero-82da982b0e.jpg" alt="An artist's workspace featuring a digital drawing tablet, keyboard, and mouse on a desk near a window." width=1024 align="center" caption=`*Photo: Norbert Levajsics, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wacom_Cintiq_22HD_workspace_2_(Unsplash).jpg)*` >}}

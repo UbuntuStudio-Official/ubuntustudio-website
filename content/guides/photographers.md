@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Photographers"
 url: "/ubuntu-studio-for-photographers/"
 nav_active: "Features"
+summary: "Import, sort, develop RAW files, retouch, and print your photos with free apps in Ubuntu Studio."
 ---
 
 {{< image src="photographers-hero-9bc4c9e0bf.jpg" alt="Front view of a Nikon D850 camera against a blue background." width=1024 align="center" caption=`*Photo: Wolfgang Moroder, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nikon_DSLR_camera_D850.jpg)*` >}}
