@@ -31,6 +31,8 @@ class Page(HTMLParser):
 
 pages = {}
 for f in root.rglob("*.html"):
+    if re.fullmatch(r"google[0-9a-f]+\.html", f.name):  # Google Search Console file, not a page
+        continue
     page = pages[f.relative_to(root).as_posix()] = Page()
     page.feed(f.read_text(encoding="utf-8"))
 
