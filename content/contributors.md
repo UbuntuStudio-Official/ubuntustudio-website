@@ -1,14 +1,15 @@
 ---
-title: "Contributors"
-url: "/get-involved/contributors/"
 aliases:
   - /ubuntustudio/teamstructure/
   - /ubuntustudio/coreteampage/
   - /wiki/content/ubuntu-studio/UbuntuStudio/TeamStructure/
-nav_active: "Get Involved"
-summary: "The people who have built Ubuntu Studio since 2007: project leads, developers, artists, testers, writers and many more."
+title: Contributors
+url: /get-involved/contributors/
+nav_active: Get Involved
+summary: >-
+  The people who have built Ubuntu Studio since 2007: project leads, developers,
+  artists, testers, writers and many more.
 ---
-
 Ubuntu Studio has been made by volunteers since 2007. This page is our thank you to them. The names and roles come from our release announcements, the old team pages and the mailing lists.
 
 ## Co-leads
@@ -36,6 +37,7 @@ Ubuntu Studio has been made by volunteers since 2007. This page is our thank you
 - **Len Ovens** - Studio Controls, Ubuntu Studio Installer, testing
 - **Mauro Gaspari** - tutorials, promotion, documentation, testing
 - **Peter Reppert** - author of the [Audio Handbook](/help/audio-handbook/)
+- **Playmain** - former website and hero illustration
 - **Robert Van Den Berg** - testing, chat support
 - **Ross Gammon** - packaging in Debian, testing, email support
 - **Simon Quigley** - packaging
