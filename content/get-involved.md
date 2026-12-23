@@ -24,18 +24,15 @@ Join longer discussions, share your creative workflow, help answer user question
 We post specific calls for volunteers, testing pushes, and current priorities under the **Help Wanted** news tag. Check here to see what the team is actively looking for right now.
 {{< /card >}}
 
-{{< card tag="Mailing List" title="Ubuntu Studio Users List" >}}
-Join `ubuntu-studio-users@lists.ubuntu.com` for community discussions, volunteer updates, and Call for Testing announcements.
-
-- [Subscribe to ubuntu-studio-users](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users)
-- [Browse Mailing List Archive](https://lists.ubuntu.com/archives/ubuntu-studio-users/)
+{{< card tag="Behind the scenes" title="Development" button="Open Development Pages" url="get-involved/development/" style="secondary" >}}
+See what we plan for {{< release "dev" "version" >}}, test daily images, and find our repositories and channels.
 {{< /card >}}
 
 {{< /cards >}}
 
-{{< links "Technical & testing resources:" >}}
+{{< links "More ways to take part:" >}}
 - [ISO Testing Guide](/get-involved/development/testing/) - test daily {{< release "dev" "version" >}} images on real hardware
 - [{{< release "dev" "version" >}} Roadmap](/get-involved/development/roadmap/) - current cycle goals and priorities
-- [Development pages](/get-involved/development/) - highlights of the next release, team repositories, PPAs, and channels
+- [Ubuntu Studio Users mailing list](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users) - news and calls for testing by email ([archive](https://lists.ubuntu.com/archives/ubuntu-studio-users/))
 - [Create a Launchpad account](https://help.launchpad.net/YourAccount/NewAccount) - required for bug triage and Ubuntu packaging
 {{< /links >}}
