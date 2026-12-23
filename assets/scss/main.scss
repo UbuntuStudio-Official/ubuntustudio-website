@@ -2,6 +2,8 @@
 @import 'setup';
 
 @include vf-base;
+@include vf-p-article-pagination;
+@include vf-p-breadcrumbs;
 @include vf-p-buttons;
 @include vf-p-card;
 @include vf-p-chip;
@@ -19,9 +21,11 @@
 @include vf-p-rule;
 @include vf-p-search-box;
 @include vf-p-section;
+@include vf-p-side-navigation;
 @include vf-p-status-label;
 @include vf-p-strip;
 @include vf-p-table-mobile-card;
+@include vf-p-table-of-contents;
 @include vf-p-tabs;
 @include vf-u-align;
 @include vf-u-off-screen;
@@ -30,3 +34,4 @@
 @import 'header-footer';
 @import 'home';
 @import 'pages';
+@import 'help';

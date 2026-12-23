@@ -1,7 +1,9 @@
 ---
 title: "Getting Started"
 url: "/getting-started/"
-nav_active: "Help"
+topic: "Getting started"
+weight: 10
+summary: "From download to your first project in five steps."
 ---
 
 New to Ubuntu Studio? Follow these 5 steps to go from download to your first creative project.

@@ -1,0 +1,50 @@
+// Help pages: topics on the left, text, contents of the page on the right
+
+$header-height: 3.5rem;
+
+.us-docs {
+  padding-top: $spv--x-large;
+
+  // The menu stops below the header, not under it
+  .p-side-navigation.is-sticky,
+  .p-table-of-contents {
+    @media (min-width: $breakpoint-large) {
+      max-height: calc(100dvh - #{$header-height});
+      overflow-y: auto;
+      position: sticky;
+      top: $header-height;
+    }
+  }
+
+  .p-table-of-contents {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  // Only where there is room next to the text
+  .us-docs__contents {
+    display: none;
+
+    @media (min-width: $breakpoint-large) {
+      display: block;
+      order: 1;
+    }
+  }
+
+  .p-article-pagination {
+    margin-top: $spv--x-large;
+  }
+}
+
+// Without JavaScript the list of topics is always open
+@media (scripting: none) {
+  .p-side-navigation__drawer {
+    position: static;
+    transform: none;
+  }
+
+  .p-side-navigation__toggle,
+  .p-side-navigation__drawer-header {
+    display: none;
+  }
+}

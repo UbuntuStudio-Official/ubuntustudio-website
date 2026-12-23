@@ -10,7 +10,7 @@ Search is static as well: Hugo generates `index.json` on every build and `/searc
 
 ## Folders
 
-- `content/` - Markdown pages, with guides in `content/guides/`, release notes in `content/release-notes/`, and news in `content/news/`
+- `content/` - Markdown pages, with help in `content/help/`, guides in `content/guides/`, release notes in `content/release-notes/`, and news in `content/news/`
 - `data/` - YAML files for the home page, releases, apps list, and shared texts
 - `layouts/` - Hugo templates and shortcodes
 - `assets/` - styles, JS, and pictures
@@ -23,12 +23,17 @@ You can edit pages, news, and release info in the browser with Pages CMS (https:
 
 Menu links are in `hugo.toml`. News posts go into `content/news/YYYY-MM-DD-slug.md`.
 
+## Help pages
+
+Add a page in Pages CMS under **Help**, or a file in `content/help/`. It needs `title`, `topic` and `weight`, the order inside the topic. The address is `/help/file-name/`. The page shows up in the menu on the left and on the Documentation tab of Help by itself. Topics and their order are in `data/help.yaml`.
+
 ## Styles
 
 - `assets/scss/_setup.scss` - Vanilla settings we change: the blue color, the largest heading, our own fonts
 - `assets/scss/_header-footer.scss` - header and footer
 - `assets/scss/main.scss` - the list of Vanilla parts we use. To use one more, add it there
 - `assets/scss/_home.scss` - home page
+- `assets/scss/_help.scss` - help pages
 - `assets/scss/_pages.scss` - all other pages
 
 Look for a ready part in the [Vanilla docs](https://vanillaframework.io/docs) before writing new CSS. Our own classes start with `us-`.

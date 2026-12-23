@@ -6,14 +6,14 @@ enableRobotsTXT = true
 [taxonomies]
   tag = 'tags'
 
-# Folders for guides and release notes only sort the files, they are not pages.
+# Folders for guides, help and release notes only sort the files, they are not pages.
 [[cascade]]
   [cascade.build]
     render = 'never'
     list = 'never'
   [cascade._target]
     kind = 'section'
-    path = '{/guides,/release-notes}'
+    path = '{/guides,/help,/release-notes}'
 
 [outputs]
   home = ['HTML', 'JSON']
@@ -83,6 +83,7 @@ enableRobotsTXT = true
 [permalinks]
   [permalinks.page]
     news = '/:year/:month/:slug/'
+    help = '/help/:slugorfilename/'
 
 [markup]
   [markup.highlight]

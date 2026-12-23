@@ -1,7 +1,9 @@
 ---
 title: "Ubuntu Studio Audio Configuration"
 url: "/audio-configuration/"
-nav_active: "Help"
+topic: "Audio"
+weight: 10
+summary: "How PipeWire works, which audio interfaces work, and how to fix clicks and crackling."
 ---
 
 Ubuntu Studio uses **PipeWire** to handle both everyday desktop sound and low-latency studio recording automatically. Most audio hardware works right away without extra setup.

@@ -84,6 +84,48 @@ content:
         # Plain text editor: these pages use Hugo shortcodes, a visual editor could break them.
         type: code
 
+  - name: help
+    label: Help
+    type: collection
+    path: content/help
+    subfolders: false
+    filename: "{primary}.md"
+    view:
+      fields: [title, topic, weight]
+      primary: title
+      sort: [topic, title, weight]
+      default:
+        sort: topic
+        order: asc
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+      - name: topic
+        label: Topic
+        type: select
+        required: true
+        # Same list as in data/help.yaml, which also sets the order.
+        options:
+          values: ["Getting started", "Audio", "Audio Handbook", "FAQ"]
+      - name: weight
+        label: Order in Topic
+        type: number
+        description: "Smaller numbers come first. Use 10, 20, 30, so there is room between them."
+        default: 50
+      - name: summary
+        label: Short Summary (shown in the list on Help)
+        type: string
+      - name: draft
+        label: Draft (hide from live site)
+        type: boolean
+        default: false
+      - name: body
+        label: Content
+        # Plain text editor: these pages use Hugo shortcodes, a visual editor could break them.
+        type: code
+
   - name: guides
     label: Guides
     type: collection

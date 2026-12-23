@@ -2,6 +2,7 @@
 title: "Help & Support"
 url: "/support/"
 nav_active: "Help"
+aliases: ["/help/"]
 ---
 
 {{< intro >}}
@@ -45,14 +46,9 @@ Upstream application forums, workflow communities, and regional resources mainta
 
 {{< tab id="docs" title="Documentation" >}}
 
-{{< cards >}}
-{{< card tag="Most requested" title="Audio Setup & Crackling Fix" button="Open Audio Guide" url="audio-configuration/" >}}
-How PipeWire works, which USB audio interfaces work plug-and-play, and how to fix clicks, pops, or latency using Ubuntu Studio Audio Configuration.
-{{< /card >}}
-{{< card tag="Archive" title="Community Wiki" button="Open Community Wiki" url="https://wiki.ubuntu.com/Ubuntu_Studio" style="secondary" >}}
-Older reference documentation, historical guides, and contributor development pages on the Ubuntu Wiki.
-{{< /card >}}
-{{< /cards >}}
+{{< help-pages >}}
+
+Older pages are on the [Community Wiki](https://wiki.ubuntu.com/Ubuntu_Studio). Many of them are out of date.
 
 {{< box title="Upgrading from an older release" id="upgrading" >}}
 1. Back up your projects and check the target Release Notes under the **Releases** tab.

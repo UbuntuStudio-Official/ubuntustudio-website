@@ -1,0 +1,17 @@
+{{- /* Help pages grouped by topic, in the order of data/help.yaml. Returns a list of name and pages. */ -}}
+{{- $docs := where site.RegularPages "Section" "help" -}}
+{{- $names := site.Data.help.topics -}}
+{{- $groups := slice -}}
+{{- range $names -}}
+  {{- with where $docs "Params.topic" . -}}
+    {{- $groups = $groups | append (slice (dict "name" (index . 0).Params.topic "pages" (sort . "Weight"))) -}}
+  {{- end -}}
+{{- end -}}
+{{- $rest := slice -}}
+{{- range $docs -}}
+  {{- if not (in $names .Params.topic) }}{{ $rest = $rest | append . }}{{ end -}}
+{{- end -}}
+{{- with $rest -}}
+  {{- $groups = $groups | append (slice (dict "name" "Other" "pages" .)) -}}
+{{- end -}}
+{{- return $groups -}}
