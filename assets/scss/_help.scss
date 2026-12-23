@@ -31,6 +31,12 @@ $header-height: 3.5rem;
     }
   }
 
+  // Development pages: long lists and tables, so the text may be wider
+  .us-docs__main--wide .us-content :is(h1, h2, h3, p, li, ul, ol) {
+    max-width: none;
+    text-wrap: wrap;
+  }
+
   .p-article-pagination {
     margin-top: $spv--x-large;
   }

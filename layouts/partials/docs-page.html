@@ -4,10 +4,12 @@
   topics  groups for the menu, a list of name and pages
   label   name of the menu
   crumbs  links above the title, a list of name and url
+  wide    true: no contents on the right, the text takes the whole width
 */ -}}
 {{- $topics := .topics }}
 {{- $label := .label }}
 {{- $crumbs := .crumbs }}
+{{- $wide := .wide }}
 {{- with .page }}
 {{- $page := . }}
 {{- $all := slice }}
@@ -16,7 +18,7 @@
 {{- range .Fragments.Headings }}
 {{- if .ID }}{{ $headings = $headings | append . }}{{ else }}{{ range .Headings }}{{ $headings = $headings | append . }}{{ end }}{{ end }}
 {{- end }}
-{{- $toc := gt (len $headings) 1 }}
+{{- $toc := and (not $wide) (gt (len $headings) 1) }}
 <div class="p-section us-docs">
 <div class="row">
 <aside class="col-3">
@@ -56,7 +58,7 @@
 </div>
 </aside>
 {{- end }}
-<div class="col-{{ if $toc }}6{{ else }}9{{ end }} us-docs__main">
+<div class="col-{{ if $toc }}6{{ else }}9{{ end }} us-docs__main{{ if $wide }} us-docs__main--wide{{ end }}">
 <nav class="p-breadcrumbs" aria-label="Breadcrumbs">
 <ol class="p-breadcrumbs__items">
 {{- range $crumbs }}
