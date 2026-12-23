@@ -71,8 +71,8 @@ hugo server -D
 Full build + link check (same as CI):
 
 ```sh
-hugo -d /tmp/site --gc --minify --cleanDestinationDir --baseURL https://ubuntustudio-official.github.io/ubuntustudio-website-new/
-python3 scripts/check_site.py /tmp/site https://ubuntustudio-official.github.io/ubuntustudio-website-new/
+hugo -d /tmp/site --gc --minify --cleanDestinationDir --baseURL https://ubuntustudio-official.github.io/ubuntustudio-website/
+python3 scripts/check_site.py /tmp/site https://ubuntustudio-official.github.io/ubuntustudio-website/
 ```
 
 ## License

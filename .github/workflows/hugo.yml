@@ -56,7 +56,7 @@ jobs:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
         run: |
-          BASE_URL="${{ steps.pages.outputs.base_url || 'https://ubuntustudio-official.github.io/ubuntustudio-website-new' }}/"
+          BASE_URL="${{ steps.pages.outputs.base_url || 'https://ubuntustudio-official.github.io/ubuntustudio-website' }}/"
           hugo --gc --minify --baseURL "${BASE_URL}"
           python3 scripts/check_site.py public "${BASE_URL}"
       - name: Upload artifact

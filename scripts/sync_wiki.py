@@ -20,7 +20,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "content/development"
-AGENT = "ubuntustudio-website-sync (+https://github.com/ubuntustudio-official/ubuntustudio-website-new)"
+AGENT = "ubuntustudio-website-sync (+https://github.com/ubuntustudio-official/ubuntustudio-website)"
 
 # Anyone can edit the wiki, so only plain text tags get through. No scripts, styles, or pictures.
 KEEP = set("p h2 h3 h4 ul ol li dl dt dd b strong i em code pre blockquote br table tr th td a".split())
