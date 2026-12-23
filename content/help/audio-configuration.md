@@ -5,6 +5,7 @@ aliases:
   - /help/content/support/UbuntuStudio--AudioConfiguration/
   - /help/content/handbook/UbuntuStudio--ProAudioIntro/
   - /help/content/tips/05-audio/
+  - /help/content/handbook/ubuntustudio-proaudiointro/
 topic: "Audio"
 weight: 10
 summary: "How PipeWire works, which audio interfaces work, and how to fix clicks and crackling."

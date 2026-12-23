@@ -5,6 +5,7 @@ url: "/help/audio-handbook/"
 aliases:
   - /audio-handbook/
   - /help/content/handbook/UbuntuStudio--AudioHandbook/
+  - /help/content/handbook/ubuntustudio-audiohandbook/
   - /help/content/handbook/UbuntuStudio--AudioHandbook--AboutThisBook/
 weight: 10
 summary: "An older book by Peter Reppert about recording music at home."

@@ -3,6 +3,7 @@ title: "Ubuntu Studio Installer"
 aliases:
   - /ubuntu-studio-installer/
   - /help/content/support/UbuntuStudio--UbuntuStudioInstaller/
+  - /help/content/support/ubuntustudio-ubuntustudioinstaller/
 topic: "Getting started"
 weight: 20
 summary: "Add Ubuntu Studio apps to Ubuntu or another flavor you already use."
