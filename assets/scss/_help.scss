@@ -36,6 +36,18 @@ $header-height: 3.5rem;
   }
 }
 
+// Task lists: the checkbox is enough, no bullet
+.us-content li:has(> input[type='checkbox']) {
+  list-style: none;
+}
+
+// Table cards on phones: no label for an empty cell
+@media (max-width: $breakpoint-small - 1) {
+  .us-content .p-table--mobile-card td:empty {
+    display: none;
+  }
+}
+
 // Without JavaScript the list of topics is always open
 @media (scripting: none) {
   .p-side-navigation__drawer {
