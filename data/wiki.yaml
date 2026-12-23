@@ -1,6 +1,19 @@
 # Ubuntu Wiki pages that scripts/sync_wiki.py copies to content/development/ once a day.
 # To add a page, add an entry here. When the next cycle starts, change the 27.04 page.
 site: https://wiki.ubuntu.com
+
+# Changes from the wiki go live by themselves only if all their links lead to these sites,
+# or to addresses that are already on the page. Other changes wait for a person.
+trusted_sites:
+  - ubuntu.com
+  - launchpad.net
+  - canonical.com
+  - debian.org
+  - ubuntustudio.org
+  - ubuntustudio-official.github.io
+  - kde.org
+  - snapcraft.io
+
 pages:
   - wiki: Ubuntu_Studio/dev
     file: overview

@@ -16,6 +16,7 @@ Search is static as well: Hugo generates `index.json` on every build and `/searc
 - `assets/` - styles, JS, and pictures
 - `static/` - fonts and older post images
 - `scripts/sync_wiki.py` - copies the development pages from the Ubuntu Wiki
+- `scripts/check_wiki_change.py` - decides if a change from the wiki can go live without a person
 - `scripts/check_site.py` - checks built HTML for broken links, anchors, unused files, and `<h1>`/`<main>` tags
 
 ## Editing
@@ -32,7 +33,9 @@ Add a page in Pages CMS under **Help**, or a file in `content/help/`. It needs `
 
 ## Development pages
 
-`content/development/` is a copy of the [Ubuntu Wiki pages](https://wiki.ubuntu.com/Ubuntu_Studio/dev). Edit them on the wiki, changes made here are lost. Once a day `.github/workflows/sync-wiki.yml` runs `scripts/sync_wiki.py` and opens a pull request if something changed. Anyone can edit the wiki, so read the changes before you merge. To run it by hand: **Actions - Copy pages from the Ubuntu Wiki - Run workflow**.
+`content/development/` is a copy of the [Ubuntu Wiki pages](https://wiki.ubuntu.com/Ubuntu_Studio/dev). Edit them on the wiki, changes made here are lost. Every night at 1:07 (Warsaw time) `.github/workflows/sync-wiki.yml` runs `scripts/sync_wiki.py`. If something changed, it opens a pull request, waits for the build and merges it.
+
+Anyone can edit the wiki, so `scripts/check_wiki_change.py` looks at the changes first. A link to a new site, a page that lost or gained a lot of text, or a new or removed page is not merged. The pull request stays open with a comment, and the run in Actions fails. Read the changes, then merge or fix the wiki page. Sites we trust are in `data/wiki.yaml`. To run it by hand: **Actions - Copy pages from the Ubuntu Wiki - Run workflow**.
 
 The list of pages is in `data/wiki.yaml`.
 
