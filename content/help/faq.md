@@ -72,6 +72,10 @@ Please do not. TLP conflicts with a package that the desktop needs, and installi
 
 See [Features](/features/). During installation you can choose only the suites you need.
 
+### Can I run Windows audio plugins (VST/CLAP)?
+
+Many of them, yes, with Wine and a plugin bridge such as [vstbridge](https://github.com/rations/vstbridge) (for the latest Wine Staging) or [yabridge](https://github.com/robbert-vdh/yabridge) (for Wine 9.21 or older). Neither bridge is pre-installed because they are not in the Ubuntu archive, and official Ubuntu flavors can only ship packages from the archive. Commercial installers like Native Access can require extra Wine tweaks - see the [community discussion on Ubuntu Discourse](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543) for real-world notes and workarounds.
+
 ## Did not find your answer?
 
 Ask on [Ubuntu Discourse](https://discourse.ubuntu.com/t/welcome-to-support-and-help/49951) or in the [Matrix chat](https://matrix.to/#/#ubuntustudio:ubuntu.com).
