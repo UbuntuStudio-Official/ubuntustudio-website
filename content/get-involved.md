@@ -39,4 +39,5 @@ See what we plan for {{< release "dev" "version" >}}, test daily images, and fin
 - [{{< release "dev" "version" >}} Roadmap](/get-involved/development/roadmap/) - current cycle goals and priorities
 - [Ubuntu Studio Users mailing list](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users) - news and calls for testing by email ([archive](https://lists.ubuntu.com/archives/ubuntu-studio-users/))
 - [Create a Launchpad account](https://help.launchpad.net/YourAccount/NewAccount) - required for bug triage and Ubuntu packaging
+- [Contributors](/get-involved/contributors/) - the people who have built Ubuntu Studio since 2007
 {{< /links >}}
