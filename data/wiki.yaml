@@ -1,5 +1,5 @@
 # Ubuntu Wiki pages that scripts/sync_wiki.py copies to content/development/ once a day.
-# To add a page, add an entry here. When the next cycle starts, change the 27.04 page.
+# To add a page, add an entry here. When the next cycle starts, change the two 27.04 pages.
 site: https://wiki.ubuntu.com
 
 # Changes from the wiki go live by themselves only if all their links lead to these sites,
@@ -22,6 +22,11 @@ pages:
     aliases: [/wiki/]
     menu: Overview
     summary: Release planning, testing, and team resources.
+  - wiki: Ubuntu_Studio/27.04
+    file: next-release
+    title: Ubuntu Studio 27.04
+    menu: 27.04 Release
+    summary: Release date, schedule, and images to test.
   - wiki: Ubuntu_Studio/dev/roadmap
     file: roadmap
     title: Roadmap

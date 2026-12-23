@@ -3,13 +3,13 @@
 title: "27.04 Highlights"
 linkTitle: "27.04 Highlights"
 url: "/get-involved/development/highlights/"
-weight: 30
+weight: 40
 summary: "What is changing in the next release."
 wiki: "Ubuntu_Studio/dev/27.04-highlights"
 wiki_edited: "2026-12-20"
 ---
 
-Working scratchpad for collecting notable changes during the Ubuntu Studio 27.04 (Tenacious T-Rex) cycle. Items gathered here will be used to draft the final [Ubuntu Studio 27.04 Release Notes](https://wiki.ubuntu.com/Ubuntu_Studio/27.04) before Release Candidate.
+Working scratchpad for collecting notable changes during the Ubuntu Studio 27.04 (Tenacious T-Rex) cycle. Items gathered here will be used to draft the final [Ubuntu Studio 27.04 Release Notes](/get-involved/development/next-release/) before Release Candidate.
 
 Both technical and creative contributors can add notable updates as they land. Versions below reflect the `tenacious` archive as of **2026-12-18** (Snapshot 2) and will be refreshed from the final ISO manifest before RC.
 
