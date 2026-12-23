@@ -2,6 +2,8 @@
 title: "Download"
 url: "/download/"
 nav_active: ""
+summary: "Download Ubuntu Studio for free. Choose the LTS release with long support or the newest one with the latest apps."
+head_title: "Download Ubuntu Studio"
 ---
 
 {{< choice "Which version should I choose?" >}}

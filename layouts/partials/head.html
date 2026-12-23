@@ -1,14 +1,20 @@
 <meta content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>{{ if .IsHome }}Ubuntu Studio - {{ site.Data.site.tagline }}{{ else }}{{ .Title }} - Ubuntu Studio{{ end }}</title>
-<meta content="{{ with .Params.summary }}{{ . }}{{ else }}{{ site.Data.site.tagline }}{{ end }}" name="description"/>
+{{- $title := .Params.head_title | default .Title }}
+{{- if eq .Kind "term" }}{{ $title = printf "News: %s" (.Title | replaceRE "-" " " | title) }}{{ end }}
+{{- $description := .Params.summary | default site.Data.site.tagline }}
+{{- if and .IsSection (eq .Section "news") }}{{ $description = "News from the Ubuntu Studio team: new releases, end of support dates, and plans." }}{{ end }}
+{{- if eq .Kind "term" }}{{ $description = printf "Ubuntu Studio news about: %s." (.Title | replaceRE "-" " ") }}{{ end }}
+{{- if eq .Kind "taxonomy" }}{{ $description = "Browse Ubuntu Studio news by topic." }}{{ end }}
+<title>{{ if .IsHome }}Ubuntu Studio - {{ site.Data.site.tagline }}{{ else if in $title "Ubuntu Studio" }}{{ $title }}{{ else }}{{ $title }} - Ubuntu Studio{{ end }}</title>
+<meta content="{{ $description }}" name="description"/>
 <meta content="{{ if eq .Section "news" }}article{{ else }}website{{ end }}" property="og:type"/>
-<meta content="{{ if .IsHome }}Ubuntu Studio{{ else }}{{ .Title }}{{ end }}" property="og:title"/>
-<meta content="{{ with .Params.summary }}{{ . }}{{ else }}{{ site.Data.site.tagline }}{{ end }}" property="og:description"/>
+<meta content="{{ if .IsHome }}Ubuntu Studio{{ else }}{{ $title }}{{ end }}" property="og:title"/>
+<meta content="{{ $description }}" property="og:description"/>
 <meta content="{{ .Permalink }}" property="og:url"/>
 <link rel="canonical" href="{{ .Permalink }}"/>
-{{- if or site.Params.noindex .Params.archive }}
+{{- if or site.Params.noindex .Params.archive .Params.noindex }}
 <meta name="robots" content="noindex"/>
 {{- end }}
 {{- with site.GetPage "/news" }}{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="Ubuntu Studio News" href="{{ .Permalink }}"/>{{ end }}{{ end }}
@@ -28,3 +34,10 @@
 {{- $js := resources.Get "js/site.js" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"/>
 <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- /* Data for search engines: the site name, and the date of a news post */ -}}
+{{- if .IsHome }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" "Ubuntu Studio" "url" .Permalink | jsonify | safeJS }}</script>
+{{- else if and .IsPage (eq .Section "news") }}
+<meta content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" property="article:published_time"/>
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "NewsArticle" "headline" .Title "description" $description "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "url" .Permalink "publisher" (dict "@type" "Organization" "name" "Ubuntu Studio" "url" ("" | absURL)) | jsonify | safeJS }}</script>
+{{- end }}

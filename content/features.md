@@ -10,6 +10,7 @@ aliases:
   - /tour/publishing/
   - /about/
 nav_active: "Features"
+summary: "See the apps that come with Ubuntu Studio for audio, video, graphics, photography, and publishing, and what the desktop looks like."
 ---
 
 {{< intro >}}

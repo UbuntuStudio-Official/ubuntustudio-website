@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Publishers"
 url: "/ubuntu-studio-for-publishers/"
 nav_active: "Features"
+summary: "Write, lay out, and publish books, magazines, e-books, and sheet music with free apps in Ubuntu Studio."
 ---
 
 {{< image src="publishers-hero-43f0c4c707.jpg" alt="An assortment of metal type pieces arranged in a wooden tray, with a ruler laying on top displaying engraved text." width=1024 align="center" caption=`*Photo: Willi Heidelbach, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg)*` >}}

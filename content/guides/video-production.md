@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Video Production"
 url: "/ubuntu-studio-for-video-production/"
 nav_active: "Features"
+summary: "Plan, shoot, edit, animate, and stream video with Kdenlive and other free tools in Ubuntu Studio."
 ---
 
 {{< image src="video-production-hero-b0e37a8297.jpg" alt="Two cameras on tripods against a black background, one large digital camera on the right and a smaller camera on the left." width=1024 align="center" caption=`*Photo: Florian Klauer, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Photo_camera_and_video_camera_(Unsplash).jpg)*` >}}

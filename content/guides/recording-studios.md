@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Recording Studios"
 url: "/ubuntu-studio-for-recording-studios/"
 nav_active: "Features"
+summary: "Run recording sessions, edit, and mix in one room or several with Ardour and other free tools."
 ---
 
 {{< image src="recording-studios-hero-40566a2f4d.jpg" alt="A modern recording studio featuring dark walls, ambient blue lighting, and professional audio equipment. The room includes a mixing console, comfortable seating, and a cozy rug." width=1024 align="center" caption=`*Photo: Iconicarecordings, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Iconica_Vegas_Recording_Studio,_Control_Room.jpg)*` >}}

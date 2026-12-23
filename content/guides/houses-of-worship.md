@@ -2,6 +2,7 @@
 title: "Ubuntu Studio for Houses of Worship"
 url: "/ubuntu-studio-for-houses-of-worship/"
 nav_active: "Features"
+summary: "Free tools for music, song lyrics on screen, sound, livestreams, and printed materials in your community."
 ---
 
 {{< image src="houses-of-worship-hero-9eeb17cb7b.jpg" alt="Interior of a church showcasing high wooden ceilings, arched stone columns, and colorful stained glass windows, with wooden pews and religious artifacts visible." width=1024 align="center" caption=`*Photo: Michael Rowe, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Altar_in_St_James_Church,_Louth.jpg)*` >}}
