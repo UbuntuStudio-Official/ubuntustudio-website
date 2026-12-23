@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- $label := .Title | replaceRE "-" " " | title -}}
-{{- partial "page-title.html" (dict "title" (printf "News: %s" $label)) }}
+{{- partial "page-title.html" (dict "title" (printf "News: %s" $label) "rule" false) }}
 <div class="p-section">
 <div class="row">
 <div class="col-12">

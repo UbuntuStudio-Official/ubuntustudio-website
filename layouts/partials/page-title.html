@@ -1,4 +1,9 @@
-{{- /* Page heading with a line under it: title, and an optional date or note. */ -}}
+{{- /*
+  Page heading with a line under it.
+  title  the heading
+  note   optional date or note
+  rule   false to leave out the line, when the list below starts with its own
+*/ -}}
 <div class="p-section--shallow us-page-title">
 <div class="row">
 <div class="col-12">
@@ -6,7 +11,9 @@
 {{- with .note }}
 <p class="p-text--small u-text--muted">{{ . }}</p>
 {{- end }}
+{{- if ne .rule false }}
 <hr class="p-rule"/>
+{{- end }}
 </div>
 </div>
 </div>

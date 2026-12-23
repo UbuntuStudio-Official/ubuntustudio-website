@@ -1,7 +1,7 @@
 {{ define "main" }}
-{{- partial "page-title.html" (dict "title" "News") }}
 {{- $paginator := .Paginate .Pages.ByDate.Reverse 12 }}
 {{- $first := eq $paginator.PageNumber 1 }}
+{{- partial "page-title.html" (dict "title" "News" "rule" $first) }}
 <div class="p-section">
 <div class="row">
 <div class="col-12">
