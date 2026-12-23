@@ -6,10 +6,10 @@ url: "/development/access/"
 weight: 50
 summary: "Launchpad teams, repositories, PPAs, and channels."
 wiki: "Ubuntu_Studio/dev/access"
-wiki_edited: "2026-12-20"
+wiki_edited: "2026-12-23"
 ---
 
-A wiki page listing Ubuntu Studio teams, repositories, PPAs, and communication channels.
+Ubuntu Studio teams, repositories, PPAs, and communication channels.
 
 ## Launchpad Teams
 
