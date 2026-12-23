@@ -1,24 +1,25 @@
-<footer class="site-footer" id="colophon">
-<div class="container">
-<div class="us-v-footer-bar">
-<ul class="us-v-footer-links">
+<footer class="p-strip is-dark us-footer">
+<div class="row">
+<div class="col-9">
+<ul class="p-inline-list">
 {{- range site.Menus.footer }}
-<li><a href="{{ if hasPrefix .URL "http" }}{{ .URL }}{{ else }}{{ .URL | relURL }}{{ end }}">{{ .Name }}</a></li>
+<li class="p-inline-list__item"><a href="{{ if hasPrefix .URL "http" }}{{ .URL }}{{ else }}{{ .URL | relURL }}{{ end }}">{{ .Name }}</a></li>
 {{- end }}
 </ul>
-<ul class="us-v-footer-social">
+</div>
+<div class="col-3">
+<ul class="p-inline-list">
 {{- range site.Menus.social }}
-<li><a href="{{ if hasPrefix .URL "http" }}{{ .URL }}{{ else }}{{ .URL | relURL }}{{ end }}">{{ .Name }}</a></li>
+<li class="p-inline-list__item"><a href="{{ if hasPrefix .URL "http" }}{{ .URL }}{{ else }}{{ .URL | relURL }}{{ end }}">{{ .Name }}</a></li>
 {{- end }}
 </ul>
 </div>
 </div>
-<div class="site-footer-info">
-<div class="container">
-<div class="footer-copyright">© {{ now.Year }} Ubuntu Studio Team &middot; Hero illustration by <a href="https://www.playmain.com/">Playmain</a></div>
-<div class="footer-trademark">
-<span>Ubuntu is a registered trademark of Canonical Ltd. Ubuntu Studio is an official flavor of Ubuntu, maintained by community volunteers and not affiliated with Canonical Ltd.</span>
-</div>
+<div class="row">
+<div class="col-12">
+<hr class="p-rule--muted"/>
+<p>&copy; {{ now.Year }} Ubuntu Studio Team &middot; Hero illustration by <a href="https://www.playmain.com/">Playmain</a><br/>
+<span class="u-text--muted">Ubuntu is a registered trademark of Canonical Ltd. Ubuntu Studio is an official flavor of Ubuntu, maintained by community volunteers and not affiliated with Canonical Ltd.</span></p>
 </div>
 </div>
 </footer>

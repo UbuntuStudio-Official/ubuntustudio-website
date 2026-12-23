@@ -1,0 +1,7 @@
+{
+  "name": "ubuntustudio-website",
+  "private": true,
+  "dependencies": {
+    "vanilla-framework": "4.63.0"
+  }
+}

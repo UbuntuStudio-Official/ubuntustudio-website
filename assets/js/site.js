@@ -1,11 +1,4 @@
 (() => {
-    const navbar = document.querySelector('#masthead .primary-navbar');
-    function updateNavbarScroll() {
-        if (navbar) navbar.classList.toggle('is-scrolled', window.scrollY > 24);
-    }
-    updateNavbarScroll();
-    window.addEventListener('scroll', updateNavbarScroll, { passive: true });
-
     for (const link of document.querySelectorAll('a[href^="http://"], a[href^="https://"]')) {
         try {
             const url = new URL(link.href);
@@ -58,15 +51,10 @@
         });
     }
 
-    const menuButton = document.querySelector('#masthead .navbar-toggler');
-    const menu = document.getElementById('navbar-collapse-1');
+    const navigation = document.getElementById('navigation');
+    const menuButton = navigation?.querySelector('.us-menu-toggle button');
     function setMenu(open) {
-        if (!menu || !menuButton) return;
-        if (open) {
-            const header = menuButton.closest('nav');
-            menu.style.setProperty('--us-menu-top', `${header.getBoundingClientRect().bottom}px`);
-        }
-        menu.classList.toggle('open', open);
+        navigation.classList.toggle('has-menu-open', open);
         menuButton.setAttribute('aria-expanded', String(open));
     }
     menuButton?.addEventListener('click', () => {

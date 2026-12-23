@@ -1,0 +1,82 @@
+// Header and footer, the same on every page
+
+html {
+  scroll-padding-top: 5rem;
+  scrollbar-gutter: stable;
+}
+
+.p-navigation.is-sticky {
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+// The logo picture already has the blue tag, it hangs from the top edge
+.p-navigation__tagged-logo .p-navigation__link.us-logo {
+  overflow: visible;
+  padding: 0;
+  width: auto;
+
+  img {
+    display: block;
+    height: 2.375rem;
+    max-width: none;
+    width: auto;
+  }
+}
+
+[class*='p-navigation__item'].is-selected > .p-navigation__link::before {
+  background-color: $colors--theme--accent;
+}
+
+.us-nav-button {
+  padding: $spv--large map-get($grid-margin-widths, small);
+
+  @media (min-width: $breakpoint-small) {
+    padding: $spv--large map-get($grid-margin-widths, default);
+  }
+
+  .p-button--brand {
+    margin: 0;
+    width: 100%;
+  }
+
+  @media (min-width: $breakpoint-navigation-threshold) {
+    padding: 0.625rem 0 0 $sph--large;
+  }
+}
+
+// Without JavaScript the menu is always open
+@media (scripting: none) {
+  .p-navigation__nav,
+  .p-navigation__nav .p-navigation__items {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .us-menu-toggle {
+    display: none;
+  }
+}
+
+.us-footer.p-strip {
+  background-color: #2d2d2d;
+
+  .p-inline-list {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 0 $spv--small;
+  }
+
+  p {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin: 0;
+    padding-top: $spv--small;
+  }
+
+  @media (min-width: $breakpoint-large) {
+    .col-3 .p-inline-list {
+      justify-content: flex-end;
+    }
+  }
+}

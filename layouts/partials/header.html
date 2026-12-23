@@ -1,21 +1,26 @@
 {{- $active := .Params.nav_active | default "" -}}
 {{- if eq .Section "news" }}{{ $active = "News" }}{{ end -}}
-<header class="site-header" id="masthead">
-<nav class="primary-navbar" aria-label="Main navigation">
-<div class="container">
-<div class="navbar-brand">
-<a class="custom-logo-link" href="{{ "" | relURL }}" rel="home"><img alt="Ubuntu Studio" class="custom-logo" decoding="async" height="50" src="{{ "assets/archive/Logo2022-8a6136f290.png" | relURL }}" width="281"/></a>
+<header id="navigation" class="p-navigation is-sticky is-dark">
+<div class="p-navigation__row--25-75">
+<div class="p-navigation__banner">
+<div class="p-navigation__tagged-logo">
+<a class="p-navigation__link us-logo" href="{{ "" | relURL }}" rel="home"><img alt="Ubuntu Studio" decoding="async" height="50" src="{{ "assets/archive/Logo2022-8a6136f290.png" | relURL }}" width="281"/></a>
 </div>
-<button aria-controls="navbar-collapse-1" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" type="button">
-<span class="us-menu-label">Menu</span>
-</button>
-<div class="navbar-collapse offcanvas-collapse" id="navbar-collapse-1">
-<ul id="primary-menu">
-{{- range site.Menus.main }}
-<li class="nav-item{{ if .Params.cta }} nav-download{{ end }}{{ if eq .Name "Search" }} nav-search{{ end }}"><a class="nav-link{{ if and (not .Params.cta) (eq $active .Name) }} is-active{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a></li>
-{{- end }}
+<ul class="p-navigation__items">
+<li class="p-navigation__item us-menu-toggle"><button aria-controls="main-menu" aria-expanded="false" class="p-navigation__link" type="button">Menu</button></li>
 </ul>
 </div>
-</div>
+<nav id="main-menu" class="p-navigation__nav" aria-label="Main navigation">
+<ul class="p-navigation__items">
+{{- range site.Menus.main }}
+{{- if .Params.cta }}
+<li class="p-navigation__item us-nav-button"><a class="p-button--brand" href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+{{- else }}
+{{- $current := eq $active .Name }}
+<li class="p-navigation__item{{ if $current }} is-selected{{ end }}{{ if eq .Name "Search" }} is-right-shifted{{ end }}"><a class="p-navigation__link" href="{{ .URL | relURL }}"{{ if $current }} aria-current="{{ if eq (relURL .URL) $.RelPermalink }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a></li>
+{{- end }}
+{{- end }}
+</ul>
 </nav>
+</div>
 </header>
