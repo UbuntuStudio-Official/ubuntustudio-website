@@ -82,6 +82,7 @@ www.ubuntustudio.org is served from [ubuntu/ubuntu-studio-website](https://githu
 - To stop publishing, set the repository variable `PUBLISH_LIVE` to `false` (**Settings - Secrets and variables - Actions - Variables**).
 - The job uses the secret `LIVE_DEPLOY_KEY`, a deploy key with write access to that one repository.
 - The tag `before-new-site` there is the old site.
+- `static/google74c97416f4b3bfe5.html` proves to Google Search Console that the site is ours. Please keep it.
 
 ## License
 
