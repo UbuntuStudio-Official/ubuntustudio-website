@@ -1,5 +1,5 @@
 {{- /* Download cards for the current LTS and interim release, see data/releases.yaml. */ -}}
-<div class="us-dl-grid">
+<div class="us-columns">
 {{- range $key := slice "lts" "interim" }}
 {{ partial "release-card.html" (dict "key" $key "release" (index site.Data.releases $key)) }}
 {{- end }}

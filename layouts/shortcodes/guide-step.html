@@ -1,8 +1,9 @@
 {{- if not .Parent }}{{ errorf "guide-step must be inside guide: %s" .Position }}{{ end -}}
-<div class="us-gs-item">
-<span class="us-gs-num">{{ add .Ordinal 1 }}</span>
+<li>
+<hr class="p-rule"/>
+<div class="p-heading--4 u-text--muted" aria-hidden="true">{{ add .Ordinal 1 }}</div>
 <div>
-<h2>{{ .Get 0 }}</h2>
+<h2 class="p-heading--4">{{ .Get 0 }}</h2>
 {{ .Page.RenderString (dict "display" "block") (trim .Inner "\n ") }}
 </div>
-</div>
+</li>

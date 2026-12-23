@@ -1,24 +1,21 @@
 {{ define "main" }}
 {{- $t := site.Data.site.not_found }}
-<div class="site-content-header">
-<div class="container">
-<h1 class="page-title">{{ $t.title }}</h1>
-</div>
-</div>
-<div class="container site-content-body">
-<div class="entry-content">
+{{- partial "page-title.html" (dict "title" $t.title) }}
+<div class="p-section">
+<div class="row">
+<div class="col-12 us-content">
 <p>{{ $t.text }}</p>
 {{- partial "next-bar.html" (dict
   "label" "Error 404"
   "title" $t.box_title
   "text" $t.box_text
-  "heading" "h2"
   "actions" (slice
-    (dict "class" "us-btn-primary" "label" "Go to Home" "url" "")
-    (dict "class" "us-btn-secondary" "label" "Search" "url" "search/")
-    (dict "class" "us-btn-secondary" "label" "Download" "url" "download/")
+    (dict "label" "Go to Home" "url" "")
+    (dict "label" "Search" "url" "search/")
+    (dict "label" "Download" "url" "download/")
   )
 ) }}
+</div>
 </div>
 </div>
 {{ end }}

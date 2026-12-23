@@ -1,13 +1,17 @@
-{{- $isH3 := eq (.heading | default "h2") "h3" -}}
-<div class="us-next-bar">
-<div>
-<span class="us-next-bar-label">{{ .label }}</span>
-{{- if $isH3 }}<h3>{{ .title }}</h3>{{ else }}<h2>{{ .title }}</h2>{{ end }}
+{{- /* "What next" block: label, title, text, heading, and actions, a list of label and url. The first action is the main one. */ -}}
+{{- $tag := .heading | default "h2" -}}
+<div class="us-next">
+<hr class="p-rule"/>
+<div class="p-text--small u-text--muted">{{ .label }}</div>
+{{ printf `<%s class="p-heading--4">` $tag | safeHTML }}{{ .title }}{{ printf "</%s>" $tag | safeHTML }}
 <p>{{ .text }}</p>
-</div>
-<div class="us-next-bar-actions">
-{{- range .actions }}
-<a class="{{ .class }}" href="{{ if hasPrefix .url "http" }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}">{{ .label }}</a>
+{{- with .actions }}
+<p>
+{{- range $i, $a := . }}
+{{- with $a }}
+<a class="p-button{{ if eq $i 0 }}--brand{{ end }}" href="{{ if hasPrefix .url "http" }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}">{{ .label }}</a>
 {{- end }}
-</div>
+{{- end }}
+</p>
+{{- end }}
 </div>

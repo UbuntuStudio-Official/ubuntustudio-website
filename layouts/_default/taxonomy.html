@@ -1,18 +1,15 @@
 {{ define "main" }}
-<div class="site-content-header">
-<div class="container">
-<h1 class="page-title">News Tags</h1>
-</div>
-</div>
-<div class="container site-content-body">
-<div class="us-guide-links">
+{{- partial "page-title.html" (dict "title" "News Tags") }}
+<div class="p-section">
+<div class="row">
+<div class="col-12">
 <p>Browse news posts by topic:</p>
-<ul>
+<ul class="p-list--divided">
 {{- range .Pages.ByTitle }}
-{{- $label := .Title | replaceRE "-" " " | title }}
-<li><a href="{{ .RelPermalink }}">{{ $label }}</a> ({{ len .Pages }})</li>
+<li class="p-list__item"><a href="{{ .RelPermalink }}">{{ .Title | replaceRE "-" " " | title }}</a> ({{ len .Pages }})</li>
 {{- end }}
 </ul>
+</div>
 </div>
 </div>
 {{ end }}

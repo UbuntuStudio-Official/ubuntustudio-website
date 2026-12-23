@@ -1,14 +1,10 @@
 {{ define "main" }}
-<div class="site-content-header">
-<div class="container">
-<h1 class="page-title">{{ .Title }}</h1>
-</div>
-</div>
-<div class="container site-content-body">
-<article class="page">
-<div class="entry-content">
+{{- partial "page-title.html" (dict "title" .Title) }}
+<article class="p-section">
+<div class="row">
+<div class="col-12 us-content">
 {{ .Content }}
 </div>
-</article>
 </div>
+</article>
 {{ end }}

@@ -12,9 +12,9 @@ Whatever you create - music, video, art, photos, or books - Ubuntu Studio gives 
 {{< /callout >}}
 {{< /intro >}}
 
-{{< tabs label="Creative suites" title="Creative Suites" >}}
+{{< tabs label="Creative suites" >}}
 
-{{< tab id="audio" title="Audio" subtitle="Music & Sound" >}}
+{{< tab id="audio" title="Audio" >}}
 
 Preconfigured with PipeWire low-latency routing and JACK compatibility for recording, mixing, mastering, and live performance.
 
@@ -26,7 +26,7 @@ Preconfigured with PipeWire low-latency routing and JACK compatibility for recor
 
 {{< /tab >}}
 
-{{< tab id="graphics" title="Graphics" subtitle="2D, Vector & 3D" >}}
+{{< tab id="graphics" title="Graphics" >}}
 
 Raster painting, vector design, 2D animation, photo retouching, and 3D modeling with graphics tablet support out of the box.
 
@@ -34,7 +34,7 @@ Raster painting, vector design, 2D animation, photo retouching, and 3D modeling 
 
 {{< /tab >}}
 
-{{< tab id="video" title="Video" subtitle="Editing & Streaming" >}}
+{{< tab id="video" title="Video" >}}
 
 Timeline editing, live streaming, screen recording, stage lighting, and teleprompter tools.
 
@@ -42,7 +42,7 @@ Timeline editing, live streaming, screen recording, stage lighting, and teleprom
 
 {{< /tab >}}
 
-{{< tab id="photography" title="Photography" subtitle="RAW & Catalogs" >}}
+{{< tab id="photography" title="Photography" >}}
 
 RAW image development, tethered camera shooting, monitor calibration, and photo library management.
 
@@ -50,7 +50,7 @@ RAW image development, tethered camera shooting, monitor calibration, and photo 
 
 {{< /tab >}}
 
-{{< tab id="publishing" title="Publishing" subtitle="Books & Print" >}}
+{{< tab id="publishing" title="Publishing" >}}
 
 Print layout, manuscripts, font design, PDF tools, OCR scanning, and e-book production.
 

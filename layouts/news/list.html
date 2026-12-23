@@ -1,41 +1,22 @@
 {{ define "main" }}
-<div class="site-content-header">
-<div class="container">
-<h1 class="page-title">News</h1>
-</div>
-</div>
-<div class="container site-content-body">
+{{- partial "page-title.html" (dict "title" "News") }}
 {{- $paginator := .Paginate .Pages.ByDate.Reverse 12 }}
-{{- if eq $paginator.PageNumber 1 }}
+{{- $first := eq $paginator.PageNumber 1 }}
+<div class="p-section">
+<div class="row">
+<div class="col-12">
+{{- if $first }}
 {{- range first 1 $paginator.Pages }}
-{{- partial "news-card.html" (dict "page" . "variant" "featured-wide" "heading" "h2") }}
+{{- partial "news-item.html" (dict "page" . "heading" "h2" "lead" true "link" true "rule" false) }}
 {{- end }}
-<div class="us-news-archive-grid">
-{{- range after 1 $paginator.Pages }}
-{{- partial "news-card.html" (dict "page" . "variant" "archive" "heading" "h2") }}
 {{- end }}
-</div>
-{{- else }}
-<div class="us-news-archive-grid">
-{{- range $paginator.Pages }}
-{{- partial "news-card.html" (dict "page" . "variant" "archive" "heading" "h2") }}
+<div class="us-columns">
+{{- range after (cond $first 1 0) $paginator.Pages }}
+{{- partial "news-item.html" (dict "page" . "heading" "h2" "link" true) }}
 {{- end }}
 </div>
-{{- end }}
-{{- if gt $paginator.TotalPages 1 }}
-<nav aria-label="News pages" class="us-pagination">
-{{- if $paginator.HasPrev }}
-<a class="us-btn-secondary" href="{{ $paginator.Prev.URL }}">&lsaquo; Newer</a>
-{{- else }}
-<span class="us-pagination-spacer"></span>
-{{- end }}
-<span class="us-pagination-info">Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</span>
-{{- if $paginator.HasNext }}
-<a class="us-btn-secondary" href="{{ $paginator.Next.URL }}">Older &rsaquo;</a>
-{{- else }}
-<span class="us-pagination-spacer"></span>
-{{- end }}
-</nav>
-{{- end }}
+{{- partial "pagination.html" $paginator }}
+</div>
+</div>
 </div>
 {{ end }}

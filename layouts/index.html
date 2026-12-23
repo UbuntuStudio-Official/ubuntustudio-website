@@ -31,11 +31,11 @@
 {{- $news := (where .Site.RegularPages "Section" "news").ByDate.Reverse }}
 <div class="grid-row--50-50-on-large">
 <div class="grid-col">
-{{- range first 1 $news }}{{ partial "home-news.html" (dict "page" . "lead" true) }}{{ end }}
-{{- range first 1 (after 1 $news) }}{{ partial "home-news.html" (dict "page" .) }}{{ end }}
+{{- range first 1 $news }}{{ partial "news-item.html" (dict "page" . "lead" true "link" true) }}{{ end }}
+{{- range first 1 (after 1 $news) }}{{ partial "news-item.html" (dict "page" .) }}{{ end }}
 </div>
 <div class="grid-col">
-{{- range first 3 (after 2 $news) }}{{ partial "home-news.html" (dict "page" .) }}{{ end }}
+{{- range first 3 (after 2 $news) }}{{ partial "news-item.html" (dict "page" .) }}{{ end }}
 </div>
 </div>
 <div class="row">

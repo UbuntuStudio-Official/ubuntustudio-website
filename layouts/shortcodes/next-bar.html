@@ -1,8 +1,9 @@
+{{- /* "What next" block with one or two buttons: label, title, text, heading, primary_label, primary_url, secondary_label, secondary_url. */ -}}
 {{- $actions := slice -}}
 {{- with .Get "primary_label" -}}
-  {{- $actions = $actions | append (dict "class" "us-btn-primary" "label" . "url" ($.Get "primary_url")) -}}
+  {{- $actions = $actions | append (dict "label" . "url" ($.Get "primary_url")) -}}
 {{- end -}}
 {{- with .Get "secondary_label" -}}
-  {{- $actions = $actions | append (dict "class" "us-btn-secondary" "label" . "url" ($.Get "secondary_url")) -}}
+  {{- $actions = $actions | append (dict "label" . "url" ($.Get "secondary_url")) -}}
 {{- end -}}
 {{- partial "next-bar.html" (dict "label" (.Get "label") "title" (.Get "title") "text" (.Get "text") "heading" (.Get "heading" | default "h2") "actions" $actions) -}}

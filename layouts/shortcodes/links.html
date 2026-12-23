@@ -1,11 +1,8 @@
-{{- /* Two-column list of links. With a title it gets a box: {{< links "Title" >}}- [a](/a/){{< /links >}} */ -}}
+{{- /* Two-column list of links, with an optional title: {{< links "Title" >}}- [a](/a/){{< /links >}} */ -}}
 {{- $list := .Page.RenderString (dict "display" "block") (trim .Inner "\n ") -}}
-{{- $list = replace $list "<ul>" `<ul class="us-also-list">` | safeHTML -}}
-{{- with .Get 0 -}}
-<div class="us-also-box">
-<strong>{{ . }}</strong>
-{{ $list }}
-</div>
-{{- else -}}
-{{ $list }}
+{{- $list = replace $list "<ul>" `<ul class="p-list--divided is-split">` -}}
+{{- $list = replace $list "<li>" `<li class="p-list__item">` | safeHTML -}}
+{{- with .Get 0 }}
+<h3 class="p-heading--5">{{ . }}</h3>
 {{- end }}
+{{ $list }}

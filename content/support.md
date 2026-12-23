@@ -8,9 +8,9 @@ nav_active: "Help"
 Everything you need to install Ubuntu Studio, configure audio, upgrade safely, or get help from the community - organized by topic.
 {{< /intro >}}
 
-{{< tabs label="Help sections" title="Help Topics" >}}
+{{< tabs label="Help sections" >}}
 
-{{< tab id="community" title="Community" subtitle="Discourse & Matrix" >}}
+{{< tab id="community" title="Community" >}}
 
 {{< cards >}}
 {{< card tag="Preferred" title="Ubuntu Discourse" button="Ask on Ubuntu Discourse" url="https://discourse.ubuntu.com/t/welcome-to-support-and-help/49951" >}}
@@ -43,7 +43,7 @@ Upstream application forums, workflow communities, and regional resources mainta
 
 {{< /tab >}}
 
-{{< tab id="docs" title="Documentation" subtitle="Audio, Upgrades & FAQ" >}}
+{{< tab id="docs" title="Documentation" >}}
 
 {{< cards >}}
 {{< card tag="Most requested" title="Audio Setup & Crackling Fix" button="Open Audio Guide" url="audio-configuration/" >}}
@@ -70,7 +70,7 @@ Ubuntu Studio is not supported inside virtual machines for production work. Low-
 
 {{< /tab >}}
 
-{{< tab id="start" title="Getting Started" subtitle="Install & First Steps" >}}
+{{< tab id="start" title="Getting Started" >}}
 
 {{< cards >}}
 {{< card tag="Fresh install" title="Getting Started (5 Steps)" button="Open 5-Step Guide" url="getting-started/" >}}
@@ -90,7 +90,7 @@ Keep your existing Ubuntu, Kubuntu, or Xubuntu desktop and add Ubuntu Studio cre
 
 {{< /tab >}}
 
-{{< tab id="releases" title="Releases" subtitle="Support Dates & Notes" >}}
+{{< tab id="releases" title="Releases" >}}
 
 ## Currently Supported Releases
 

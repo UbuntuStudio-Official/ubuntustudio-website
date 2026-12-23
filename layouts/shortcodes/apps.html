@@ -2,27 +2,23 @@
 {{- $suite := index site.Data.apps (.Get 0) -}}
 {{- if not $suite }}{{ errorf "apps: unknown suite %q: %s" (.Get 0) .Position }}{{ end -}}
 {{- $page := .Page -}}
-<div class="us-app-grid">
+<div class="us-columns">
 {{- range $suite.apps }}
-<div class="us-app-card">
-<div class="us-app-card-media">{{ partial "app-image.html" . }}</div>
-<div class="us-app-card-body">
-<h3><a href="{{ .url }}">{{ .name }}</a></h3>
+<div class="p-card us-app">
+{{ partial "app-image.html" . }}
+<h3 class="p-heading--4"><a href="{{ .url }}">{{ .name }}</a></h3>
 {{- with .benefit }}
-<p class="us-app-benefit">{{ $page.RenderString . }}</p>
+<p>{{ $page.RenderString . }}</p>
 {{- end }}
-<p>{{ $page.RenderString .text }}</p>
-</div>
+<p class="p-text--small u-text--muted">{{ $page.RenderString .text }}</p>
 </div>
 {{- end }}
 </div>
 {{- with $suite.also }}
-<div class="us-also-box">
-<strong>Also included in {{ $suite.title }}:</strong>
-<ul class="us-also-list">
+<h3 class="p-heading--5">Also included in {{ $suite.title }}</h3>
+<ul class="p-list--divided is-split">
 {{- range . }}
-<li><strong>{{ .name }}:</strong> {{ $page.RenderString .text }}</li>
+<li class="p-list__item"><strong>{{ .name }}:</strong> {{ $page.RenderString .text }}</li>
 {{- end }}
 </ul>
-</div>
 {{- end }}

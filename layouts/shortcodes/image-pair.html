@@ -1,9 +1,9 @@
 {{- /* Two pictures side by side with labels: left, right, left_label, right_label, alt. */ -}}
-<div class="wp-block-columns">
-<div><p>{{ .Get "left_label" }}</p></div>
-<div><p>{{ .Get "right_label" }}</p></div>
+<div class="us-columns">
+{{- range slice "left" "right" }}
+<div>
+<p>{{ $.Get (printf "%s_label" .) }}</p>
+<figure>{{ partial "picture.html" (dict "src" ($.Get .) "alt" ($.Get "alt") "sizes" "(max-width: 620px) 100vw, 640px") }}</figure>
 </div>
-<div class="tiled-gallery__row">
-<figure class="tiled-gallery__item">{{ partial "picture.html" (dict "src" (.Get "left") "alt" (.Get "alt") "sizes" "(max-width: 767px) 100vw, 640px") }}</figure>
-<figure class="tiled-gallery__item">{{ partial "picture.html" (dict "src" (.Get "right") "alt" (.Get "alt") "sizes" "(max-width: 767px) 100vw, 640px") }}</figure>
+{{- end }}
 </div>

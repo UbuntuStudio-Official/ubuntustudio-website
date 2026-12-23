@@ -9,14 +9,13 @@
         } catch {}
     }
 
-    const tabs = [...document.querySelectorAll('.us-side-nav a[data-tab]')];
+    const tabs = [...document.querySelectorAll('.p-tabs__link[data-tab]')];
     const panels = [...document.querySelectorAll('[data-tab-panel]')];
     if (tabs.length && panels.length) {
         function activateTab(name, updateHash) {
             const target = panels.some(p => p.dataset.tabPanel === name) ? name : panels[0].dataset.tabPanel;
             for (const tab of tabs) {
                 const active = tab.dataset.tab === target;
-                tab.classList.toggle('is-active', active);
                 tab.setAttribute('aria-selected', String(active));
                 tab.setAttribute('tabindex', active ? '0' : '-1');
             }
@@ -71,7 +70,7 @@
     if (!search) return;
     const query = new URLSearchParams(location.search).get('s')?.trim() || '';
     const status = search.querySelector('[role="status"]');
-    const results = search.querySelector('ol');
+    const results = search.querySelector('.us-results');
     search.querySelector('input[type="search"]').value = query;
     if (!query) return;
 
@@ -98,6 +97,7 @@
                 : `${matches.length} ${matches.length === 1 ? 'result' : 'results'}.`;
             for (const { title, path, body, text } of rendered) {
                 const item = document.createElement('li');
+                item.className = 'p-list__item';
                 const link = document.createElement('a');
                 link.href = path;
                 link.textContent = title;

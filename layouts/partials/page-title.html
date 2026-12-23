@@ -1,0 +1,12 @@
+{{- /* Page heading with a line under it: title, and an optional date or note. */ -}}
+<div class="p-section--shallow us-page-title">
+<div class="row">
+<div class="col-12">
+<h1>{{ .title }}</h1>
+{{- with .note }}
+<p class="p-text--small u-text--muted">{{ . }}</p>
+{{- end }}
+<hr class="p-rule"/>
+</div>
+</div>
+</div>
