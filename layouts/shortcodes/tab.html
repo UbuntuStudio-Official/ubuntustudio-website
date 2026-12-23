@@ -1,7 +1,7 @@
-{{- /* One panel inside tabs: id (used in the URL), title, subtitle. The first tab is open by default. */ -}}
+{{- /* One panel inside tabs: id (used in the URL) and title. The first tab is open by default. */ -}}
 {{- if not .Parent }}{{ errorf "tab must be inside tabs: %s" .Position }}{{ end -}}
 {{- $id := .Get "id" -}}
-{{- .Parent.Store.Add "tabs" (slice (dict "id" $id "title" (.Get "title") "subtitle" (.Get "subtitle"))) -}}
-<section class="us-tab-panel" aria-labelledby="tab-{{ $id }}" data-tab-panel="{{ $id }}"{{ if gt .Ordinal 0 }} hidden{{ end }} id="{{ $id }}" role="tabpanel">
+{{- .Parent.Store.Add "tabs" (slice (dict "id" $id "title" (.Get "title"))) -}}
+<section aria-labelledby="tab-{{ $id }}" data-tab-panel="{{ $id }}"{{ if gt .Ordinal 0 }} hidden{{ end }} id="{{ $id }}" role="tabpanel">
 {{ .Page.RenderString (dict "display" "block") (trim .Inner "\n ") }}
 </section>

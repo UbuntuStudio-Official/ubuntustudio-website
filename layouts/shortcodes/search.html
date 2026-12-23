@@ -1,0 +1,11 @@
+{{- /* Search form and results. The script reads index.json. */ -}}
+<div data-archive-search="{{ "index.json" | relURL }}">
+<form action="./" class="p-search-box" method="get" role="search">
+<label class="u-off-screen" for="archive-query">Search Ubuntu Studio</label>
+<input autocomplete="off" class="p-search-box__input" id="archive-query" name="s" placeholder="Search guides, apps, release notes, or news..." required type="search"/>
+<button class="p-search-box__reset" type="reset"><i class="p-icon--close">Clear</i></button>
+<button class="p-search-box__button" type="submit"><i class="p-icon--search">Search</i></button>
+</form>
+<p aria-live="polite" class="u-text--muted" role="status"></p>
+<ul class="p-list--divided us-results"></ul>
+</div>

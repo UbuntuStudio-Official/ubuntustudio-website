@@ -1,13 +1,10 @@
-{{- /* Side navigation with panels: {{< tabs label="Help sections" title="Help Topics" >}}{{< tab ... >}}...{{< /tab >}}{{< /tabs >}} */ -}}
+{{- /* Tabs with panels: {{< tabs label="Help sections" >}}{{< tab id="..." title="..." >}}...{{< /tab >}}{{< /tabs >}} */ -}}
 {{- $inner := .Inner -}}
-<div class="us-side-layout">
-<nav aria-label="{{ .Get "label" }}" class="us-side-nav" role="tablist">
-<div class="us-side-nav-heading">{{ .Get "title" }}</div>
+<div class="p-tabs">
+<div aria-label="{{ .Get "label" }}" class="p-tabs__list" role="tablist">
 {{- range $i, $t := .Store.Get "tabs" }}
-<a aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}"{{ if eq $i 0 }} class="is-active"{{ end }} id="tab-{{ $t.id }}" aria-controls="{{ $t.id }}" data-tab="{{ $t.id }}" href="#{{ $t.id }}" role="tab"><strong>{{ $t.title }}</strong><span>{{ $t.subtitle }}</span></a>
+<div class="p-tabs__item" role="presentation"><a aria-selected="{{ eq $i 0 }}" id="tab-{{ $t.id }}" aria-controls="{{ $t.id }}" class="p-tabs__link" data-tab="{{ $t.id }}" href="#{{ $t.id }}" role="tab">{{ $t.title }}</a></div>
 {{- end }}
-</nav>
-<div class="us-side-main">
+</div>
+</div>
 {{ $inner }}
-</div>
-</div>

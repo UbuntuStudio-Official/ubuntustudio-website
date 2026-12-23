@@ -1,0 +1,23 @@
+{{- /*
+  One news post in a list.
+  page     the post
+  heading  h2 or h3
+  lead     true for the large one
+  link     true to show "Read announcement"
+  rule     false to leave out the line on top
+*/ -}}
+{{- $page := .page -}}
+{{- $tag := .heading | default "h3" -}}
+<article class="us-news-item">
+{{- if ne .rule false }}
+<hr class="p-rule"/>
+{{- end }}
+<div class="us-news-meta">
+{{- with or $page.Params.category (cond (eq .lead true) "Latest" "") }}<span class="p-chip"><span class="p-chip__value">{{ . }}</span></span>{{ end -}}
+<span class="u-text--muted">{{ $page.Date.Format "02 Jan 2006" }}</span></div>
+{{ printf `<%s class="p-heading--%d">` $tag (cond (eq .lead true) 4 5) | safeHTML }}<a class="p-link--soft" href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>{{ printf "</%s>" $tag | safeHTML }}
+<p>{{ $page.Params.summary | default $page.Summary }}</p>
+{{- if .link }}
+<p><a href="{{ $page.RelPermalink }}">Read announcement&nbsp;&rsaquo;</a></p>
+{{- end }}
+</article>

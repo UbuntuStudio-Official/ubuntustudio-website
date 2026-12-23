@@ -13,7 +13,7 @@ Search is static as well: Hugo generates `index.json` on every build and `/searc
 - `content/` - Markdown pages, with guides in `content/guides/`, release notes in `content/release-notes/`, and news in `content/news/`
 - `data/` - YAML files for the home page, releases, apps list, and shared texts
 - `layouts/` - Hugo templates and shortcodes
-- `assets/` - CSS, JS, and screenshots
+- `assets/` - styles, JS, and pictures
 - `static/` - fonts and older post images
 - `scripts/check_site.py` - checks built HTML for broken links, anchors, unused files, and `<h1>`/`<main>` tags
 
@@ -27,8 +27,11 @@ Menu links are in `hugo.toml`. News posts go into `content/news/YYYY-MM-DD-slug.
 
 - `assets/scss/_setup.scss` - Vanilla settings we change: the blue color, the largest heading, our own fonts
 - `assets/scss/_header-footer.scss` - header and footer
-- `assets/scss/home.scss` - home page
-- `assets/css/site.css` - all other pages, until they move to Vanilla too
+- `assets/scss/main.scss` - the list of Vanilla parts we use. To use one more, add it there
+- `assets/scss/_home.scss` - home page
+- `assets/scss/_pages.scss` - all other pages
+
+Look for a ready part in the [Vanilla docs](https://vanillaframework.io/docs) before writing new CSS. Our own classes start with `us-`.
 
 Vanilla is licensed under LGPL-3.0. We do not change its files. The version is fixed in `package.json`. To update it, change the number there, run `npm install` and look through the pages before you merge.
 

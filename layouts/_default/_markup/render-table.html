@@ -1,12 +1,12 @@
-{{- /* Markdown tables. On phones each row becomes a card, "data-label" is the column name shown in it. */ -}}
+{{- /* Markdown tables. On phones each row becomes a card, "data-heading" is the column name shown in it. */ -}}
 {{- $labels := slice -}}
 {{- range .THead }}{{ range . }}{{ $labels = $labels | append (.Text | plainify | htmlUnescape) }}{{ end }}{{ end -}}
-<table class="us-table-cards">
+<table class="p-table--mobile-card">
 <thead>
 {{- range .THead }}
 <tr>
 {{- range . }}
-<th{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</th>
+<th{{ with .Alignment }} class="u-align--{{ . }}"{{ end }}>{{ .Text }}</th>
 {{- end }}
 </tr>
 {{- end }}
@@ -15,7 +15,7 @@
 {{- range .TBody }}
 <tr>
 {{- range $i, $cell := . }}
-<td data-label="{{ index $labels $i }}"{{ with $cell.Alignment }} style="text-align: {{ . }}"{{ end }}>{{ $cell.Text }}</td>
+<td data-heading="{{ index $labels $i }}"{{ with $cell.Alignment }} class="u-align--{{ . }}"{{ end }}>{{ $cell.Text }}</td>
 {{- end }}
 </tr>
 {{- end }}

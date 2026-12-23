@@ -1,5 +1,11 @@
 // Header and footer, the same on every page
 
+// Links in a row move to the next line whole
+.p-inline-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
 html {
   scroll-padding-top: 5rem;
   scrollbar-gutter: stable;
@@ -62,8 +68,6 @@ html {
   background-color: #2d2d2d;
 
   .p-inline-list {
-    display: flex;
-    flex-wrap: wrap;
     margin: 0 0 $spv--small;
   }
 

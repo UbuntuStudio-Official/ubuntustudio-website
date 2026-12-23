@@ -3,15 +3,14 @@
   tag        small label above the heading
   button     button label, with url and an optional style "secondary"
 */ -}}
-{{- $title := partial "fill.html" (.Get "title") -}}
-<div class="{{ if .Get "tag" }}us-help-card{{ else }}us-info-card{{ end }}">
+<div class="p-card us-card">
 {{- with .Get "tag" }}
-<span class="us-card-tag">{{ . }}</span>
+<div class="p-text--small u-text--muted">{{ . }}</div>
 {{- end }}
-<h2>{{ $title }}</h2>
+<h2 class="p-heading--4">{{ partial "fill.html" (.Get "title") }}</h2>
 {{ .Page.RenderString (dict "display" "block") (trim .Inner "\n ") }}
 {{- with .Get "button" }}
 {{- $url := $.Get "url" }}
-<div class="us-card-action"><a class="us-btn-{{ $.Get "style" | default "primary" }}" href="{{ if hasPrefix $url "http" }}{{ $url }}{{ else }}{{ $url | relURL }}{{ end }}">{{ . }}</a></div>
+<p class="us-card__action"><a class="p-button{{ if ne ($.Get "style") "secondary" }}--brand{{ end }}" href="{{ if hasPrefix $url "http" }}{{ $url }}{{ else }}{{ $url | relURL }}{{ end }}">{{ . }}</a></p>
 {{- end }}
 </div>

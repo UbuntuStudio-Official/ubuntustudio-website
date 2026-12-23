@@ -24,14 +24,7 @@
 <link href="{{ "assets/archive/favicon-165e4315ba.ico" | relURL }}" rel="shortcut icon"/>
 <link href="{{ "assets/archive/apple-touch-icon-59e493240a.png" | relURL }}" rel="apple-touch-icon" sizes="180x180"/>
 {{- $sass := dict "transpiler" "dartsass" "outputStyle" "compressed" "includePaths" (slice "node_modules") "silenceDeprecations" (slice "import" "global-builtin" "color-functions" "if-function") -}}
-{{- $styles := slice -}}
-{{- if .IsHome -}}
-{{- $styles = slice (resources.Get "scss/home.scss" | css.Sass $sass) -}}
-{{- else -}}
-{{- $styles = slice (resources.Get "scss/frame.scss" | css.Sass $sass) (resources.Get "css/site.css" | minify) -}}
-{{- end -}}
+{{- $css := resources.Get "scss/main.scss" | css.Sass $sass | fingerprint -}}
 {{- $js := resources.Get "js/site.js" | minify | fingerprint -}}
-{{- range $styles }}{{ with . | fingerprint }}
-<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"/>
-{{- end }}{{ end }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"/>
 <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

@@ -1,4 +1,6 @@
 {{- /* One-paragraph note in Markdown: {{< note >}}...{{< /note >}} */ -}}
-<div class="us-installer-box">
-{{ .Page.RenderString (trim .Inner "\n ") }}
+<div class="p-notification--information">
+<div class="p-notification__content">
+<p class="p-notification__message">{{ .Page.RenderString (trim .Inner "\n ") }}</p>
+</div>
 </div>

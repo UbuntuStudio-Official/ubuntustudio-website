@@ -1,6 +1,7 @@
 {{- if not .Parent }}{{ errorf "step must be inside steps: %s" .Position }}{{ end -}}
-<div class="us-step-card">
-<span class="us-step-num">{{ add .Ordinal 1 }}</span>
-<h4>{{ .Get 0 }}</h4>
+<li>
+<hr class="p-rule"/>
+<div class="us-step-number u-text--muted" aria-hidden="true">{{ add .Ordinal 1 }}</div>
+<h4 class="p-heading--5">{{ .Get 0 }}</h4>
 <p>{{ .Page.RenderString (trim .Inner "\n ") }}</p>
-</div>
+</li>

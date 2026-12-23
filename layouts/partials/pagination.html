@@ -1,0 +1,26 @@
+{{- /* Page numbers: the first, the last and the ones next to the current page. */ -}}
+{{- if gt .TotalPages 1 }}
+{{- $current := .PageNumber }}
+{{- $total := .TotalPages }}
+<nav class="p-pagination" aria-label="News pages">
+<ol class="p-pagination__items">
+{{- with .Prev }}
+<li class="p-pagination__item"><a class="p-pagination__link--previous" href="{{ .URL }}"><i class="p-icon--chevron-down"></i><span>Newer</span></a></li>
+{{- end }}
+{{- $last := 0 }}
+{{- range .Pagers }}
+{{- $n := .PageNumber }}
+{{- if or (eq $n 1) (eq $n $total) (and (ge $n (sub $current 1)) (le $n (add $current 1))) }}
+{{- if gt (sub $n $last) 1 }}
+<li class="p-pagination__item--truncation us-page-number">&hellip;</li>
+{{- end }}
+<li class="p-pagination__item us-page-number"><a class="p-pagination__link" href="{{ .URL }}" aria-label="Page {{ $n }}"{{ if eq $n $current }} aria-current="page"{{ end }}>{{ $n }}</a></li>
+{{- $last = $n }}
+{{- end }}
+{{- end }}
+{{- with .Next }}
+<li class="p-pagination__item"><a class="p-pagination__link--next" href="{{ .URL }}"><span>Older</span><i class="p-icon--chevron-down"></i></a></li>
+{{- end }}
+</ol>
+</nav>
+{{- end }}

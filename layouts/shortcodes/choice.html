@@ -1,5 +1,7 @@
-{{- /* Highlighted box with a question and an answer in Markdown: {{< choice "Question?" >}}...{{< /choice >}} */ -}}
-<div class="us-choice-guide">
-<strong>{{ .Get 0 }}</strong>
-{{ .Page.RenderString (dict "display" "block") (trim .Inner "\n ") }}
+{{- /* Question and answer in Markdown: {{< choice "Question?" >}}...{{< /choice >}} */ -}}
+<div class="p-notification--information">
+<div class="p-notification__content">
+<div class="p-notification__title">{{ .Get 0 }}</div>
+<p class="p-notification__message">{{ .Page.RenderString (trim .Inner "\n ") }}</p>
+</div>
 </div>

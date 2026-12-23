@@ -1,8 +1,8 @@
 {{- /* Picture next to Markdown text: src, alt, side="right" to put the picture on the right. */ -}}
 {{- $right := eq (.Get "side") "right" -}}
 {{- $text := .Page.RenderString (dict "display" "block") (trim .Inner "\n ") -}}
-<div class="wp-block-media-text">
+<div class="us-columns us-media-text">
 {{- if $right }}<div>{{ $text }}</div>{{ end -}}
-<figure>{{ partial "picture.html" (dict "src" (.Get "src") "alt" (.Get "alt") "sizes" "(max-width: 767px) 100vw, 640px") }}</figure>
+<figure>{{ partial "picture.html" (dict "src" (.Get "src") "alt" (.Get "alt") "sizes" "(max-width: 620px) 100vw, 640px") }}</figure>
 {{- if not $right }}<div>{{ $text }}</div>{{ end -}}
 </div>

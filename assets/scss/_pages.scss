@@ -1,0 +1,165 @@
+// Everything except the home page
+
+.us-page-title {
+  padding-top: $spv--x-large;
+}
+
+.us-content {
+  // Long links and commands in old posts
+  overflow-wrap: break-word;
+
+  > ul:not([class]),
+  > ol:not([class]) {
+    max-width: $text-max-width;
+  }
+}
+
+// Cards, steps and news side by side, as many as fit
+.us-columns {
+  display: grid;
+  gap: 0 map-get($grid-gutter-widths, default);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+
+  > .p-card {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.us-card__action {
+  margin-top: auto;
+}
+
+.us-steps {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+
+.us-step-number {
+  font-size: 1.5rem;
+  font-weight: $font-weight-h4;
+  line-height: 2rem;
+  padding-top: $spv--small;
+}
+
+.us-steps,
+.us-guide {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+
+  .p-heading--4,
+  .p-heading--5 {
+    margin-bottom: 0;
+  }
+}
+
+.us-guide > li {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+
+  > hr {
+    grid-column: 1 / -1;
+  }
+}
+
+.us-media-text {
+  align-items: center;
+}
+
+// App cards: every picture gets the same shape
+.us-app img {
+  aspect-ratio: 16 / 10;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.us-news-item {
+  h2,
+  h3 {
+    margin-bottom: 0;
+  }
+
+  .us-news-meta {
+    align-items: center;
+    display: flex;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    padding-top: $spv--small;
+  }
+
+  .p-chip {
+    margin-bottom: 0;
+  }
+}
+
+.us-next {
+  clear: both;
+  padding-top: $spv--x-large;
+}
+
+.p-pagination__items {
+  gap: $sph--small;
+
+  li {
+    margin-left: 0 !important;
+  }
+}
+
+// Only "Newer" and "Older" fit on a phone
+@media (width < $breakpoint-small) {
+  .us-page-number {
+    display: none;
+  }
+}
+
+// Vanilla cuts long text in table cells on phones, we let it wrap
+.p-table--mobile-card td {
+  overflow: visible;
+  white-space: normal !important;
+}
+
+.us-results p {
+  margin-bottom: 0;
+}
+
+// Picture position in old posts and pages
+.aligncenter {
+  text-align: center;
+}
+
+.alignleft,
+.alignright {
+  @media (min-width: $breakpoint-small) {
+    max-width: 50%;
+    width: auto;
+  }
+}
+
+.alignleft {
+  @media (min-width: $breakpoint-small) {
+    clear: left;
+    float: left;
+    margin-right: $sph--x-large;
+  }
+}
+
+.alignright {
+  @media (min-width: $breakpoint-small) {
+    clear: right;
+    float: right;
+    margin-left: $sph--x-large;
+  }
+}
+
+.has-text-align-right {
+  max-width: none;
+  text-align: right;
+}
+
+// Without JavaScript all tabs are open
+@media (scripting: none) {
+  [role='tabpanel'][hidden] {
+    display: block;
+  }
+}

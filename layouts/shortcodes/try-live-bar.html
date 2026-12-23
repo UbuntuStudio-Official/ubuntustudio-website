@@ -7,7 +7,7 @@
   "text" (printf "Download %s (supported until %s) or follow the 5-step Getting Started guide." $label $r.supported_until)
   "heading" "h3"
   "actions" (slice
-    (dict "class" "us-btn-primary" "label" (printf "Download %s" $label) "url" "download/#lts")
-    (dict "class" "us-btn-secondary" "label" "Getting Started" "url" "getting-started/")
+    (dict "label" (printf "Download %s" $label) "url" "download/#lts")
+    (dict "label" "Getting Started" "url" "getting-started/")
   )
 ) -}}

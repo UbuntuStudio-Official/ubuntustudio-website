@@ -1,0 +1,32 @@
+// The whole site. Vanilla patterns first, then our own small additions.
+@import 'setup';
+
+@include vf-base;
+@include vf-p-buttons;
+@include vf-p-card;
+@include vf-p-chip;
+@include vf-p-grid;
+@include vf-p-grid-8;
+@include vf-p-headings;
+@include vf-p-icon-chevron;
+@include vf-p-icon-close;
+@include vf-p-icon-search;
+@include vf-p-links;
+@include vf-p-lists;
+@include vf-p-navigation;
+@include vf-p-notification;
+@include vf-p-pagination;
+@include vf-p-rule;
+@include vf-p-search-box;
+@include vf-p-section;
+@include vf-p-status-label;
+@include vf-p-strip;
+@include vf-p-table-mobile-card;
+@include vf-p-tabs;
+@include vf-u-align;
+@include vf-u-off-screen;
+@include vf-u-text-muted;
+
+@import 'header-footer';
+@import 'home';
+@import 'pages';
