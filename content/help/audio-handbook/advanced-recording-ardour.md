@@ -1,6 +1,8 @@
 ---
 title: "Advanced Recording in Ardour"
 url: "/help/audio-handbook/advanced-recording-ardour/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--AdvancedRecordingArdour/
 weight: 60
 summary: "Punch-ins, loops, MIDI tracks, automation, groups and buses."
 ---

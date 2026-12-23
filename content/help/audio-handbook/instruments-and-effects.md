@@ -1,6 +1,8 @@
 ---
 title: "Instruments and Effects"
 url: "/help/audio-handbook/instruments-and-effects/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--OverviewInstrumentsEffects/
 weight: 30
 summary: "The synthesizers, drum machine and guitar effects that came with Ubuntu Studio."
 ---

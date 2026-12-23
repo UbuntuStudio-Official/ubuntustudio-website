@@ -52,7 +52,7 @@ a Debian user since Potato).
 
 With this in mind, we have developed a way to switch between two different setups of Ubuntu Studio via two metapackages: `ubuntustudio-pipewire-config` and `ubuntustudio-pulseaudio-config`. The two packages cannot be installed at the same time and install/uninstall the necessary packages.
 
-To make this entire process easy, we have integrated this into the completely rewritten [Ubuntu Studio Installer](/ubuntu-studio-installer/). ***This part applies only to Ubuntu Studio Installer in 23.04. For Ubuntu Studio 23.10 and later, run [Ubuntu Studio Audio Configuration](/audio-configuration/).***
+To make this entire process easy, we have integrated this into the completely rewritten [Ubuntu Studio Installer](/help/ubuntu-studio-installer/). ***This part applies only to Ubuntu Studio Installer in 23.04. For Ubuntu Studio 23.10 and later, run [Ubuntu Studio Audio Configuration](/help/audio-configuration/).***
 
 {{< image src="Screenshot_20230329_141453-64d8b40e6c.png" alt="" width=624 align="center" >}}
 

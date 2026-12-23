@@ -36,7 +36,7 @@ The menu has seen some polishing. New icons, and a slightly improved disposition
 
 #### Looking for volunteers and participants
 
-So, now that 13.04 has been released, it is time to start working on 13.10 and 14.04. We have big plans for the future, but as we are a volunteer project, we depend on volunteers to help us develop Ubuntu Studio. You don’t need to know anything about software development in order to help us. To find out more, see our [Contribute](/contribute/ "https://ubuntustudio.org/contribute/") page.
+So, now that 13.04 has been released, it is time to start working on 13.10 and 14.04. We have big plans for the future, but as we are a volunteer project, we depend on volunteers to help us develop Ubuntu Studio. You don’t need to know anything about software development in order to help us. To find out more, see our [Contribute](/get-involved/ "https://ubuntustudio.org/contribute/") page.
 
 #### ubuntustudio-controls, linux-rt and more
 

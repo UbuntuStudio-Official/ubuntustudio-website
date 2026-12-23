@@ -12,7 +12,7 @@ nav_active: ""
 {{< downloads >}}
 
 {{< note >}}
-**Already using Ubuntu or another official flavor?** You do not need to reinstall. Keep your current desktop environment and add Ubuntu Studio packages with [**Ubuntu Studio Installer**](/ubuntu-studio-installer/).
+**Already using Ubuntu or another official flavor?** You do not need to reinstall. Keep your current desktop environment and add Ubuntu Studio packages with [**Ubuntu Studio Installer**](/help/ubuntu-studio-installer/).
 {{< /note >}}
 
 ### Try before Installing (3 Steps)
@@ -46,5 +46,5 @@ To confirm your download is not corrupted, compare its SHA256 checksum against t
   title="Downloaded the ISO? Follow the 5-step Getting Started guide"
   text="Create a bootable USB stick, try Ubuntu Studio live without touching your drive, and check your audio setup."
   heading="h3"
-  primary_label="Getting Started (5 steps)" primary_url="getting-started/"
-  secondary_label="Need help?" secondary_url="support/" >}}
+  primary_label="Getting Started (5 steps)" primary_url="help/getting-started/"
+  secondary_label="Need help?" secondary_url="help/" >}}

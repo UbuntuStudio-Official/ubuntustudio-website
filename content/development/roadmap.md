@@ -2,7 +2,7 @@
 # Copied from the Ubuntu Wiki by scripts/sync_wiki.py. Edit the wiki page, not this file.
 title: "Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap"
 linkTitle: "Roadmap"
-url: "/development/roadmap/"
+url: "/get-involved/development/roadmap/"
 weight: 20
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
@@ -68,7 +68,7 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 
 - [Official Ubuntu 27.04 (Tenacious T-Rex) Release Schedule](https://documentation.ubuntu.com/release-notes/27.04/schedule/)
 - [Ubuntu Discourse: Ubuntu Studio 27.04 (tenacious) roadmap discussion](https://discourse.ubuntu.com/t/ubuntu-studio-27-04-tenacious-roadmap-discussion/93266)
-- [Ubuntu Studio Access & Resources](/development/access/)
-- [Ubuntu Studio 27.04 Highlights](/development/highlights/)
-- [Ubuntu Studio ISO Testing Guide](/development/testing/)
+- [Ubuntu Studio Access & Resources](/get-involved/development/access/)
+- [Ubuntu Studio 27.04 Highlights](/get-involved/development/highlights/)
+- [Ubuntu Studio ISO Testing Guide](/get-involved/development/testing/)
 - [Ubuntu Test Observer (ISO verification)](https://tests.ubuntu.com)

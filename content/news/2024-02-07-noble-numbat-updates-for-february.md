@@ -55,4 +55,4 @@ That’s what we have for now. We are getting closer to release and 24.04 LTS is
 
 ---
 
-None of these improvements could be done without your financial support. If you could, we ask that you please consider giving a donation, joining our Patreon, or consider donating monthly [here](/contribute/) or at the links on the sidebar.
+None of these improvements could be done without your financial support. If you could, we ask that you please consider giving a donation, joining our Patreon, or consider donating monthly [here](/get-involved/) or at the links on the sidebar.

@@ -24,7 +24,7 @@ jobs:
       BRANCH: wiki-sync
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
       - name: Install tools
@@ -126,3 +126,9 @@ jobs:
           # A merge made by a workflow does not start the build either
           gh workflow run hugo.yml --ref main
           git push origin --delete "$BRANCH" || true
+          # GitHub also makes a build for the pull request that waits for an approval.
+          # After the merge it turns red for no reason, so remove it
+          sleep 15
+          for run in $(gh run list --workflow hugo.yml --commit "$SHA" --event pull_request --json databaseId --jq '.[].databaseId'); do
+            gh run delete "$run" || true
+          done

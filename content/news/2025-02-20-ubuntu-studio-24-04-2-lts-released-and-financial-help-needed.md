@@ -10,7 +10,7 @@ draft: false
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.04.2 LTS. This is a minor release which wraps-up the security and bug fixes into one .iso image, available for download now.
 
-Among the changes, we have updated the support and help links in the menu, fixed bugs in [Ubuntu Studio Installer](/ubuntu-studio-installer/), and more. As always, check the [Ubuntu Studio 24.04 LTS Release Notes](/ubuntu-studio-24-04-lts-release-notes/) release notes for more information.
+Among the changes, we have updated the support and help links in the menu, fixed bugs in [Ubuntu Studio Installer](/help/ubuntu-studio-installer/), and more. As always, check the [Ubuntu Studio 24.04 LTS Release Notes](/ubuntu-studio-24-04-lts-release-notes/) release notes for more information.
 
 ## Please give financially to Ubuntu Studio!
 

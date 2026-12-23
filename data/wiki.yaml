@@ -17,8 +17,9 @@ trusted_sites:
 pages:
   - wiki: Ubuntu_Studio/dev
     file: overview
-    url: /development/
+    url: /get-involved/development/
     title: Development
+    aliases: [/wiki/]
     menu: Overview
     summary: Release planning, testing, and team resources.
   - wiki: Ubuntu_Studio/dev/roadmap

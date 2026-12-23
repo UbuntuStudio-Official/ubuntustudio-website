@@ -26,7 +26,15 @@ enableRobotsTXT = true
     path = '/help/audio-handbook/**'
 
 [outputs]
-  home = ['HTML', 'JSON']
+  home = ['HTML', 'JSON', 'feed']
+
+# /feed/ is the news feed address of the old WordPress site, people still read it.
+[outputFormats]
+  [outputFormats.feed]
+    mediaType = 'application/rss+xml'
+    path = 'feed'
+    baseName = 'index'
+    noUgly = true
 
 [params]
   noindex = true
@@ -34,11 +42,11 @@ enableRobotsTXT = true
 [menus]
   [[menus.main]]
     name = 'Features'
-    url = 'tour/'
+    url = 'features/'
     weight = 10
   [[menus.main]]
     name = 'Help'
-    url = 'support/'
+    url = 'help/'
     weight = 20
   [[menus.main]]
     name = 'News'
@@ -46,7 +54,7 @@ enableRobotsTXT = true
     weight = 30
   [[menus.main]]
     name = 'Get Involved'
-    url = 'contribute/'
+    url = 'get-involved/'
     weight = 40
   [[menus.main]]
     name = 'Search'
@@ -61,11 +69,11 @@ enableRobotsTXT = true
 
   [[menus.footer]]
     name = 'Features'
-    url = 'tour/'
+    url = 'features/'
     weight = 10
   [[menus.footer]]
     name = 'Help'
-    url = 'support/'
+    url = 'help/'
     weight = 20
   [[menus.footer]]
     name = 'News'
@@ -73,7 +81,7 @@ enableRobotsTXT = true
     weight = 30
   [[menus.footer]]
     name = 'Get Involved'
-    url = 'contribute/'
+    url = 'get-involved/'
     weight = 40
   [[menus.footer]]
     name = 'Download'

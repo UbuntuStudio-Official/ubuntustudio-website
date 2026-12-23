@@ -76,7 +76,7 @@ There are many more updates not covered here but are mentioned in the [Release N
 
 ## Get Involved!
 
-A great way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/contribute/)
+A great way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/get-involved/)
 
 ## Special Thanks
 

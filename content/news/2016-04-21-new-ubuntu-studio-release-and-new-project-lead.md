@@ -26,7 +26,7 @@ You can get the ISOs from [our download page!](/download/ "Ubuntu Studio downloa
 
 ## Want to help out?
 
-We are always looking for contributors. No developing skills needed, and for those who do aspire to do developing, we will teach you. Just head over to [ubuntustudio.org/contribute](/contribute/) to find out how to get started.
+We are always looking for contributors. No developing skills needed, and for those who do aspire to do developing, we will teach you. Just head over to [ubuntustudio.org/contribute](/get-involved/) to find out how to get started.
 
 ## Find any bugs?
 

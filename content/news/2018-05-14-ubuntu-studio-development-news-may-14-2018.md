@@ -48,4 +48,4 @@ Additionally, we plan to offer a “welcome center” and “software boutique�
 
 ## Help Needed
 
-As stated before, the Ubuntu Studio team consists of a handful of volunteers. If you would like to see this project flourish, [please contribute.](/contribute/) The best way is to subscribe to and introduce yourself on the [Ubuntu Studio Development mailing list](http://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-devel), and state how you would like to get involved.
+As stated before, the Ubuntu Studio team consists of a handful of volunteers. If you would like to see this project flourish, [please contribute.](/get-involved/) The best way is to subscribe to and introduce yourself on the [Ubuntu Studio Development mailing list](http://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-devel), and state how you would like to get involved.

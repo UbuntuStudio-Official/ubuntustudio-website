@@ -42,4 +42,4 @@ Ubuntu Studio is a community-run project, and donations are always welcome. If y
 
 Erich’s wife, Edubuntu Project Leader Amy Eickmeyer, lost her full-time job two weeks ago and the family is in desperate need of help in this time of hardship. If you could find it in your heart to donate extra to Ubuntu Studio, those funds will help the Eickmeyer family at this time.
 
-Contribution options are on the sidebar to the right or at [ubuntustudio.org/contribute](/contribute/).
+Contribution options are on the sidebar to the right or at [ubuntustudio.org/contribute](/get-involved/).

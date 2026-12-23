@@ -1,6 +1,8 @@
 ---
 title: "Appendix"
 url: "/help/audio-handbook/appendix/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--Appendix/
 weight: 110
 summary: "Troubleshooting, the command line, more plugins and pianos."
 ---

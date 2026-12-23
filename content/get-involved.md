@@ -1,6 +1,10 @@
 ---
 title: "Get Involved"
-url: "/contribute/"
+url: "/get-involved/"
+aliases:
+  - /contribute/
+  - /help/content/community/UbuntuStudio--Community/
+  - /help/content/community/UbuntuStudio--JoinTheTeam/
 nav_active: "Get Involved"
 ---
 
@@ -30,8 +34,8 @@ Join `ubuntu-studio-users@lists.ubuntu.com` for community discussions, volunteer
 {{< /cards >}}
 
 {{< links "Technical & testing resources:" >}}
-- [ISO Testing Guide](/development/testing/) - test daily {{< release "dev" "version" >}} images on real hardware
-- [{{< release "dev" "version" >}} Roadmap](/development/roadmap/) - current cycle goals and priorities
-- [Development pages](/development/) - highlights of the next release, team repositories, PPAs, and channels
+- [ISO Testing Guide](/get-involved/development/testing/) - test daily {{< release "dev" "version" >}} images on real hardware
+- [{{< release "dev" "version" >}} Roadmap](/get-involved/development/roadmap/) - current cycle goals and priorities
+- [Development pages](/get-involved/development/) - highlights of the next release, team repositories, PPAs, and channels
 - [Create a Launchpad account](https://help.launchpad.net/YourAccount/NewAccount) - required for bug triage and Ubuntu packaging
 {{< /links >}}

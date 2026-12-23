@@ -1,6 +1,8 @@
 ---
 title: "Ubuntu Studio Installer"
-url: "/ubuntu-studio-installer/"
+aliases:
+  - /ubuntu-studio-installer/
+  - /help/content/support/UbuntuStudio--UbuntuStudioInstaller/
 topic: "Getting started"
 weight: 20
 summary: "Add Ubuntu Studio apps to Ubuntu or another flavor you already use."
@@ -48,5 +50,5 @@ Mauro Gaspari has created an excellent tutorial on [FrontPageLinux.com](https://
   title="Packages installed? Check your audio setup"
   text="Make sure low-latency PipeWire audio is tuned for your USB interface, or browse the apps you just added."
   heading="h3"
-  primary_label="Audio Setup Guide" primary_url="audio-configuration/"
-  secondary_label="Explore Apps" secondary_url="tour/" >}}
+  primary_label="Audio Setup Guide" primary_url="help/audio-configuration/"
+  secondary_label="Explore Apps" secondary_url="features/" >}}

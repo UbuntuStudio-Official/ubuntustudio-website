@@ -1,0 +1,23 @@
+{{- /* News feed at /feed/, the address of the old WordPress site. The same feed is at /news/index.xml. */ -}}
+{{- $news := site.GetPage "/news" -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Ubuntu Studio News</title>
+<link>{{ $news.Permalink }}</link>
+<description>News from the Ubuntu Studio team</description>
+<language>en-us</language>
+{{- with $news.OutputFormats.Get "RSS" }}
+<atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml"/>
+{{- end }}
+{{- range first 20 (where site.RegularPages "Section" "news").ByDate.Reverse }}
+<item>
+<title>{{ .Title }}</title>
+<link>{{ .Permalink }}</link>
+<pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+<guid>{{ .Permalink }}</guid>
+<description>{{ .Params.summary | default .Summary | plainify | transform.XMLEscape | safeHTML }}</description>
+</item>
+{{- end }}
+</channel>
+</rss>

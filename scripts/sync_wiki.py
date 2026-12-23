@@ -134,6 +134,8 @@ def convert(source, page, links, site):
         "wiki": page["wiki"],
         "wiki_edited": edited.isoformat(),
     }
+    if page.get("aliases"):
+        head["aliases"] = page["aliases"]
     front = "".join(f"{key}: {json.dumps(value, ensure_ascii=False)}\n" for key, value in head.items())
     return f"---\n# Copied from the Ubuntu Wiki by scripts/sync_wiki.py. Edit the wiki page, not this file.\n{front}---\n\n{text}\n"
 
@@ -143,7 +145,7 @@ def main():
     site, pages, links = config["site"], config["pages"], {}
     for number, page in enumerate(pages, 1):
         page["weight"] = number * 10
-        page.setdefault("url", f"/development/{page['file']}/")
+        page.setdefault("url", f"/get-involved/development/{page['file']}/")
         links[f"{site}/{page['wiki']}"] = page["url"]
 
     files = {}

@@ -63,7 +63,7 @@ Beginning this release we are including the Invada Studio Plugins first created 
 
 This release contains **PipeWire 1.2.7**. One major feature this has over 1.2.4 is that `v4l2loopback` support is available via the `pipewire-v4l2` package which is not installed by default.
 
-PipeWire’s JACK compatibility is configured to use out-of-the-box and is zero-latency internally. System latency is configurable via [Ubuntu Studio Audio Configuration](/audio-configuration/).
+PipeWire’s JACK compatibility is configured to use out-of-the-box and is zero-latency internally. System latency is configurable via [Ubuntu Studio Audio Configuration](/help/audio-configuration/).
 
 However, if you would rather use straight JACK 2 instead, that’s also possible. Ubuntu Studio Audio Configuration can disable and enable PipeWire’s JACK compatibility on-the-fly. From there, you can simply use JACK via QJackCtl.
 
@@ -91,14 +91,14 @@ Additionally, Freeshow is an Electron-based application. Electron-based applicat
 We have additional snaps that are Ubuntu-specific, such as the Firmware Updater and the Security Center. Contrary to popular myth, Ubuntu does not have any plans to switch all packages to snaps, nor do we.
 
 **Q**: Will you make an ISO with {my favorite desktop environment}?  
-**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
+**A:** To do so would require creating an entirely new flavor of Ubuntu, which would require going through the Official Ubuntu Flavor application process. Since we’re completely volunteer-run, we don’t have the time or resources to do this. Instead, we recommend you download the [official flavor for the desktop environment of your choice](https://ubuntu.com/download/flavours) and use [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) to get Ubuntu Studio – which does \*not\* convert that flavor to Ubuntu Studio but adds its benefits.
 
 **Q:** What if I don’t want all these packages installed on my machine?  
 **A:** Simply use the **Ubuntu Studio Installer** to remove the features of Ubuntu Studio you don’t want or need!
 
 ## Get Involved!
 
-A wonderful way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/contribute/)
+A wonderful way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/get-involved/)
 
 **Our project leader, Erich Eickmeyer, is now working on Ubuntu Studio at least part-time, and is hoping that the users of Ubuntu Studio can give enough to generate a monthly part-time income. We’re not there, but if every Ubuntu Studio user donated monthly, we’d be there! Your donations are appreciated! If other distributions can do it, surely we can! See the sidebar for ways to give**!
 

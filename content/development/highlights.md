@@ -2,7 +2,7 @@
 # Copied from the Ubuntu Wiki by scripts/sync_wiki.py. Edit the wiki page, not this file.
 title: "27.04 Highlights"
 linkTitle: "27.04 Highlights"
-url: "/development/highlights/"
+url: "/get-involved/development/highlights/"
 weight: 30
 summary: "What is changing in the next release."
 wiki: "Ubuntu_Studio/dev/27.04-highlights"

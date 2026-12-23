@@ -44,7 +44,7 @@ In January 2016 we had an election for a new project lead, only one person answe
 
 ## Want to help out?
 
-We are desperate for contributors. Especially if you have developing skills, but your contribution is precious regardless of your field of activity. All you need is a genuine desire to learn, and we will do our best to teach you. Just head over to our [contribute](/contribute/) page to find out how to get started.
+We are desperate for contributors. Especially if you have developing skills, but your contribution is precious regardless of your field of activity. All you need is a genuine desire to learn, and we will do our best to teach you. Just head over to our [contribute](/get-involved/) page to find out how to get started.
 
 ## Found a bug?
 

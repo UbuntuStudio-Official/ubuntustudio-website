@@ -1,6 +1,8 @@
 ---
 title: "Using VST Plugins"
 url: "/help/audio-handbook/vst-plugins/"
+aliases:
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--UsingVSTPlugins/
 weight: 50
 summary: "Loading VST plugins with Carla."
 ---

@@ -14,7 +14,7 @@ Since it’s just out, you may experience some issues, so you might want to wait
 
 You can download Ubuntu Studio 20.10 from our [download page](/download/).
 
-If you find Ubuntu Studio useful, please consider [making a contribution.](/contribute/)
+If you find Ubuntu Studio useful, please consider [making a contribution.](/get-involved/)
 
 ## Upgrading
 
@@ -159,7 +159,7 @@ You can also donate directly via **PayPal**. You can establish either monthly re
 
 ## Get Involved!
 
-Another great way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/contribute/)
+Another great way to contribute is to get involved with the project directly! We’re always looking for new volunteers to help with packaging, documentation, tutorials, user support, and MORE! [Check out all the ways you can contribute!](/get-involved/)
 
 ## Special Thanks
 

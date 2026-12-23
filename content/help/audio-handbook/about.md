@@ -2,7 +2,10 @@
 title: "Ubuntu Studio Audio Handbook"
 linkTitle: "About This Book"
 url: "/help/audio-handbook/"
-aliases: ["/audio-handbook/"]
+aliases:
+  - /audio-handbook/
+  - /help/content/handbook/UbuntuStudio--AudioHandbook/
+  - /help/content/handbook/UbuntuStudio--AudioHandbook--AboutThisBook/
 weight: 10
 summary: "An older book by Peter Reppert about recording music at home."
 ---

@@ -32,11 +32,11 @@ New versions come out in April and October, together with Ubuntu. Every two year
 
 ### How do I install it?
 
-Follow the [Getting Started](/getting-started/) guide. You can try everything from a USB stick first, without changing your computer.
+Follow the [Getting Started](/help/getting-started/) guide. You can try everything from a USB stick first, without changing your computer.
 
 ### I already have Ubuntu. Do I need to reinstall?
 
-No. [Ubuntu Studio Installer](/ubuntu-studio-installer/) adds our apps and audio settings to Ubuntu or any official flavor. Your desktop stays as it is.
+No. [Ubuntu Studio Installer](/help/ubuntu-studio-installer/) adds our apps and audio settings to Ubuntu or any official flavor. Your desktop stays as it is.
 
 ### Can I run it in a virtual machine?
 
@@ -54,13 +54,13 @@ No. Ubuntu Studio uses PipeWire. It handles normal desktop sound and JACK apps a
 
 ### I hear clicks or crackling. What can I do?
 
-Increase the buffer size. [Ubuntu Studio Audio Configuration](/audio-configuration/) shows how, and what else to try.
+Increase the buffer size. [Ubuntu Studio Audio Configuration](/help/audio-configuration/) shows how, and what else to try.
 
 ## Hardware
 
 ### Will my audio interface work?
 
-If it is USB class-compliant, it works without drivers. Most modern USB interfaces are. The [audio guide](/audio-configuration/) has examples. For other devices, boot from the USB stick and try before you install.
+If it is USB class-compliant, it works without drivers. Most modern USB interfaces are. The [audio guide](/help/audio-configuration/) has examples. For other devices, boot from the USB stick and try before you install.
 
 ### Can I install TLP to save battery?
 
@@ -70,7 +70,7 @@ Please do not. TLP conflicts with a package that the desktop needs, and installi
 
 ### Which apps are included?
 
-See [Features](/tour/). During installation you can choose only the suites you need.
+See [Features](/features/). During installation you can choose only the suites you need.
 
 ## Did not find your answer?
 

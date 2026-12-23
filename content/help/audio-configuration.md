@@ -1,6 +1,10 @@
 ---
 title: "Ubuntu Studio Audio Configuration"
-url: "/audio-configuration/"
+aliases:
+  - /audio-configuration/
+  - /help/content/support/UbuntuStudio--AudioConfiguration/
+  - /help/content/handbook/UbuntuStudio--ProAudioIntro/
+  - /help/content/tips/05-audio/
 topic: "Audio"
 weight: 10
 summary: "How PipeWire works, which audio interfaces work, and how to fix clicks and crackling."
@@ -56,5 +60,5 @@ Open **Ubuntu Studio Audio Configuration** from the menu. Changes apply system-w
   label="Still stuck?"
   title="Ask the community or return to the setup guide"
   text="Post your audio interface model and Ubuntu Studio version on Ubuntu Discourse for fast help."
-  primary_label="Help & Support" primary_url="support/"
-  secondary_label="Back to Getting Started" secondary_url="getting-started/" >}}
+  primary_label="Help & Support" primary_url="help/"
+  secondary_label="Back to Getting Started" secondary_url="help/getting-started/" >}}
