@@ -19,11 +19,10 @@
 {{- end }}
 {{- with site.GetPage "/news" }}{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="Ubuntu Studio News" href="{{ .Permalink }}"/>{{ end }}{{ end }}
 <meta content="Ubuntu Studio" property="og:site_name"/>
-{{- with resources.Get "screenshots/hero_final_2.png" }}
-<meta content="{{ .Permalink }}" property="og:image"/>
-{{- else }}
-<meta content="{{ "assets/screenshots/hero_final_2.png" | absURL }}" property="og:image"/>
-{{- end }}
+<meta content="{{ "assets/ubuntu-studio-share.png" | absURL }}" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Ubuntu Studio logo" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <link href="{{ "assets/archive/favicon-96x96-36b105dd29.png" | relURL }}" rel="icon" sizes="96x96" type="image/png"/>
 <link href="{{ "assets/archive/favicon-d6757a5217.svg" | relURL }}" rel="icon" type="image/svg+xml"/>
