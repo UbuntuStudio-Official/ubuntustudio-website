@@ -25,6 +25,8 @@ jobs:
     env:
       HUGO_VERSION: 0.140.2
       HUGO_DEB_SHA256: fe765fa8ad9d43bc13e64ee27e0b45d55182b8cf298c5bca2e46cc0889e6826c
+      DART_SASS_VERSION: 1.97.0
+      DART_SASS_SHA256: 6fb01112aef15cc07c5a4cee789f5c746d0c7732213e9fcc250e06ad25cbf317
     steps:
       - name: Install Hugo CLI
         run: |
@@ -32,11 +34,19 @@ jobs:
           echo "${HUGO_DEB_SHA256}  /tmp/hugo.deb" | sha256sum -c -
           sudo dpkg -i /tmp/hugo.deb
           rm -f /tmp/hugo.deb
+      - name: Install Dart Sass
+        run: |
+          wget -O /tmp/sass.tar.gz "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
+          echo "${DART_SASS_SHA256}  /tmp/sass.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/sass.tar.gz -C "${RUNNER_TEMP}"
+          echo "${RUNNER_TEMP}/dart-sass" >> "${GITHUB_PATH}"
       - name: Checkout
         uses: actions/checkout@v4
         with:
           submodules: recursive
           fetch-depth: 0
+      - name: Install Vanilla Framework
+        run: npm ci --ignore-scripts
       - name: Setup Pages
         id: pages
         if: github.event_name != 'pull_request'

@@ -4,7 +4,7 @@ Work-in-progress Hugo rewrite of the Ubuntu Studio website.
 
 ## How it is built
 
-The site runs on Hugo 0.140.2 extended and deploys to GitHub Pages via GitHub Actions. There are no CSS or JS frameworks (no Bootstrap or WordPress leftovers) - just one stylesheet (`assets/css/site.css`) and a small vanilla JS file (`assets/js/site.js`). Fonts are self-hosted Ubuntu variable fonts, and screenshots are converted to WebP during the build.
+The site runs on Hugo 0.140.2 extended and deploys to GitHub Pages via GitHub Actions. The look comes from [Vanilla Framework](https://vanillaframework.io/), the design system of ubuntu.com, with a small JS file (`assets/js/site.js`). Fonts are self-hosted Ubuntu variable fonts, and screenshots are converted to WebP during the build.
 
 Search is static as well: Hugo generates `index.json` on every build and `/search/` filters it in the browser.
 
@@ -23,7 +23,24 @@ You can edit pages, news, and release info in the browser with Pages CMS (https:
 
 Menu links are in `hugo.toml`. News posts go into `content/news/YYYY-MM-DD-slug.md`.
 
+## Styles
+
+- `assets/scss/_setup.scss` - Vanilla settings we change: the blue color, the largest heading, our own fonts
+- `assets/scss/_header-footer.scss` - header and footer
+- `assets/scss/home.scss` - home page
+- `assets/css/site.css` - all other pages, until they move to Vanilla too
+
+Vanilla is licensed under LGPL-3.0. We do not change its files. The version is fixed in `package.json`. To update it, change the number there, run `npm install` and look through the pages before you merge.
+
 ## Local build
+
+You need Hugo extended, [Dart Sass](https://sass-lang.com/dart-sass/) (`sudo snap install dart-sass`) and npm. Once after cloning:
+
+```sh
+npm ci
+```
+
+Then:
 
 ```sh
 hugo server -D

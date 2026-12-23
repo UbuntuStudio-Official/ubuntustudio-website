@@ -1,82 +1,73 @@
 {{ define "main" }}
 {{- $home := site.Data.home }}
 {{- with $home.hero }}
-<section class="us-v-hero">
-<div class="container">
-<div class="us-v-hero-head">
-<div class="us-v-hero-top">
-{{- with .eyebrow }}<p class="us-v-eyebrow">{{ . }}</p>{{- end }}
-<h1>{{ partial "lines.html" .title }}</h1>
-<p class="us-v-hero-lead">
-{{ partial "lines.html" .text }}
+<section class="p-section--hero us-hero">
+<div class="grid-row--50-50-on-large">
+<div class="grid-col">
+{{- with .eyebrow }}<p class="p-text--small-caps">{{ . }}</p>{{- end }}
+<h1 class="p-heading--display">{{ partial "lines.html" .title }}</h1>
+<p>{{ partial "lines.html" .text }}</p>
+<p>
+<a class="p-button--brand" href="{{ .button_url | relURL }}">{{ .button }}</a>
+<a href="{{ .link_url | relURL }}">{{ .link }}&nbsp;&rsaquo;</a>
 </p>
-<div class="us-v-hero-actions">
-<a class="us-btn-primary" href="{{ .button_url | relURL }}">{{ .button }}</a>
-<a class="us-link-arrow" href="{{ .link_url | relURL }}">{{ .link }} &rsaquo;</a>
 </div>
-</div>
-<div aria-hidden="true" class="us-v-hero-art">
-<img alt="" class="us-art-base" decoding="async" src="{{ "assets/hero/base.svg" | relURL }}"/>
-<img alt="" class="us-art-layer us-art-l1" decoding="async" src="{{ "assets/hero/objects1.svg" | relURL }}"/>
-<img alt="" class="us-art-layer us-art-l2" decoding="async" src="{{ "assets/hero/objects2.svg" | relURL }}"/>
-<img alt="" class="us-art-layer us-art-l3" decoding="async" src="{{ "assets/hero/objects3.svg" | relURL }}"/>
-<img alt="" class="us-art-layer us-art-light" decoding="async" src="{{ "assets/hero/light.svg" | relURL }}"/>
-</div>
+<div aria-hidden="true" class="grid-col us-hero-art">
+{{- range slice "base" "objects1" "objects2" "objects3" "light" }}
+<img alt="" decoding="async" src="{{ printf "assets/hero/%s.svg" . | relURL }}"/>
+{{- end }}
 </div>
 </div>
 </section>
 {{- end }}
 
-<section class="us-v-section us-v-section--alt">
-<div class="container">
-<div class="us-v-rule-header">
+<section class="p-section">
+<div class="row">
+<div class="col-12">
+<hr class="p-rule"/>
 <h2>{{ $home.news.title }}</h2>
 </div>
+</div>
 {{- $news := (where .Site.RegularPages "Section" "news").ByDate.Reverse }}
-<div class="us-news-split">
-<div class="us-news-lead-col">
-{{- range first 1 $news }}
-{{- partial "news-card.html" (dict "page" . "variant" "featured" "heading" "h3") }}
-{{- end }}
-{{- range first 1 (after 1 $news) }}
-{{- partial "news-card.html" (dict "page" . "variant" "list" "heading" "h3") }}
-{{- end }}
+<div class="grid-row--50-50-on-large">
+<div class="grid-col">
+{{- range first 1 $news }}{{ partial "home-news.html" (dict "page" . "lead" true) }}{{ end }}
+{{- range first 1 (after 1 $news) }}{{ partial "home-news.html" (dict "page" .) }}{{ end }}
 </div>
-<div class="us-news-list">
-{{- range first 3 (after 2 $news) }}
-{{- partial "news-card.html" (dict "page" . "variant" "list" "heading" "h3") }}
-{{- end }}
+<div class="grid-col">
+{{- range first 3 (after 2 $news) }}{{ partial "home-news.html" (dict "page" .) }}{{ end }}
 </div>
 </div>
-<p class="us-news-more"><a class="us-link-arrow" href="{{ "news/" | relURL }}">{{ $home.news.link }} &rsaquo;</a></p>
+<div class="row">
+<div class="col-12">
+<p><a href="{{ "news/" | relURL }}">{{ $home.news.link }}&nbsp;&rsaquo;</a></p>
+</div>
 </div>
 </section>
 
-<section class="us-v-section" id="workflows">
-<div class="container">
-<div class="us-v-rule-header">
-<h2>{{ $home.suites.title }}</h2>
-<p>{{ partial "lines.html" $home.suites.text }}</p>
-</div>
-<div class="us-v-suites">
+<section class="p-section" id="workflows">
+{{- partial "home-heading.html" $home.suites }}
+<div class="row">
+<div class="col-12">
+<div class="us-suites">
 {{- range $home.suites.items }}
-<div class="us-v-suite">
-<h3>{{ .name }}</h3>
-<span class="us-v-suite-sub">{{ .subtitle }}</span>
+<div>
+<hr class="p-rule"/>
+<h3 class="p-heading--4">{{ .name }}</h3>
+<p class="p-text--small u-text--muted">{{ .subtitle }}</p>
 <p>{{ partial "lines.html" .description }}</p>
 {{- with .guides }}
-<ul class="us-suite-guides">
+<ul class="p-list">
 {{- range . }}
-<li><a href="{{ .url | relURL }}">{{ .label }} &rsaquo;</a></li>
+<li class="p-list__item"><a href="{{ .url | relURL }}">{{ .label }}&nbsp;&rsaquo;</a></li>
 {{- end }}
 </ul>
 {{- end }}
-<a class="us-link-arrow" href="{{ .link_url | relURL }}">{{ .link_label }} &rsaquo;</a>
+<p><a href="{{ .link_url | relURL }}">{{ .link_label }}&nbsp;&rsaquo;</a></p>
 </div>
 {{- end }}
 </div>
 {{- with $home.hero }}
-<div class="us-v-hero-stage">
 {{- $alt := partial "fill.html" .alt }}
 {{- with resources.Get (strings.TrimPrefix "/" .image) }}
 {{- $h800 := .Resize "800x webp q82" -}}
@@ -84,18 +75,16 @@
 <img alt="{{ $alt }}" decoding="async" fetchpriority="high" height="{{ $h1600.Height }}" sizes="(max-width: 767px) 100vw, 1310px" src="{{ $h1600.RelPermalink }}" srcset="{{ $h800.RelPermalink }} 800w, {{ $h1600.RelPermalink }} 1600w" width="{{ $h1600.Width }}"/>
 {{- else }}{{ errorf "data/home.yaml: picture %q not found in assets" .image }}
 {{- end }}
-</div>
 {{- end }}
+</div>
 </div>
 </section>
 
-<section class="us-v-section us-v-section--alt">
-<div class="container">
-<div class="us-v-rule-header">
-<h2>{{ $home.compare.title }}</h2>
-<p>{{ partial "lines.html" $home.compare.text }}</p>
-</div>
-<table class="us-v-compare-table">
+<section class="p-section">
+{{- partial "home-heading.html" $home.compare }}
+<div class="row">
+<div class="col-12">
+<table class="us-compare">
 <thead>
 <tr>
 <th>If you use</th>
@@ -107,31 +96,28 @@
 {{- range $home.compare.items }}
 <tr>
 <td>{{ .legacy }}</td>
-<td class="us-v-compare-app">{{- $app := .app -}}{{ with .url }}<a href="{{ . | relURL }}">{{ $app }}</a>{{ else }}{{ $app }}{{ end }}</td>
+<td>{{- $app := .app -}}{{ with .url }}<a href="{{ . | relURL }}">{{ $app }}</a>{{ else }}{{ $app }}{{ end }}</td>
 <td>{{ partial "lines.html" .covers }}</td>
 </tr>
 {{- end }}
 </tbody>
 </table>
-<p class="us-compare-more"><a class="us-link-arrow" href="{{ "tour/" | relURL }}">{{ $home.compare.link }} &rsaquo;</a></p>
+<p><a href="{{ "tour/" | relURL }}">{{ $home.compare.link }}&nbsp;&rsaquo;</a></p>
+</div>
 </div>
 </section>
 
-<section class="us-v-section">
-<div class="container">
-<div class="us-v-rule-header">
-<h2>{{ $home.community.title }}</h2>
-<p>{{ partial "lines.html" $home.community.text }}</p>
-</div>
-<div class="us-v-community-grid">
+<section class="p-section">
+{{- partial "home-heading.html" $home.community }}
+<div class="row">
 {{- range $home.community.items }}
-<div class="us-v-community-card">
-<h3>{{ partial "fill.html" .title }}</h3>
+<div class="col-4 col-medium-2">
+<hr class="p-rule"/>
+<h3 class="p-heading--4">{{ partial "fill.html" .title }}</h3>
 <p>{{ partial "lines.html" .text }}</p>
-<a class="us-link-arrow" href="{{ if hasPrefix .url "http" }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}">{{ .link }} &rsaquo;</a>
+<p><a href="{{ if hasPrefix .url "http" }}{{ .url }}{{ else }}{{ .url | relURL }}{{ end }}">{{ .link }}&nbsp;&rsaquo;</a></p>
 </div>
 {{- end }}
-</div>
 </div>
 </section>
 {{ end }}

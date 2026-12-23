@@ -4,14 +4,12 @@
 <head>
 {{- partial "head.html" . }}
 </head>
-<body{{ if .IsHome }} class="home"{{ end }}>
-<div id="page">
-<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+<body class="is-dark">
+<a class="p-link--skip" href="#content">Skip to content</a>
 {{- partial "header.html" . }}
 <main id="content">
 {{ block "main" . }}{{ end }}
 </main>
 {{- partial "footer.html" . }}
-</div>
 </body>
 </html>

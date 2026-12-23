@@ -1,0 +1,23 @@
+// Header and footer for pages that still use site.css.
+// Goes away together with site.css when all pages are on Vanilla.
+@import 'setup';
+
+@include vf-b-placeholders;
+@include vf-b-themes;
+@include vf-b-typography-fontfaces;
+@include vf-b-typography-definitions;
+@include vf-b-grid-definitions;
+@include vf-b-button;
+@include vf-b-links;
+@include vf-b-hr;
+@include vf-p-buttons;
+@include vf-p-grid;
+@include vf-p-list-placeholders;
+@include vf-p-inline-list;
+@include vf-p-links;
+@include vf-p-navigation;
+@include vf-p-rule;
+@include vf-p-strip;
+@include vf-u-text-muted;
+
+@import 'header-footer';
