@@ -84,6 +84,10 @@ enableRobotsTXT = true
     url = 'get-involved/'
     weight = 40
   [[menus.footer]]
+    name = 'Development'
+    url = 'get-involved/development/'
+    weight = 45
+  [[menus.footer]]
     name = 'Download'
     url = 'download/'
     weight = 50
