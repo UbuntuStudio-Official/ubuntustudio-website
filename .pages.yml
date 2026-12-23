@@ -108,7 +108,7 @@ content:
         required: true
         # Same list as in data/help.yaml, which also sets the order.
         options:
-          values: ["Getting started", "Audio", "Audio Handbook", "FAQ"]
+          values: ["Getting started", "Audio", "FAQ"]
       - name: weight
         label: Order in Topic
         type: number
@@ -124,6 +124,38 @@ content:
       - name: body
         label: Content
         # Plain text editor: these pages use Hugo shortcodes, a visual editor could break them.
+        type: code
+
+  - name: audio-handbook
+    label: Audio Handbook (archive)
+    type: collection
+    path: content/help/audio-handbook
+    subfolders: false
+    view:
+      fields: [title, weight]
+      primary: title
+      sort: [weight, title]
+      default:
+        sort: weight
+        order: asc
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+      - name: url
+        label: Page URL
+        type: string
+        required: true
+      - name: weight
+        label: Order in the Book
+        type: number
+      - name: summary
+        label: Short Summary
+        type: string
+      - name: body
+        label: Content
+        # Plain text editor, as on the other help pages.
         type: code
 
   - name: guides

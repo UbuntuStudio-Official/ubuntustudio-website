@@ -102,24 +102,24 @@
         })
         .then(entries => {
             const matches = [];
-            for (const [title, path, body] of entries) {
+            for (const [title, path, body, archive] of entries) {
                 const heading = title.toLowerCase();
                 const text = body.toLowerCase();
                 if (words.some(w => !heading.includes(w) && !text.includes(w))) continue;
                 const score = words.reduce((sum, w) => sum + (heading.includes(w) ? 5 : 1), 0);
-                matches.push({ title, path, body, text, score });
+                matches.push({ title, path, body, text, score, archive: archive || 0 });
             }
-            matches.sort((a, b) => b.score - a.score);
+            matches.sort((a, b) => a.archive - b.archive || b.score - a.score);
             const rendered = matches.slice(0, 50);
             status.textContent = matches.length > 50
                 ? `Showing 50 of ${matches.length} results.`
                 : `${matches.length} ${matches.length === 1 ? 'result' : 'results'}.`;
-            for (const { title, path, body, text } of rendered) {
+            for (const { title, path, body, text, archive } of rendered) {
                 const item = document.createElement('li');
                 item.className = 'p-list__item';
                 const link = document.createElement('a');
                 link.href = path;
-                link.textContent = title;
+                link.textContent = archive ? `${title} (archive)` : title;
                 const summary = document.createElement('p');
                 const start = Math.max(0, text.indexOf(words[0]) - 70);
                 const excerpt = body.slice(start, start + 210).trim();

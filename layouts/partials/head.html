@@ -8,7 +8,7 @@
 <meta content="{{ with .Params.summary }}{{ . }}{{ else }}{{ site.Data.site.tagline }}{{ end }}" property="og:description"/>
 <meta content="{{ .Permalink }}" property="og:url"/>
 <link rel="canonical" href="{{ .Permalink }}"/>
-{{- if site.Params.noindex }}
+{{- if or site.Params.noindex .Params.archive }}
 <meta name="robots" content="noindex"/>
 {{- end }}
 {{- with site.GetPage "/news" }}{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="Ubuntu Studio News" href="{{ .Permalink }}"/>{{ end }}{{ end }}

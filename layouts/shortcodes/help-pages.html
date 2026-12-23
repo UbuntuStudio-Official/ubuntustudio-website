@@ -1,11 +1,13 @@
-{{- /* List of all help pages by topic: {{< help-pages >}}. New pages from content/help show up by themselves. */ -}}
+{{- /* List of all help pages by topic: {{< help-pages >}}. New pages from content/help show up by themselves. An archived book is one link. */ -}}
 <div class="us-columns">
 {{- range partialCached "help-topics.html" "help" }}
 <div>
 <h2 class="p-heading--4">{{ .name }}</h2>
 <ul class="p-list--divided">
-{{- range .pages }}
-<li class="p-list__item"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ with .Params.summary }}<br/>{{ . }}{{ end }}</li>
+{{- range $i, $p := .pages }}
+{{- if or (not .Params.archive) (eq $i 0) }}
+<li class="p-list__item"><a href="{{ .RelPermalink }}">{{ cond (eq .Params.archive true) .Title .LinkTitle }}</a>{{ with .Params.summary }}<br/>{{ . }}{{ end }}</li>
+{{- end }}
 {{- end }}
 </ul>
 </div>
