@@ -74,3 +74,19 @@ Full build + link check (same as CI):
 hugo -d /tmp/site --gc --minify --cleanDestinationDir --baseURL https://ubuntustudio-official.github.io/ubuntustudio-website-new/
 python3 scripts/check_site.py /tmp/site https://ubuntustudio-official.github.io/ubuntustudio-website-new/
 ```
+
+## License
+
+- **Code** (templates, styles, scripts, configuration): MIT, see [LICENSE](LICENSE).
+- **Texts** written for this site: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Wiki pages** in `content/development/` and the **Audio Handbook** in `content/help/audio-handbook/`, with its pictures: CC BY-SA 4.0, by their authors on the Ubuntu wikis.
+
+These licenses do not cover:
+
+- news posts and other texts from the old site, from before December 2026. They belong to their authors
+- the Ubuntu and Ubuntu Studio names and logos. Ubuntu is a registered trademark of Canonical Ltd.
+- the home page illustration by [Playmain](https://www.playmain.com/)
+- screenshots and logos of other projects
+- Ubuntu fonts in `static/assets/fonts/` and Vanilla Framework, which have their own licenses
+
+By sending a pull request, you agree to publish your changes under the same licenses.

@@ -81,7 +81,7 @@
 {{- end }}
 {{- with .Params.wiki }}
 {{- $url := printf "%s/%s" site.Data.wiki.site . }}
-<p class="p-text--small u-text--muted">This page comes from the <a href="{{ $url }}">Ubuntu Wiki</a>, last edited there on {{ dateFormat "January 2, 2006" $page.Params.wiki_edited }}. Its text is by <a href="{{ $url }}?action=history">wiki contributors</a>, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. To change it, <a href="{{ $url }}?action=edit">edit the wiki page</a>. Changes show up here after a review.</p>
+<p class="p-text--small u-text--muted">This page comes from the <a href="{{ $url }}">Ubuntu Wiki</a>, last edited there on {{ dateFormat "January 2, 2006" $page.Params.wiki_edited }}. Its text is by <a href="{{ $url }}?action=history">wiki contributors</a>, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. To change it, <a href="{{ $url }}?action=edit">edit the wiki page</a>. Changes show up here the next day.</p>
 {{- end }}
 </article>
 {{- $at := 0 }}
