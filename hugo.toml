@@ -1,4 +1,4 @@
-baseURL = 'https://ubuntustudio-official.github.io/ubuntustudio-website-new/'
+baseURL = 'https://ubuntustudio-official.github.io/ubuntustudio-website/'
 languageCode = 'en-us'
 title = 'Ubuntu Studio'
 enableRobotsTXT = true
