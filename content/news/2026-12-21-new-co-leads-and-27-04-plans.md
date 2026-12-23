@@ -12,12 +12,11 @@ summary: >-
   fixes, and hearing directly from creators.
 draft: false
 ---
-
 Ubuntu Studio is continuing forward with a new co-lead team, and we want to share what comes next.
 
 First, a big thank you to Erich Eickmeyer for 8 years of leading Ubuntu Studio. He stepped up when the project was stagnating and built it into the active flavor for creatives it is today. We are deeply grateful for his work and the solid foundation he leaves behind.
 
-Moving forward, **Eylul Dogruel (@eylul)** and **Viktor Pashaiev (@steelf)** are stepping up as co-leads. Eylul will focus on audio and visual workflows and design so we can all enjoy what you create. Viktor will handle technical decisions, packaging, and the codebase so you can work without even noticing the OS.
+Moving forward, **Eylul Dogruel** and **Viktor Pashaiev** are stepping up as co-leads. Eylul will focus on audio and visual workflows and design so we can all enjoy what you create. Viktor will handle technical decisions, packaging, and the codebase so you can work without even noticing the OS.
 
 ## What this means for 27.04 and beyond
 
