@@ -3,7 +3,7 @@
 title: "ISO Testing Guide"
 linkTitle: "ISO Testing Guide"
 url: "/get-involved/development/testing/"
-weight: 40
+weight: 50
 summary: "How to test daily images and report results."
 wiki: "Ubuntu_Studio/dev/testing"
 wiki_edited: "2026-12-20"

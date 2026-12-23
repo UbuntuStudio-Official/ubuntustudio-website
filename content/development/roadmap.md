@@ -3,7 +3,7 @@
 title: "Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap"
 linkTitle: "Roadmap"
 url: "/get-involved/development/roadmap/"
-weight: 20
+weight: 30
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
 wiki_edited: "2026-12-23"

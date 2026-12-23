@@ -16,7 +16,7 @@ Home page for Ubuntu Studio development, release tracking, testing, and team res
 
 - [27.04 (Tenacious T-Rex) Roadmap](/get-involved/development/roadmap/) - release milestones, freeze dates, and task checklist.
 - [27.04 Highlights](/get-involved/development/highlights/) - running list of notable changes for the 27.04 Release Notes.
-- [Ubuntu Studio 27.04](https://wiki.ubuntu.com/Ubuntu_Studio/27.04) - public 27.04 release page.
+- [Ubuntu Studio 27.04](/get-involved/development/next-release/) - public 27.04 release page.
 
 ## Testing
 
