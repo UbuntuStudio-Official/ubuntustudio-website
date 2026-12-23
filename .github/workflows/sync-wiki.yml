@@ -2,7 +2,9 @@ name: Copy pages from the Ubuntu Wiki
 
 on:
   schedule:
-    - cron: "17 5 * * *"
+    # Not at 1:00 sharp: GitHub is busy at the start of the hour and starts runs late
+    - cron: "7 1 * * *"
+      timezone: "Europe/Warsaw"
   workflow_dispatch:
 
 permissions:
@@ -16,6 +18,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
       BRANCH: wiki-sync
@@ -27,28 +30,99 @@ jobs:
       - name: Install tools
         run: sudo apt-get update -q && sudo apt-get install -yq pandoc python3-yaml
       - name: Copy the pages
-        run: /usr/bin/python3 scripts/sync_wiki.py
-      - name: Open or update the pull request
+        id: copy
         run: |
+          /usr/bin/python3 scripts/sync_wiki.py
           git add content/development
           if git diff --cached --quiet; then
             echo "No changes on the wiki"
-            exit 0
+            # Bad changes were undone on the wiki, so their pull request is not needed
+            old=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+            if [ -n "$old" ]; then
+              gh pr close "$old" --comment "The wiki page is back to the version on the site."
+              git push origin --delete "$BRANCH" || true
+            fi
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-          # The same changes are already waiting in the pull request
+      - name: Check the changes
+        id: check
+        if: steps.copy.outputs.changed
+        run: |
+          if /usr/bin/python3 scripts/check_wiki_change.py > "$RUNNER_TEMP/reasons.txt"; then
+            echo "safe=true" >> "$GITHUB_OUTPUT"
+          fi
+          cat "$RUNNER_TEMP/reasons.txt"
+      - name: Open or update the pull request
+        id: pr
+        if: steps.copy.outputs.changed
+        run: |
+          # The same changes may already wait in the pull request
           if git fetch -q origin "$BRANCH" && git diff --cached --quiet FETCH_HEAD -- content/development; then
             echo "Nothing new since the last run"
+            sha=$(git rev-parse FETCH_HEAD)
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git switch -c "$BRANCH"
             git commit -m "Update development pages from the wiki"
             git push --force origin "$BRANCH"
-            # Pull requests opened by a workflow do not start the build check, so start it here
-            gh workflow run hugo.yml --ref "$BRANCH"
+            sha=$(git rev-parse HEAD)
           fi
-          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
-            gh pr create --base main --head "$BRANCH" \
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          number=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$number" ]; then
+            url=$(gh pr create --base main --head "$BRANCH" \
               --title "Update development pages from the wiki" \
-              --body "The pages changed on the Ubuntu Wiki. Anyone can edit the wiki, so please read the changes before you merge."
+              --body "The pages changed on the Ubuntu Wiki.")
+            number=${url##*/}
           fi
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+      - name: Build
+        if: steps.copy.outputs.changed
+        env:
+          SHA: ${{ steps.pr.outputs.sha }}
+        run: |
+          # Pull requests opened by a workflow do not start the build, so start it here
+          started=$(date -u -d '30 seconds ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh workflow run hugo.yml --ref "$BRANCH"
+          run=""
+          for _ in $(seq 1 24); do
+            run=$(gh run list --workflow hugo.yml --commit "$SHA" --event workflow_dispatch --created ">=$started" --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+            [ -n "$run" ] && break
+            sleep 5
+          done
+          [ -n "$run" ] || { echo "::error::The build did not start"; exit 1; }
+          result=""
+          for _ in $(seq 1 90); do
+            result=$(gh run view "$run" --json status,conclusion --jq 'select(.status == "completed").conclusion')
+            [ -n "$result" ] && break
+            sleep 10
+          done
+          echo "Build $run: ${result:-still running}"
+          [ "$result" = "success" ]
+      - name: Leave it to a person
+        if: steps.copy.outputs.changed && !steps.check.outputs.safe
+        env:
+          NUMBER: ${{ steps.pr.outputs.number }}
+        run: |
+          {
+            echo "Not merged automatically, please have a look:"
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/reasons.txt"
+            echo '```'
+          } > "$RUNNER_TEMP/comment.md"
+          gh pr comment "$NUMBER" --body-file "$RUNNER_TEMP/comment.md"
+          echo "::error::Pull request #$NUMBER needs a person"
+          exit 1
+      - name: Merge and publish
+        if: steps.copy.outputs.changed && steps.check.outputs.safe
+        env:
+          NUMBER: ${{ steps.pr.outputs.number }}
+          SHA: ${{ steps.pr.outputs.sha }}
+        run: |
+          gh pr merge "$NUMBER" --merge --match-head-commit "$SHA"
+          # A merge made by a workflow does not start the build either
+          gh workflow run hugo.yml --ref main
+          git push origin --delete "$BRANCH" || true
