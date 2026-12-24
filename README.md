@@ -1,4 +1,4 @@
-# Ubuntu Studio website (new)
+# Ubuntu Studio website
 
 Work-in-progress Hugo rewrite of the Ubuntu Studio website.
 
