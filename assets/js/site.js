@@ -85,6 +85,19 @@
         }
     });
 
+    for (const link of document.querySelectorAll('a[href^="https://cdimage.ubuntu.com/ubuntustudio/"]')) {
+        link.addEventListener('click', () => {
+            if (!window.goatcounter?.count) return;
+            const file = new URL(link.href).pathname.split('/').filter(Boolean).pop();
+            if (!file || (!file.endsWith('.iso') && !file.endsWith('.torrent'))) return;
+            window.goatcounter.count({
+                path: 'download/' + file,
+                title: 'Download ' + file,
+                event: true,
+            });
+        });
+    }
+
     const search = document.querySelector('[data-archive-search]');
     if (!search) return;
     const query = new URLSearchParams(location.search).get('s')?.trim() || '';
