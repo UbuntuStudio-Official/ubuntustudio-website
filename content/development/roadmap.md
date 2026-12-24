@@ -28,14 +28,14 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [x] **Tech:** Fix `cpupower-gui` Balanced CPU frequency lock in 27.04 ([LP #2178313](https://bugs.launchpad.net/bugs/2178313) - stops CPU from getting stuck at low frequency; `1.0.0-6ubuntu5` landed in `tenacious`)
 - [ ] **Tech:** Land `cpupower-gui` SRUs for 26.10 and 26.04 LTS ([LP #2178313](https://bugs.launchpad.net/bugs/2178313) - `1.0.0-6ubuntu4.1` and `1.0.0-6ubuntu0.26.04.4` uploaded to Unapproved queue, awaiting SRU review)
 - [x] **Tech:** Sync `cpupower-gui` 1.0.2 from Debian ([Debian #1158327](https://bugs.debian.org/1158327), [LP #2194084](https://bugs.launchpad.net/bugs/2194084) - `1.0.2-2` synced to `tenacious`, drops Ubuntu delta)
-- [ ] **Tech:** Sync `rtirq` 20240905 from Debian ([Salsa MR !3](https://salsa.debian.org/multimedia-team/rtirq/-/merge_requests/3), [LP #1914110](https://bugs.launchpad.net/bugs/1914110) - updates real-time audio IRQ priority handling for lower latency)
+- [ ] **Tech:** Sync `rtirq` 20240905 from Debian ([Salsa MR !3](https://salsa.debian.org/multimedia-team/rtirq/-/merge_requests/3) - green Salsa CI, [LP #1914110](https://bugs.launchpad.net/bugs/1914110) - updates real-time audio IRQ priority handling for lower latency)
 - [x] **Tech:** Fix `ubuntustudio-panel-refresh` snap icon typo in `ubuntustudio-default-settings` ([LP #2193454](https://bugs.launchpad.net/bugs/2193454) - `27.04.1` uploaded to `tenacious`)
 - [x] **Tech:** Fix remaining `ubuntustudio-default-settings` live/performance issues ([LP #2193456](https://bugs.launchpad.net/bugs/2193456), [LP #2193458](https://bugs.launchpad.net/bugs/2193458) - `27.04.2` uploaded to `tenacious`)
 - [ ] **Tech:** Fix `blender` Extensions add-on error ([Debian #1151174](https://bugs.debian.org/1151174) - fixes Extensions tab failing to load out of the box, found in 27.04 testing)
-- [x] **Tech:** Merge `shotcut` 26.11.15 from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087) - `26.11.15+ds-1ubuntu1` uploaded to `tenacious`; forwarding the `patchelf` fix for [LP #2060779](https://bugs.launchpad.net/bugs/2060779) to Debian to drop the Ubuntu delta)
-- [ ] **Tech:** Update `inkscape` to 1.4.4 in Debian for 27.04 auto-sync (currently 1.4.3 in `tenacious`; zero Ubuntu delta)
-- [ ] **Tech:** Update `darktable` to 5.6.2 in Debian for 27.04 auto-sync (currently 5.4.1 in `tenacious`; finishing Debian PhotoTools `master-5.6` branch)
-- [ ] **Tech:** Update `scribus` to 1.6.7 in Debian for 27.04 auto-sync (currently 1.6.6 in `tenacious`; zero Ubuntu delta)
+- [x] **Tech:** Merge `shotcut` 26.11.15 from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087) - `26.11.15+ds-1ubuntu1` uploaded to `tenacious`; `patchelf` fix for [LP #2060779](https://bugs.launchpad.net/bugs/2060779) forwarded to Debian in [Debian #1159006](https://bugs.debian.org/1159006) and [Salsa MR !2](https://salsa.debian.org/multimedia-team/shotcut/-/merge_requests/2) to drop the Ubuntu delta)
+- [ ] **Tech:** Update `inkscape` to 1.4.4 in Debian for 27.04 auto-sync ([Salsa MR !11](https://salsa.debian.org/multimedia-team/inkscape/-/merge_requests/11) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
+- [ ] **Tech:** Update `darktable` to 5.6.2 in Debian for 27.04 auto-sync ([Salsa MR !10](https://salsa.debian.org/debian-phototools-team/darktable/-/merge_requests/10) opened against `master-5.6`; zero Ubuntu delta)
+- [ ] **Tech:** Update `scribus` to 1.6.7 in Debian for 27.04 auto-sync ([Salsa MR !5](https://salsa.debian.org/debian/scribus/-/merge_requests/5) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
 
 ### 2027-01-01 to 2027-02-25 - Feature Freeze / Debian Import Freeze
 
