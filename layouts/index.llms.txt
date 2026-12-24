@@ -1,0 +1,69 @@
+{{- $rel := site.Data.releases -}}
+# Ubuntu Studio
+
+> {{ site.Data.site.tagline }} Official community-maintained Ubuntu flavor preconfigured for audio, video, graphics, photography, and publishing with KDE Plasma and PipeWire.
+
+Full single-file reference (all docs, software catalog, releases, workflow guides, release notes, and recent news): {{ "llms-full.txt" | absURL }}
+
+## Key Facts
+
+- Official website: {{ site.BaseURL }}
+- Desktop environment: KDE Plasma (Xfce was replaced in 20.10)
+- Audio stack: PipeWire low-latency audio, configured via Ubuntu Studio Audio Configuration (replaces legacy JACK/PulseAudio/ubuntustudio-controls)
+- Windows VST/CLAP audio plugins: not pre-installed; can be run with vstbridge or yabridge (see FAQ)
+- Project co-leads: Eylul Dogruel and Viktor Pashaiev
+- Support and community: Ubuntu Discourse (https://discourse.ubuntu.com/c/flavors/ubuntu-studio/187), Matrix (#ubuntustudio:matrix.org and #ubuntustudio-devel:ubuntu.com), Mailing List (https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users)
+- Source code and bugs: GitHub (https://github.com/UbuntuStudio-Official), Launchpad (https://launchpad.net/ubuntustudio)
+- RSS feed: {{ "feed/" | absURL }}
+- Note on archived docs: The Audio Handbook under {{ "help/audio-handbook/" | absURL }} is archived documentation from 2018 and is no longer updated.
+
+## Current Releases
+
+- Ubuntu Studio {{ $rel.lts.version }} LTS ({{ $rel.lts.name }}): Recommended Long-Term Support release, supported until {{ $rel.lts.supported_until }} ({{ $rel.lts.support_length }}). Release notes: {{ $rel.lts.notes | absURL }}
+- Ubuntu Studio {{ $rel.interim.version }} ({{ $rel.interim.name }}): Latest interim release, supported until {{ $rel.interim.supported_until }} ({{ $rel.interim.support_length }}). Release notes: {{ $rel.interim.notes | absURL }}
+- Ubuntu Studio {{ $rel.previous_lts.version }} LTS ({{ $rel.previous_lts.name }}): Previous LTS release, supported until {{ $rel.previous_lts.supported_until }}. Release notes: {{ $rel.previous_lts.notes | absURL }}
+- Ubuntu Studio {{ $rel.dev.version }}: Next release currently in development.
+- Ubuntu Studio {{ $rel.end_of_life.version }}: Reached end of life; users should upgrade to a supported release.
+
+## Core Pages
+
+- [Download]({{ "download/" | absURL }}): Direct ISO downloads, torrents, checksums, and release support dates.
+- [Features & App Tour]({{ "features/" | absURL }}): Included creative applications across Audio, Graphics, Video, Photography, and Publishing.
+- [Help & Support]({{ "help/" | absURL }}): Documentation, community support channels, and troubleshooting.
+- [News]({{ "news/" | absURL }}): Release announcements, end-of-life notices, and project updates.
+- [Get Involved]({{ "get-involved/" | absURL }}): How to contribute to testing, packaging, documentation, and artwork.
+- [Contributors]({{ "get-involved/contributors/" | absURL }}): Past project leads and community contributors.
+
+## Help & Documentation
+
+{{- range where (where site.RegularPages "Section" "help") "Params.archive" "ne" true }}
+- [{{ .Title }}]({{ .Permalink }}){{ with (or .Params.summary .Description) }}: {{ . }}{{ end }}
+{{- end }}
+
+## Development (Synced from Ubuntu Wiki)
+
+{{- range (where site.RegularPages "Section" "development").ByWeight }}
+- [{{ .Title }}]({{ .Permalink }}){{ with (or .Params.summary .Description) }}: {{ . }}{{ end }}
+{{- end }}
+
+## Workflow Guides
+
+{{- range (where site.RegularPages "Section" "guides").ByTitle }}
+- [{{ .Title }}]({{ .Permalink }}){{ with (or .Params.summary .Description) }}: {{ . }}{{ end }}
+{{- end }}
+
+## Release Notes
+
+{{- range (where site.RegularPages "Section" "release-notes").ByTitle.Reverse }}
+- [{{ .Title }}]({{ .Permalink }}){{ with (or .Params.summary .Description) }}: {{ . }}{{ end }}
+{{- end }}
+
+## Recent News
+
+{{- range first 20 (where site.RegularPages "Section" "news").ByDate.Reverse }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }}){{ with (or .Params.summary .Description) }}: {{ . }}{{ end }}
+{{- end }}
+
+## Optional
+
+- [Full Reference (llms-full.txt)]({{ "llms-full.txt" | absURL }}): Complete Markdown bundle with full documentation, software catalog, download URLs, workflow guides, current release notes, and recent news.

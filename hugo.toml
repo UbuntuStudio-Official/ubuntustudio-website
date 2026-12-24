@@ -26,7 +26,7 @@ enableRobotsTXT = true
     path = '/help/audio-handbook/**'
 
 [outputs]
-  home = ['HTML', 'JSON', 'feed']
+  home = ['HTML', 'JSON', 'feed', 'llms', 'llmsfull']
 
 # /feed/ is the news feed address of the old WordPress site, people still read it.
 [outputFormats]
@@ -35,6 +35,16 @@ enableRobotsTXT = true
     path = 'feed'
     baseName = 'index'
     noUgly = true
+  [outputFormats.llms]
+    mediaType = 'text/plain'
+    baseName = 'llms'
+    isPlainText = true
+    notAlternative = true
+  [outputFormats.llmsfull]
+    mediaType = 'text/plain'
+    baseName = 'llms-full'
+    isPlainText = true
+    notAlternative = true
 
 [params]
   noindex = true
