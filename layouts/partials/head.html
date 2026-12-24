@@ -1,4 +1,8 @@
+{{- if not site.Params.noindex -}}
+<meta content="default-src 'none'; script-src 'self' https://gc.zgo.at; style-src 'self'; img-src 'self' data: https://ubuntustudio.goatcounter.com; font-src 'self' data:; media-src 'self' data:; connect-src 'self' https://ubuntustudio.goatcounter.com; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+{{- else -}}
 <meta content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; media-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'" http-equiv="Content-Security-Policy"/>
+{{- end }}
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 {{- $title := .Params.head_title | default .Title }}
@@ -33,6 +37,9 @@
 {{- $js := resources.Get "js/site.js" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}"/>
 <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- if not site.Params.noindex }}
+<script data-goatcounter="https://ubuntustudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}
 {{- /* Data for search engines: the site name, and the date of a news post */ -}}
 {{- if .IsHome }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" "Ubuntu Studio" "url" .Permalink | jsonify | safeJS }}</script>
