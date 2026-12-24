@@ -6,7 +6,7 @@ url: "/get-involved/development/access/"
 weight: 60
 summary: "Launchpad teams, repositories, PPAs, and channels."
 wiki: "Ubuntu_Studio/dev/access"
-wiki_edited: "2026-12-23"
+wiki_edited: "2026-12-24"
 ---
 
 Ubuntu Studio teams, repositories, PPAs, and communication channels.
@@ -35,6 +35,7 @@ Ubuntu Studio teams, repositories, PPAs, and communication channels.
 ### Website & Documentation (GitHub)
 
 - Organization (docs & website assets): [github.com/UbuntuStudio-Official](https://github.com/UbuntuStudio-Official)
+- Website (Hugo): [UbuntuStudio-Official/ubuntustudio-website](https://github.com/UbuntuStudio-Official/ubuntustudio-website)
 - Dev Documentation: [ubuntustudio-doc](https://ubuntustudio-official.github.io/ubuntustudio-doc/development/index.html)
 
 ## PPAs
@@ -56,6 +57,6 @@ Ubuntu Studio teams, repositories, PPAs, and communication channels.
 - Development Matrix Room: [\#ubuntustudio-devel:ubuntu.com](https://matrix.to/#/#ubuntustudio-devel:ubuntu.com)
 - Ubuntu Flavors / Release Team Matrix room: [\#flavors:ubuntu.com](https://matrix.to/#/#flavors:ubuntu.com)
 - Ubuntu Discourse: [Flavors & Remixes - Ubuntu Studio](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188)
-- Website: [ubuntustudio.org](https://www.ubuntustudio.org) (hosted via `ubuntu.github.io`, DNS/MX managed by Canonical)
+- Website: [ubuntustudio.org](https://www.ubuntustudio.org) (GitHub Pages via `UbuntuStudio-Official/ubuntustudio-website`, DNS/MX managed by Canonical)
 - Mailing lists: [ubuntu-studio-users](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users), [ubuntu-studio-devel](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-devel)
 - Mastodon: [@ubuntustudio@mastodon.art](https://mastodon.art/@ubuntustudio)
