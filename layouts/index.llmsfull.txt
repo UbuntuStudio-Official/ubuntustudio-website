@@ -1,0 +1,148 @@
+{{- $rel := site.Data.releases -}}
+# Ubuntu Studio - Full Reference
+
+> {{ site.Data.site.tagline }} Official community-maintained Ubuntu flavor preconfigured for audio, video, graphics, photography, and publishing with KDE Plasma and PipeWire.
+
+Index file: {{ "llms.txt" | absURL }}
+Website: {{ site.BaseURL }}
+
+## Key Facts
+
+- Official Ubuntu flavor, maintained by community volunteers (not affiliated with Canonical Ltd.)
+- Desktop environment: KDE Plasma (Xfce was replaced in 20.10)
+- Audio stack: PipeWire low-latency audio configured with Ubuntu Studio Audio Configuration (replaces legacy JACK/PulseAudio/ubuntustudio-controls)
+- Windows audio plugins (VST/CLAP): not pre-installed; run via vstbridge or yabridge (details in FAQ below)
+- Project co-leads: Eylul Dogruel and Viktor Pashaiev
+- Support forum: https://discourse.ubuntu.com/c/flavors/ubuntu-studio/187
+- Matrix chat: #ubuntustudio:matrix.org (users), #ubuntustudio-devel:ubuntu.com (development)
+- Mailing list: https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users
+- GitHub: https://github.com/UbuntuStudio-Official
+- Launchpad: https://launchpad.net/ubuntustudio
+- RSS feed: {{ "feed/" | absURL }}
+- Archived documentation note: The 2018 Audio Handbook ({{ "help/audio-handbook/" | absURL }}) is archived and excluded from this full reference because parts of it describe legacy audio setups.
+
+---
+
+## Current Releases & Downloads
+
+{{- range slice $rel.lts $rel.interim $rel.previous_lts }}
+{{- $dir := printf "https://cdimage.ubuntu.com/ubuntustudio/releases/%s/release/" .codename }}
+{{- $iso := printf "%subuntustudio-%s-desktop-amd64.iso" $dir .version }}
+
+### Ubuntu Studio {{ .version }}{{ if .lts }} LTS{{ end }} ({{ .name }})
+- Type: {{ if .lts }}Long-Term Support (LTS){{ else }}Interim{{ end }}
+- Supported until: {{ .supported_until }} ({{ .support_length }})
+- Architecture: 64-bit PC (amd64)
+- Direct ISO: {{ $iso }}
+- Torrent: {{ $iso }}.torrent
+- Checksums & Mirrors: {{ $dir }}
+- Release Notes: {{ .notes | absURL }}
+{{- end }}
+
+### In Development
+- Ubuntu Studio {{ $rel.dev.version }}: {{ "get-involved/development/next-release/" | absURL }}
+
+### End of Life
+- Ubuntu Studio {{ $rel.end_of_life.version }} and earlier interim releases no longer receive updates.
+
+---
+
+## Included Creative Software
+
+{{- range slice "audio" "graphics" "video" "photography" "publishing" }}
+{{- $cat := index site.Data.apps . }}
+
+### {{ $cat.title }}
+{{- range $cat.apps }}
+- **{{ .name }}** ({{ .url }}): {{ .text }} {{ .benefit }}
+{{- end }}
+{{- with $cat.also }}
+
+Also included in {{ $cat.title }}:
+{{- range . }}
+- **{{ .name }}**: {{ .text }}
+{{- end }}
+{{- end }}
+{{- end }}
+
+---
+
+## Coming from Windows or macOS
+
+| Windows / macOS | Ubuntu Studio | What it covers |
+| --- | --- | --- |
+{{- range site.Data.home.compare.items }}
+| {{ .legacy }} | {{ .app }} | {{ .covers }} |
+{{- end }}
+
+---
+
+## Help & Documentation
+
+{{- range where (where site.RegularPages "Section" "help") "Params.archive" "ne" true }}
+
+### {{ .Title }}
+Source: {{ .Permalink }}
+
+{{ partial "fill.html" .RawContent | replaceRE "(?s)\\{\\{<[^>]*>\\}\\}" "" | replaceRE "\n{3,}" "\n\n" | strings.TrimSpace }}
+{{- end }}
+
+---
+
+## Development (Synced from Ubuntu Wiki)
+
+{{- range (where site.RegularPages "Section" "development").ByWeight }}
+
+### {{ .Title }}
+Source: {{ .Permalink }}
+
+{{ partial "fill.html" .RawContent | replaceRE "(?s)\\{\\{<[^>]*>\\}\\}" "" | replaceRE "\n{3,}" "\n\n" | strings.TrimSpace }}
+{{- end }}
+
+---
+
+## Contributors & Project History
+
+{{- with site.GetPage "/contributors.md" }}
+Source: {{ .Permalink }}
+
+{{ partial "fill.html" .RawContent | replaceRE "(?s)\\{\\{<[^>]*>\\}\\}" "" | replaceRE "\n{3,}" "\n\n" | strings.TrimSpace }}
+{{- end }}
+
+---
+
+## Workflow Guides
+
+{{- range (where site.RegularPages "Section" "guides").ByTitle }}
+
+### {{ .Title }}
+Source: {{ .Permalink }}
+
+{{ partial "fill.html" .RawContent | replaceRE "(?s)\\{\\{<[^>]*>\\}\\}" "" | replaceRE "\n{3,}" "\n\n" | strings.TrimSpace }}
+{{- end }}
+
+---
+
+## Supported Release Notes
+
+{{- range slice "/release-notes/26-10.md" "/release-notes/26-04-lts.md" "/release-notes/24-04-lts.md" }}
+{{- with site.GetPage . }}
+
+### {{ .Title }}
+Source: {{ .Permalink }}
+
+{{ partial "fill.html" .RawContent | replaceRE "(?s)\\{\\{<[^>]*>\\}\\}" "" | replaceRE "\n{3,}" "\n\n" | strings.TrimSpace }}
+{{- end }}
+{{- end }}
+
+---
+
+## Recent News (Last 10 Posts)
+
+{{- range first 10 (where site.RegularPages "Section" "news").ByDate.Reverse }}
+
+### {{ .Title }} ({{ .Date.Format "2006-01-02" }})
+Source: {{ .Permalink }}
+
+{{ partial "fill.html" .RawContent | replaceRE "(?s)\\{\\{<[^>]*>\\}\\}" "" | replaceRE "\n{3,}" "\n\n" | strings.TrimSpace }}
+{{- end }}
