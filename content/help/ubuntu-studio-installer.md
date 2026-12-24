@@ -30,7 +30,7 @@ To use, simply click on the icon for Ubuntu Studio Installer, or find it in your
 Once it is open, you will see a window like this:
 
 {{< image-pair
-  left="Screenshot_20260402_164836-1-10c5981c91.png" left_label="Qt Desktops:"
+  left="installer_qt_2704_window.png" left_label="Qt Desktops:"
   right="image-826430a96c.png" right_label="GTK Desktops:"
   alt="Ubuntu Studio Installer interface" >}}
 
@@ -39,8 +39,6 @@ Check or uncheck the package groups you want to add or remove, then click “Mod
 If prompted to log out and log back in after installation finishes, do so. This applies real-time audio permissions to your user account. If you do not need real-time audio permissions, it will not affect your workflow.
 
 ---
-
-Mauro Gaspari has created an excellent tutorial on [FrontPageLinux.com](https://frontpagelinux.com/tutorials/easily-install-jack-audio-with-ubuntu-studio-installer/) of a typical installation of Ubuntu Studio’s audio system using this method.
 
 *That’s it! You are ready to create. We’ve done all the heavy lifting, so you don’t have to.*
 

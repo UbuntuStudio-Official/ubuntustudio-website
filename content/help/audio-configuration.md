@@ -13,49 +13,56 @@ summary: "How PipeWire works, which audio interfaces work, and how to fix clicks
 
 Ubuntu Studio uses **PipeWire** to handle both everyday desktop sound and low-latency studio recording automatically. Most audio hardware works right away without extra setup.
 
-If you record live instruments, want lower delay (latency), or hear clicks and crackling, use the built-in **Ubuntu Studio Audio Configuration** app from the application menu.
+If you record live instruments, want lower latency, or hear clicks and crackling, open **Ubuntu Studio Audio Configuration** from the application menu (or use the **`pw`** widget in the system tray on Ubuntu Studio 26.10 and newer).
 
-{{< cards >}}
+## Which audio interfaces work?
 
-{{< card title="Which audio interfaces work?" >}}
-Any **USB Class-Compliant** audio interface works plug-and-play in Ubuntu Studio with no extra drivers needed (for example: Focusrite Scarlett, Behringer UMC, PreSonus AudioBox, Audient, Steinberg UR, and most modern USB microphones).
+Any **USB Class-Compliant** audio interface works plug-and-play in Ubuntu Studio with no extra drivers needed (for example: Focusrite Scarlett, Behringer UMC, PreSonus AudioBox, Audient, Steinberg UR, and most modern USB microphones). Interfaces that require proprietary Windows/macOS mixer apps for basic routing may have limited controls on Linux.
 
-Interfaces that require proprietary Windows/macOS mixer apps for basic routing may have limited controls on Linux.
-{{< /card >}}
+## Hearing clicks, pops, or crackling?
 
-{{< card title="Hearing clicks, pops, or crackling?" >}}
-- Open **Ubuntu Studio Audio Configuration** and increase the buffer size (e.g. from `128` to `256` or `512`) when mixing or playing back heavy projects.
+- Increase **Quantum** (buffer size, e.g. from `128` to `256` or `512`) when mixing or playing back heavy projects - on Ubuntu Studio 26.10+ click the **`pw`** widget in the system tray, or use **Ubuntu Studio Audio Configuration** on 26.04 LTS and desktops without the widget.
 - Plug your audio interface directly into a motherboard USB port instead of an unpowered hub.
 - Switch your power profile to **Performance** while recording.
 - Avoid running low-latency audio inside a virtual machine.
-{{< /card >}}
-
-{{< /cards >}}
 
 ## Using Ubuntu Studio Audio Configuration
 
-Open **Ubuntu Studio Audio Configuration** from the menu. Changes apply system-wide and ask for your administrator password.
+Open **Ubuntu Studio Audio Configuration** from the application menu. User-level audio settings (Quantum, Sample Rate, JACK options, Dummy Device) apply to your session without a password; system-wide changes (Kernel Boot Parameters, installing `ffado-tools`) ask for your administrator password.
 
-{{< media-text src="Screenshot_20240429_125644-65b453123a.png" alt="Ubuntu Studio Audio Configuration main window" >}}
-- **Configure Current Audio Configuration:** Adjust audio buffer size and sample rate (lower buffer = less delay for live recording; higher buffer = fewer clicks during mixing).
-- **Change Kernel Boot Parameters:** Turn low-latency kernel options on or off (Ubuntu Studio 24.10 and newer).
-- **START / STOP Dummy Audio Device:** Create a virtual audio device for routing when no physical interface is connected.
-- **DISABLE / ENABLE PipeWire-JACK:** Only needed if you want to switch to legacy native JACK via QjackCtl.
-{{< /media-text >}}
+### Ubuntu Studio 26.10 and newer (tabbed interface)
 
-## Advanced: PipeWire Quantum & Kernel Boot Parameters
+{{< image src="audio_config_qt_2704_window.png" alt="Ubuntu Studio Audio Configuration window" >}}
 
-{{< media-text side="right" src="Screenshot_20240429_130216-f7f1c25152.png" alt="PipeWire Quantum configuration dialog" >}}
-**PipeWire Quantum / Sample Rate:** Enter values in the format shown in the prompt, or leave blank to restore defaults. Not all audio interfaces support every sample rate.
-{{< /media-text >}}
+The window is organized into tabs:
 
-{{< media-text src="Screenshot_20241010_181100-96e1194f32.png" alt="Kernel boot parameters configuration dialog" >}}
-**Kernel boot parameters (24.10 and newer):** Ubuntu Studio uses the Ubuntu Generic kernel with low-latency boot parameters enabled by default (<kbd>preempt=full</kbd> and <kbd>threadirqs</kbd>), replacing the older separate low-latency kernel.
-{{< /media-text >}}
+- **Audio**:
+  - **PipeWire-JACK enabled**: Checked by default so JACK apps work directly through PipeWire. Only disable this if you specifically want legacy JACKd2 with QJackCtl.
+  - **Quantum** and **Sample Rate (Hz)**: On Ubuntu Studio (KDE Plasma) and GNOME with the PipeWire Settings extension, these are managed directly from the **`pw`** widget in the system tray (so the dropdowns appear greyed out in the app to avoid conflicts). On desktops without the widget, pick values directly from the dropdowns (lower Quantum = less delay for live recording; higher Quantum = fewer clicks during mixing). Not all audio interfaces support every sample rate.
+  - **JACK Options** and **Self-Connect Mode**: Fine-tune how JACK clients connect and behave under PipeWire.
+- **Kernel**:
+  - Enable or disable low-latency kernel boot parameters (default is the first three: `preempt=full`, `threadirqs`, and `rcu_nocbs=all`; optional fourth: `nohz_full=all`).
+  - Requires your administrator password and a **reboot** to take effect.
+- **Dummy Device**:
+  - **Dummy device active**: Start or stop a virtual audio device for routing when no physical interface is connected.
+  - **Start dummy device at login**: Keep the dummy device running automatically on every login.
+- **FireWire** *(shown only when a FireWire controller is detected)*:
+  - Configure or remove FireWire (FFADO) integration with PipeWire (installs `ffado-tools` if needed).
 
-{{< callout >}}
-**Legacy 24.04 LTS note:** Switching back to PulseAudio/JACK via Studio Controls is deprecated and unsupported on 24.04 LTS, and removed in 24.10 and newer releases.
-{{< /callout >}}
+### Ubuntu Studio 26.04 LTS (menu interface)
+
+On Ubuntu Studio 26.04 LTS, the same features are shown as a menu list instead of tabs:
+
+- **Configure Current Audio Configuration**: Pick buffer size and sample rate from dropdowns.
+- **Change Kernel Boot Parameters**: Turn low-latency kernel options on or off (requires password and reboot).
+- **START / STOP Dummy Audio Device**: Start or stop the virtual routing device and configure autostart at login.
+- **DISABLE / ENABLE PipeWire-JACK**: Only needed if you want to switch to legacy native JACK via QJackCtl.
+- **Configure FireWire (FFADO) Audio Device**: Shown when FireWire hardware is present.
+
+## Notes on Kernel Boot Parameters and Legacy Releases
+
+- **Ubuntu Studio 24.10 and newer (including 26.04 LTS, 26.10, and 27.04)**: Ubuntu Studio uses the standard Ubuntu Generic kernel with low-latency boot parameters enabled by default (`preempt=full`, `threadirqs`, `rcu_nocbs=all`), replacing the older separate low-latency kernel.
+- **Legacy 24.04 LTS note**: Switching back to PulseAudio/JACK via Studio Controls is deprecated and unsupported on 24.04 LTS, and removed in 24.10 and newer releases.
 
 {{< next-bar
   label="Still stuck?"
