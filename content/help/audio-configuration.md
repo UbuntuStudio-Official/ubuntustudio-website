@@ -32,22 +32,33 @@ Open **Ubuntu Studio Audio Configuration** from the application menu. User-level
 
 ### Ubuntu Studio 26.10 and newer (tabbed interface)
 
-{{< image src="audio_config_qt_2704_window.png" alt="Ubuntu Studio Audio Configuration window" >}}
-
 The window is organized into tabs:
 
-- **Audio**:
-  - **PipeWire-JACK enabled**: Checked by default so JACK apps work directly through PipeWire. Only disable this if you specifically want legacy JACKd2 with QJackCtl.
-  - **Quantum** and **Sample Rate (Hz)**: On Ubuntu Studio (KDE Plasma) and GNOME with the PipeWire Settings extension, these are managed directly from the **`pw`** widget in the system tray (so the dropdowns appear greyed out in the app to avoid conflicts). On desktops without the widget, pick values directly from the dropdowns (lower Quantum = less delay for live recording; higher Quantum = fewer clicks during mixing). Not all audio interfaces support every sample rate.
-  - **JACK Options** and **Self-Connect Mode**: Fine-tune how JACK clients connect and behave under PipeWire.
-- **Kernel**:
-  - Enable or disable low-latency kernel boot parameters (default is the first three: `preempt=full`, `threadirqs`, and `rcu_nocbs=all`; optional fourth: `nohz_full=all`).
-  - Requires your administrator password and a **reboot** to take effect.
-- **Dummy Device**:
-  - **Dummy device active**: Start or stop a virtual audio device for routing when no physical interface is connected.
-  - **Start dummy device at login**: Keep the dummy device running automatically on every login.
-- **FireWire** *(shown only when a FireWire controller is detected)*:
-  - Configure or remove FireWire (FFADO) integration with PipeWire (installs `ffado-tools` if needed).
+{{< media-text src="audio_config_qt_2704_window.png" alt="Ubuntu Studio Audio Configuration - Audio tab" >}}
+**Audio:**
+- **PipeWire-JACK enabled**: Checked by default so JACK apps work directly through PipeWire. Only disable this if you specifically want legacy JACKd2 with QJackCtl.
+- **Quantum** and **Sample Rate (Hz)**: On desktops without the system tray widget, pick values directly from the dropdowns (lower Quantum = less delay for live recording; higher Quantum = fewer clicks during mixing). Not all audio interfaces support every sample rate.
+- **JACK Options** and **Self-Connect Mode**: Fine-tune how JACK clients connect and behave under PipeWire.
+{{< /media-text >}}
+
+{{< media-text side="right" src="pipewire_widget_2704_window.png" alt="PipeWire Settings (pw) widget in the system tray" >}}
+**System tray `pw` widget:**
+On Ubuntu Studio (KDE Plasma) and GNOME with the PipeWire Settings extension, **Quantum** and **Sample Rate** are managed directly from the **`pw`** widget in the system tray, so those dropdowns appear greyed out in the main app to avoid conflicts.
+{{< /media-text >}}
+
+{{< media-text src="audio_config_kernel_2704_window.png" alt="Ubuntu Studio Audio Configuration - Kernel tab" >}}
+**Kernel:**
+- Enable or disable low-latency kernel boot parameters (default is the first three: `preempt=full`, `threadirqs`, and `rcu_nocbs=all`; optional fourth: `nohz_full=all`).
+- Requires your administrator password and a **reboot** to take effect.
+{{< /media-text >}}
+
+{{< media-text side="right" src="audio_config_dummy_2704_window.png" alt="Ubuntu Studio Audio Configuration - Dummy Device tab" >}}
+**Dummy Device:**
+- **Dummy device active**: Start or stop a virtual audio device for routing when no physical interface is connected.
+- **Start dummy device at login**: Keep the dummy device running automatically on every login.
+{{< /media-text >}}
+
+- **FireWire** *(shown only when a FireWire controller is detected)*: Configure or remove FireWire (FFADO) integration with PipeWire (installs `ffado-tools` if needed).
 
 ### Ubuntu Studio 26.04 LTS (menu interface)
 
