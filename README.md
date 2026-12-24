@@ -77,7 +77,7 @@ python3 scripts/check_site.py /tmp/site https://ubuntustudio-official.github.io/
 
 ## Live site
 
-www.ubuntustudio.org is served from [ubuntu/ubuntu-studio-website](https://github.com/ubuntu/ubuntu-studio-website). After every build of `main`, the `publish-live` job in `.github/workflows/hugo.yml` copies the finished site there. Do not edit files in that repository, the next build overwrites them.
+www.ubuntustudio.org is served from [ubuntu/ubuntu-studio-website](https://github.com/ubuntu/ubuntu-studio-website). Pushes to `main` update the staging preview on GitHub Pages. To publish to `www.ubuntustudio.org`, run the `Build and deploy Hugo site` workflow manually (`workflow_dispatch`) on `main` - its `publish-live` job copies the finished site there. Do not edit files in that repository, the next build overwrites them.
 
 - To stop publishing, set the repository variable `PUBLISH_LIVE` to `false` (**Settings - Secrets and variables - Actions - Variables**).
 - The job uses the secret `LIVE_DEPLOY_KEY`, a deploy key with write access to that one repository.
