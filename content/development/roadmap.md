@@ -6,7 +6,7 @@ url: "/get-involved/development/roadmap/"
 weight: 30
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
-wiki_edited: "2026-12-24"
+wiki_edited: "2026-12-25"
 ---
 
 ## Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap
@@ -31,11 +31,12 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [ ] **Tech:** Sync `rtirq` 20240905 from Debian ([Salsa MR !3](https://salsa.debian.org/multimedia-team/rtirq/-/merge_requests/3) - green Salsa CI, [LP #1914110](https://bugs.launchpad.net/bugs/1914110) - updates real-time audio IRQ priority handling for lower latency)
 - [x] **Tech:** Fix `ubuntustudio-panel-refresh` snap icon typo in `ubuntustudio-default-settings` ([LP #2193454](https://bugs.launchpad.net/bugs/2193454) - `27.04.1` uploaded to `tenacious`)
 - [x] **Tech:** Fix remaining `ubuntustudio-default-settings` live/performance issues ([LP #2193456](https://bugs.launchpad.net/bugs/2193456), [LP #2193458](https://bugs.launchpad.net/bugs/2193458) - `27.04.2` uploaded to `tenacious`)
-- [ ] **Tech:** Fix `blender` Extensions add-on error ([Debian #1151174](https://bugs.debian.org/1151174) - fixes Extensions tab failing to load out of the box, found in 27.04 testing)
+- [ ] **Tech:** Fix `blender` Extensions add-on error ([Debian #1151174](https://bugs.debian.org/1151174), [Salsa MR !33](https://salsa.debian.org/multimedia-team/blender/-/merge_requests/33) - fixes Extensions tab failing to load out of the box, found in 27.04 testing)
 - [x] **Tech:** Merge `shotcut` 26.11.15 from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087) - `26.11.15+ds-1ubuntu1` uploaded to `tenacious`; `patchelf` fix for [LP #2060779](https://bugs.launchpad.net/bugs/2060779) forwarded to Debian in [Debian #1159006](https://bugs.debian.org/1159006) and [Salsa MR !2](https://salsa.debian.org/multimedia-team/shotcut/-/merge_requests/2) to drop the Ubuntu delta)
 - [ ] **Tech:** Update `inkscape` to 1.4.4 in Debian for 27.04 auto-sync ([Salsa MR !11](https://salsa.debian.org/multimedia-team/inkscape/-/merge_requests/11) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
 - [ ] **Tech:** Update `darktable` to 5.6.2 in Debian for 27.04 auto-sync ([Salsa MR !10](https://salsa.debian.org/debian-phototools-team/darktable/-/merge_requests/10) opened against `master-5.6`; zero Ubuntu delta)
 - [ ] **Tech:** Update `scribus` to 1.6.7 in Debian for 27.04 auto-sync ([Salsa MR !5](https://salsa.debian.org/debian/scribus/-/merge_requests/5) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
+- [ ] **Tech:** Update 6 Ubuntu Studio packages in Debian for 27.04 auto-sync (Salsa MRs opened, zero Ubuntu delta: [`obs-pipewire-audio-capture` 1.2.2](https://salsa.debian.org/debian/obs-pipewire-audio-capture/-/merge_requests/1), [`fmit` 1.4.7](https://salsa.debian.org/debian/fmit/-/merge_requests/2), [`pdfarranger` 1.14.0](https://salsa.debian.org/python-team/packages/pdfarranger/-/merge_requests/3), [`picplanner` 0.5.4](https://salsa.debian.org/debian/picplanner/-/merge_requests/2), [`photocollage` 1.5.0](https://salsa.debian.org/debian/photocollage/-/merge_requests/2), [`idjc` 0.9.12](https://salsa.debian.org/multimedia-team/idjc/-/merge_requests/2))
 
 ### 2027-01-01 to 2027-02-25 - Feature Freeze / Debian Import Freeze
 
