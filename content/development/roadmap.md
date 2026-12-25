@@ -36,7 +36,12 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [ ] **Tech:** Update `inkscape` to 1.4.4 in Debian for 27.04 auto-sync ([Salsa MR !11](https://salsa.debian.org/multimedia-team/inkscape/-/merge_requests/11) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
 - [ ] **Tech:** Update `darktable` to 5.6.2 in Debian for 27.04 auto-sync ([Salsa MR !10](https://salsa.debian.org/debian-phototools-team/darktable/-/merge_requests/10) opened against `master-5.6`; zero Ubuntu delta)
 - [ ] **Tech:** Update `scribus` to 1.6.7 in Debian for 27.04 auto-sync ([Salsa MR !5](https://salsa.debian.org/debian/scribus/-/merge_requests/5) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
-- [ ] **Tech:** Update 6 Ubuntu Studio packages in Debian for 27.04 auto-sync (Salsa MRs opened, zero Ubuntu delta: [`obs-pipewire-audio-capture` 1.2.2](https://salsa.debian.org/debian/obs-pipewire-audio-capture/-/merge_requests/1), [`fmit` 1.4.7](https://salsa.debian.org/debian/fmit/-/merge_requests/2), [`pdfarranger` 1.14.0](https://salsa.debian.org/python-team/packages/pdfarranger/-/merge_requests/3), [`picplanner` 0.5.4](https://salsa.debian.org/debian/picplanner/-/merge_requests/2), [`photocollage` 1.5.0](https://salsa.debian.org/debian/photocollage/-/merge_requests/2), [`idjc` 0.9.12](https://salsa.debian.org/multimedia-team/idjc/-/merge_requests/2))
+- [ ] **Tech:** Update `obs-pipewire-audio-capture` to 1.2.2 in Debian for 27.04 auto-sync ([Salsa MR !1](https://salsa.debian.org/debian/obs-pipewire-audio-capture/-/merge_requests/1); zero Ubuntu delta)
+- [ ] **Tech:** Update `fmit` to 1.4.7 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/debian/fmit/-/merge_requests/2); zero Ubuntu delta)
+- [ ] **Tech:** Update `pdfarranger` to 1.14.0 in Debian for 27.04 auto-sync ([Salsa MR !3](https://salsa.debian.org/python-team/packages/pdfarranger/-/merge_requests/3); zero Ubuntu delta)
+- [ ] **Tech:** Update `picplanner` to 0.5.4 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/debian/picplanner/-/merge_requests/2); zero Ubuntu delta)
+- [ ] **Tech:** Update `photocollage` to 1.5.0 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/debian/photocollage/-/merge_requests/2); zero Ubuntu delta)
+- [ ] **Tech:** Update `idjc` to 0.9.12 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/multimedia-team/idjc/-/merge_requests/2); zero Ubuntu delta)
 
 ### 2027-01-01 to 2027-02-25 - Feature Freeze / Debian Import Freeze
 
