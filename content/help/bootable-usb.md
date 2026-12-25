@@ -43,14 +43,16 @@ On Windows you can also use [Rufus](https://rufus.ie/). When it asks how to writ
 1. Leave the stick in the computer and restart it.
 2. Open the boot menu while the computer starts. The key is often **F12**, on some computers **Esc**, **F2**, or **F10**.
 3. Choose the USB stick.
+4. In the next menu, keep **Try or Install Ubuntu Studio** and press **Enter**.
 
-Ubuntu Studio now runs from the stick, and you can try it without changing your computer. If you decide to install it, back up your files first.
+The installer opens by itself. Choose **Try Ubuntu Studio** to look around without changing your computer. To install it, follow our [installation guide](/help/install/).
 
 The stick works on PCs with an Intel or AMD processor and on Intel Macs. It does not work on Macs with Apple Silicon (M1 and newer).
 
 ## If it does not start
 
 - Try another USB port, and plug the stick straight into the computer, not into a hub.
+- If the screen stays black, start again and choose **Ubuntu Studio (safe graphics)**.
 - Write the stick again, or try another one.
 - Check that your download is complete, as shown below.
 
