@@ -3,7 +3,6 @@ title: "Getting Started"
 aliases:
   - /getting-started/
   - /help/content/setups/
-  - /help/content/setups/00-bootmedia/
   - /help/content/setups/05-installation/
   - /help/content/setups/10-postinstall/
 topic: "Getting started"
@@ -22,7 +21,7 @@ For most people, download **Ubuntu Studio {{< release "lts" "label" >}}** (suppo
 {{< /guide-step >}}
 
 {{< guide-step "Create a bootable USB stick" >}}
-You need an 8 GB or larger USB flash drive (the ISO is about 7 GB). Follow the [Ubuntu USB creation guide](https://ubuntu.com/tutorials/install-ubuntu-desktop#3-create-a-bootable-usb-stick) for Windows, macOS, or Linux.
+You need an 8 GB or larger USB flash drive (the ISO is about 7 GB). Our guide shows [how to make it](/help/bootable-usb/) on Windows, macOS, or Ubuntu.
 {{< /guide-step >}}
 
 {{< guide-step "Try live first, then install" >}}

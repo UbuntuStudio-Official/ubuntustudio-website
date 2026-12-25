@@ -101,7 +101,7 @@ Keep your existing Ubuntu, Kubuntu, or Xubuntu desktop and add Ubuntu Studio cre
 - [Download Ubuntu Studio {{< release "lts" "label" >}}](/download/#lts)
 - [System Requirements](/download/#requirements) (CPU, RAM, disk space)
 - [Features & App Tour](/features/) (see all included creative apps)
-- [How to create a bootable USB stick](https://ubuntu.com/tutorials/install-ubuntu-desktop#3-create-a-bootable-usb-stick)
+- [How to create a bootable USB stick](/help/bootable-usb/)
 {{< /links >}}
 
 {{< /tab >}}
