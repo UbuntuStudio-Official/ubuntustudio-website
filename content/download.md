@@ -26,7 +26,7 @@ Click the download button above. The file is about 7 GB and works on Intel and A
 Put the file on a USB stick, 8 GB or larger. [Our guide](/help/bootable-usb/) shows how on Windows, macOS, and Ubuntu.
 {{< /step >}}
 {{< step "Try it, then install" >}}
-Start your computer from the stick and try everything without changing your computer. If you like it, click **Install Ubuntu Studio** on the desktop.
+Start your computer from the stick and try everything without changing your computer. If you like it, [install it](/help/install/).
 {{< /step >}}
 {{< /steps >}}
 

@@ -3,7 +3,6 @@ title: "Getting Started"
 aliases:
   - /getting-started/
   - /help/content/setups/
-  - /help/content/setups/05-installation/
   - /help/content/setups/10-postinstall/
 topic: "Getting started"
 weight: 10
@@ -27,7 +26,7 @@ You need an 8 GB or larger USB flash drive (the ISO is about 7 GB). Our guide sh
 {{< guide-step "Try live first, then install" >}}
 Restart your computer and boot from the USB stick. Ubuntu Studio runs as a live desktop so you can test your hardware, audio interface, and apps before installing anything to your hard drive.
 
-When you are ready, click the **Install Ubuntu Studio** icon on the desktop.
+When you are ready, follow our [installation guide](/help/install/).
 {{< /guide-step >}}
 
 {{< guide-step "Check your audio setup" >}}
