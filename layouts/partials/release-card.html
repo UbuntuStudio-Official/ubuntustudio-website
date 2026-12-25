@@ -5,10 +5,10 @@
 <div class="p-card" id="{{ $key }}">
 <h2 class="p-heading--4">Ubuntu Studio {{ $r.version }}{{ if $r.lts }}&nbsp;LTS <span class="p-status-label--information">Recommended</span>{{ end }}</h2>
 <p>{{ if $r.lts }}Long-Term Support{{ else }}Interim{{ end }} release ({{ $r.name }}) · Supported until {{ $r.supported_until }} · 64-bit PC (Intel/AMD)</p>
-<p><a class="p-button{{ if $r.lts }}--brand{{ end }}" href="{{ $iso }}">Direct Download (ISO, ~7 GB)</a></p>
+<p><a class="p-button{{ if $r.lts }}--brand{{ end }}" href="{{ $iso }}">Download (about 7 GB)</a></p>
 <ul class="p-inline-list">
 <li class="p-inline-list__item"><a href="{{ $iso }}.torrent">Torrent</a></li>
-<li class="p-inline-list__item"><a href="{{ $dir }}">Checksums &amp; Mirrors</a></li>
+<li class="p-inline-list__item"><a href="{{ $dir }}">Checksums</a></li>
 <li class="p-inline-list__item"><a href="{{ $r.notes | relURL }}">Release Notes</a></li>
 </ul>
 </div>

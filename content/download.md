@@ -6,28 +6,27 @@ summary: "Download Ubuntu Studio for free. Choose the LTS release with long supp
 head_title: "Download Ubuntu Studio"
 ---
 
-{{< choice "Which version should I choose?" >}}
-**{{< release "lts" "label" >}} (Recommended):** Best for daily creative work. Supported for {{< release "lts" "support_length" >}} (until {{< release "lts" "supported_until" >}}).\
-**{{< release "interim" "label" >}}:** Interim release with newer software and hardware support. Supported for {{< release "interim" "support_length" >}} (until {{< release "interim" "supported_until" >}}).
+{{< choice "Not sure which one to choose?" >}}
+Take **{{< release "lts" "label" >}}**. It is the best choice for daily work and gets updates until {{< release "lts" "supported_until" >}}. Choose {{< release "interim" "label" >}} if you want newer apps or have very new hardware.
 {{< /choice >}}
 
 {{< downloads >}}
 
 {{< note >}}
-**Already using Ubuntu or another official flavor?** You do not need to reinstall. Keep your current desktop environment and add Ubuntu Studio packages with [**Ubuntu Studio Installer**](/help/ubuntu-studio-installer/).
+**Already using Ubuntu or another official flavor?** You do not need this download. Keep your system and add our apps with [**Ubuntu Studio Installer**](/help/ubuntu-studio-installer/).
 {{< /note >}}
 
-### Try before Installing (3 Steps)
+### How to Try and Install It
 
 {{< steps >}}
-{{< step "Download the ISO" >}}
-Download the 64-bit (amd64) ISO above. It works on both Intel and AMD computers.
+{{< step "Download" >}}
+Click the download button above. The file is about 7 GB and works on Intel and AMD computers.
 {{< /step >}}
-{{< step "Write to an 8 GB+ USB stick" >}}
-Follow the [Ubuntu USB creation guide](https://ubuntu.com/tutorials/install-ubuntu-desktop#3-create-a-bootable-usb-stick). The image is about 7 GB.
+{{< step "Make a USB stick" >}}
+Put the file on a USB stick, 8 GB or larger. [Our guide](/help/bootable-usb/) shows how on Windows, macOS, and Ubuntu.
 {{< /step >}}
-{{< step "Boot and test live" >}}
-Start your PC from the USB stick to try all included creative apps without touching your hard drive.
+{{< step "Try it, then install" >}}
+Start your computer from the stick and try everything without changing your computer. If you like it, click **Install Ubuntu Studio** on the desktop.
 {{< /step >}}
 {{< /steps >}}
 
@@ -39,14 +38,10 @@ Start your PC from the USB stick to try all included creative apps without touch
 | **RAM** | 4 GB | 16 GB |
 | **Drive Space** | 32 GB | 64 GB or more for audio/video projects |
 
-### Verify ISO Checksum (Optional)
-
-To confirm your download is not corrupted, compare its SHA256 checksum against the `SHA256SUMS` file under *Checksums & Mirrors* using `sha256sum`. See [how to verify Ubuntu downloads](https://ubuntu.com/tutorials/how-to-verify-ubuntu).
-
 {{< next-bar
   label="Next step"
-  title="Downloaded the ISO? Follow the 5-step Getting Started guide"
-  text="Create a bootable USB stick, try Ubuntu Studio live without touching your drive, and check your audio setup."
+  title="Already installed? Set up your sound and start creating"
+  text="Our short guide helps you check your audio setup and open your first project."
   heading="h3"
-  primary_label="Getting Started (5 steps)" primary_url="help/getting-started/"
+  primary_label="Getting Started" primary_url="help/getting-started/"
   secondary_label="Need help?" secondary_url="help/" >}}
