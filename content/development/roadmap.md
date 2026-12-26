@@ -6,7 +6,7 @@ url: "/get-involved/development/roadmap/"
 weight: 30
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
-wiki_edited: "2026-12-25"
+wiki_edited: "2026-12-26"
 ---
 
 ## Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap
@@ -48,9 +48,9 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [ ] **Creative:** Flag abandoned or broken apps in the current seed
 - [ ] **Creative:** Decide on remaining third-party snap in the seed (`gtk-theme-orchis`; `freeshow` dropped in [MP #518650](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518650) because it broke `core26` ISO builds)
 - [ ] **Tech:** Add [`rtcqs`](https://codeberg.org/rtcqs/rtcqs) audio diagnostics tool to `ubuntustudio-audio-core` ([Debian #1158383](https://bugs.debian.org/1158383) - lets users check real-time audio readiness in one command)
-- [ ] **Tech:** Evaluate loading the in-tree `ntsync` kernel module in `ubuntustudio-performance-tweaks` (`ubuntustudio-ntsync.conf` + `uaccess` udev check - speeds up multi-threaded Wine audio plugins; spotted during 27.04 `vstenv` testing from [Discourse #93543](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543))
+- [ ] **Tech:** Load the in-tree `ntsync` kernel module in `ubuntustudio-performance-tweaks` (`ubuntustudio-ntsync.conf` - `/dev/ntsync` already gets `0666` on 27.04 kernel 7.3; speeds up multi-threaded Wine audio plugins, spotted during 27.04 `vstenv` testing from [Discourse #93543](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543))
 - [ ] **Tech:** Drop leftover `core24` snaps from tenacious seed once `firefox` settles on `core26` (reduces ISO size and removes duplicate runtime)
-- [ ] **Tech:** Test `ubuntustudio-installer` and `ubuntustudio-audio-config` on tenacious (verify out-of-the-box setup tools)
+- [ ] **Tech:** Land `ubuntustudio-installer` 3.0.0 in `tenacious` (rewritten Qt 6 / GTK 4 UI shared by Installer and Audio Configuration, explicit checked package removal replacing `apt-get autoremove`, silent first-boot audio setup before display manager, and Audio Configuration fixes for `jack.self-connect-mode`, Dummy Device, FireWire FFADO with `nofail`, and GRUB `writeparams`)
 - [ ] **Tech:** Monitor `update_excuses` for FTBFS / autopkgtest blockers (keep packages migrating cleanly into 27.04)
 - [ ] **Tech:** Test Snapshot 3 (2027-01-28) on [Test Observer](https://tests.ubuntu.com)
 
