@@ -6,7 +6,7 @@ url: "/get-involved/development/access/"
 weight: 60
 summary: "Launchpad teams, repositories, PPAs, and channels."
 wiki: "Ubuntu_Studio/dev/access"
-wiki_edited: "2026-12-24"
+wiki_edited: "2026-12-27"
 ---
 
 Ubuntu Studio teams, repositories, PPAs, and communication channels.
@@ -60,3 +60,5 @@ Ubuntu Studio teams, repositories, PPAs, and communication channels.
 - Website: [ubuntustudio.org](https://www.ubuntustudio.org) (GitHub Pages via `UbuntuStudio-Official/ubuntustudio-website`, DNS/MX managed by Canonical)
 - Mailing lists: [ubuntu-studio-users](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users), [ubuntu-studio-devel](https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-devel)
 - Mastodon: [@ubuntustudio@mastodon.art](https://mastodon.art/@ubuntustudio)
+- Bluesky: [@ubuntustudio.org](https://bsky.app/profile/ubuntustudio.org)
+- LinkedIn: [Ubuntu Studio](https://www.linkedin.com/company/ubuntustudio-org/)

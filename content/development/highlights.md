@@ -6,7 +6,7 @@ url: "/get-involved/development/highlights/"
 weight: 40
 summary: "What is changing in the next release."
 wiki: "Ubuntu_Studio/dev/27.04-highlights"
-wiki_edited: "2026-12-24"
+wiki_edited: "2026-12-27"
 ---
 
 Working scratchpad for collecting notable changes during the Ubuntu Studio 27.04 (Tenacious T-Rex) cycle. Items gathered here will be used to draft the final [Ubuntu Studio 27.04 Release Notes](/get-involved/development/next-release/) before Release Candidate.
@@ -35,7 +35,7 @@ Both technical and creative contributors can add notable updates as they land. V
 | Audio | `ubuntustudio-installer` | 2.2.6 | |
 | Video | OBS Studio | 33.0.3 | |
 | Video | Kdenlive | 26.08.3 | |
-| Video | Shotcut | 26.11.15 | Merged from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087)) |
+| Video | Shotcut | 26.11.15 | Synced from Debian ([LP #2194288](https://bugs.launchpad.net/bugs/2194288), zero Ubuntu delta) |
 | Video / 3D | Blender | 5.2.3 | `5.3.1+dfsg-1` in `tenacious-proposed` |
 | Graphics | GIMP | 3.2.8 | |
 | Graphics | Krita | 6.0.5 | |
@@ -56,7 +56,7 @@ Both technical and creative contributors can add notable updates as they land. V
 - Dropped `snap:freeshow` from seeded snaps ([MP #518650](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518650); users who need it can still install it directly via snap/deb/AppImage).
 - Rebuilt `ubuntustudio-meta` 27.04.3 against cleaned `tenacious` seeds ([LP #2193391](https://bugs.launchpad.net/bugs/2193391)).
 - Fixed `cpupower-gui` Balanced profile CPU frequency lock ([LP #2178313](https://bugs.launchpad.net/bugs/2178313)) and synced `cpupower-gui` `1.0.2-2` from Debian ([LP #2194084](https://bugs.launchpad.net/bugs/2194084)), dropping the Ubuntu delta.
-- Merged `shotcut` `26.11.15+ds-1ubuntu1` from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087)).
+- Synced `shotcut` `26.11.15+ds-2` from Debian ([LP #2194288](https://bugs.launchpad.net/bugs/2194288)), dropping the Ubuntu delta after the `patchelf` fix landed in Debian ([Debian #1159006](https://bugs.debian.org/1159006)).
 - Uploaded `ubuntustudio-default-settings` `27.04.1` ([LP #2193454](https://bugs.launchpad.net/bugs/2193454)) and `27.04.2` ([LP #2193456](https://bugs.launchpad.net/bugs/2193456), [LP #2193458](https://bugs.launchpad.net/bugs/2193458)): fixed snap icons in `ubuntustudio-panel-refresh`, replaced the broken live Discover notifier unit with an XDG autostart override, demoted unused `sysfsutils` to `Suggests`, and fixed a bashism in `prerm`.
 
 ## Known Issues
