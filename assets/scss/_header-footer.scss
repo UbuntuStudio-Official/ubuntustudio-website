@@ -78,8 +78,18 @@ html {
     padding-top: $spv--small;
   }
 
+  .us-social-link {
+    align-items: center;
+    display: inline-flex;
+    gap: 0.35rem;
+  }
+
+  .us-social-icon {
+    flex-shrink: 0;
+  }
+
   @media (min-width: $breakpoint-large) {
-    .col-3 .p-inline-list {
+    .col-4 .p-inline-list {
       justify-content: flex-end;
     }
   }
