@@ -6,6 +6,10 @@ summary: "Upgrades from 22.04 LTS also enabled! The Ubuntu Studio team is please
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 ## Upgrades from 22.04 LTS also enabled!
 
 {{< image src="finalbanner-37cd954bb1.png" alt="" width=600 align="center" >}}

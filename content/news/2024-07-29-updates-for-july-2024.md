@@ -6,6 +6,10 @@ summary: "The Road to 24.10 We have quite a few exciting changes going on for Ub
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 ## The Road to 24.10
 
 We have quite a few exciting changes going on for Ubuntu Studio 24.10, including one that some might find controversial. However, this is not without a lot of thought and foresight, and even research, testing, and coordination.

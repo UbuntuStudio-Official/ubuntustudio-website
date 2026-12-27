@@ -6,6 +6,10 @@ summary: "Have you ever wanted to donate to your favorite multimedia-based opera
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="logofixed-a6b28f7cae.png" alt="" width=169 align="right" >}}
 
 Have you ever wanted to donate to your favorite multimedia-based operating system development, but haven’t been able to? Well, now you can!

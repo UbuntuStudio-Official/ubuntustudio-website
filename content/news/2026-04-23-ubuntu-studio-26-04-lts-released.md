@@ -6,6 +6,10 @@ summary: "Ubuntu Studio 26.04 LTS “Resolute Raccoon” is out, with 3 years of
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="banner-c9e7492589.jpg" alt="Ubuntu Studio 26.04 LTS logo featuring a stylized raccoon illustration and the text 'Resolute Raccoon' on a dark background." align="center" >}}
 
 The Ubuntu Studio team is pleased to announce Ubuntu Studio 26.04 LTS, code-named “Resolute Raccoon.” This marks Ubuntu Studio’s 38th release.

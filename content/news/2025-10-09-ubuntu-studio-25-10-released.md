@@ -6,6 +6,10 @@ summary: "Ubuntu Studio 25.10 “Questing Quokka” is out, with 9 months of sup
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="finalbanner-45b50f2089.png" alt="" align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 25.10 code-named “Questing Quokka”. This marks Ubuntu Studio’s 37th release. This release is a Regular release and as such, it is supported for 9 months, until July 2026.

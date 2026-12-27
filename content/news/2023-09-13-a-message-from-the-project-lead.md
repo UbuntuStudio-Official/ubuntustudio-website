@@ -6,6 +6,10 @@ summary: "Dear Ubuntu Studio Community, I want to thank you all for the amazing 
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="studiotag-a00a2b631e.png" alt="" width=150 align="right" >}}
 
 Dear Ubuntu Studio Community,
