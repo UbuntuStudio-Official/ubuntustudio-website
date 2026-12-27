@@ -6,6 +6,10 @@ summary: "Greetings Ubuntu Studio Community! The GREAT news is that the installe
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 Greetings Ubuntu Studio Community!
 
 The GREAT news is that the installer is now working! You can see from the screenshots below that, when you boot, you will be presented with a brand new installer that should be functional.

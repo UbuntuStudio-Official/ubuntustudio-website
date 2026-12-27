@@ -6,6 +6,10 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 <figure class="aligncenter"></figure>
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 25.04, codenamed “Plucky Puffin”.

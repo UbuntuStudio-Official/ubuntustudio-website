@@ -6,6 +6,10 @@ summary: "The Ubuntu Studio team is pleased to announce the beta release of Ubun
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="betabanner-97a7f5ce48.png" alt="Ubuntu Studio 25.10 Beta announcement with the tagline 'Questing Quakka' and a stylized illustration of a quokka." align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 25.10, codenamed “Questing Quokka”.

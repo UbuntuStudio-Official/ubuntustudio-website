@@ -6,6 +6,10 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="finalbanner-1102409553.png" alt="" width=600 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 24.10 code-named “Oracular Oriole”. This marks Ubuntu Studio’s 35th release. This release is a Regular release and as such, it is supported for 9 months, until July 2025.

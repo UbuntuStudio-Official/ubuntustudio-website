@@ -6,6 +6,10 @@ summary: "The Ubuntu Studio team is pleased to announce the release of Ubuntu St
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="finalbanner-1ccd720b4b.png" alt="Ubuntu Studio 25.04 logo featuring a stylized puffin with waves in a blue and gray background." align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the release of Ubuntu Studio 25.04 code-named “Plucky Puffin”. This marks Ubuntu Studio’s 36th release. This release is a Regular release and as such, it is supported for 9 months, until January 2026.

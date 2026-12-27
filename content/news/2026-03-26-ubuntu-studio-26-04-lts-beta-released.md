@@ -6,6 +6,10 @@ summary: "The 26.04 LTS beta is ready to test. Try it and report bugs before the
 draft: false
 ---
 
+{{< note >}}
+This is an old post. We no longer collect donations.
+{{< /note >}}
+
 {{< image src="betabanner-768x285-93d7f0da32.jpg" alt="" width=800 align="center" >}}
 
 The Ubuntu Studio team is pleased to announce the beta release of Ubuntu Studio 26.04 LTS, codenamed “Resolute Raccoon”.
