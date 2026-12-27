@@ -113,6 +113,12 @@ enableRobotsTXT = true
     [menus.social.params]
       icon = 'bluesky'
   [[menus.social]]
+    name = 'LinkedIn'
+    url = 'https://www.linkedin.com/company/ubuntustudio-org/'
+    weight = 30
+    [menus.social.params]
+      icon = 'linkedin'
+  [[menus.social]]
     name = 'RSS'
     url = 'news/index.xml'
     weight = 50
