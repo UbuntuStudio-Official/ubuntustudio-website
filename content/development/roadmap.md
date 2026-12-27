@@ -6,7 +6,7 @@ url: "/get-involved/development/roadmap/"
 weight: 30
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
-wiki_edited: "2026-12-26"
+wiki_edited: "2026-12-27"
 ---
 
 ## Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap
@@ -31,8 +31,10 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [ ] **Tech:** Sync `rtirq` 20240905 from Debian ([Salsa MR !3](https://salsa.debian.org/multimedia-team/rtirq/-/merge_requests/3) - green Salsa CI, [LP #1914110](https://bugs.launchpad.net/bugs/1914110) - updates real-time audio IRQ priority handling for lower latency)
 - [x] **Tech:** Fix `ubuntustudio-panel-refresh` snap icon typo in `ubuntustudio-default-settings` ([LP #2193454](https://bugs.launchpad.net/bugs/2193454) - `27.04.1` uploaded to `tenacious`)
 - [x] **Tech:** Fix remaining `ubuntustudio-default-settings` live/performance issues ([LP #2193456](https://bugs.launchpad.net/bugs/2193456), [LP #2193458](https://bugs.launchpad.net/bugs/2193458) - `27.04.2` uploaded to `tenacious`)
+- [ ] **Tech:** Land `ubuntustudio-default-settings` GRUB lowlatency, PipeWire-JACK upgrade, and `ntsync` fixes ([LP #2194293](https://bugs.launchpad.net/bugs/2194293) - debdiffs for `27.04.3`, `26.10.10`, and `26.04.35` live-tested and submitted to `~ubuntu-sponsors`)
+- [ ] **Tech:** Fix `fluidsynth.service` user unit `218/CAPABILITIES` failure under restricted userns ([LP #2175621](https://bugs.launchpad.net/bugs/2175621), [Debian #1159342](https://bugs.debian.org/1159342), [PR #1973](https://github.com/FluidSynth/fluidsynth/pull/1973) - debdiffs for `27.04`, `26.10`, and `26.04 LTS` live-tested and submitted to `~ubuntu-sponsors`)
 - [ ] **Tech:** Fix `blender` Extensions add-on error ([Debian #1151174](https://bugs.debian.org/1151174), [Salsa MR !33](https://salsa.debian.org/multimedia-team/blender/-/merge_requests/33) - fixes Extensions tab failing to load out of the box, found in 27.04 testing)
-- [x] **Tech:** Merge `shotcut` 26.11.15 from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087) - `26.11.15+ds-1ubuntu1` uploaded to `tenacious`; `patchelf` fix for [LP #2060779](https://bugs.launchpad.net/bugs/2060779) forwarded to Debian in [Debian #1159006](https://bugs.debian.org/1159006) and [Salsa MR !2](https://salsa.debian.org/multimedia-team/shotcut/-/merge_requests/2) to drop the Ubuntu delta)
+- [x] **Tech:** Merge `shotcut` 26.11.15 from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087) - `26.11.15+ds-1ubuntu1` uploaded to `tenacious`; `patchelf` fix for [LP #2060779](https://bugs.launchpad.net/bugs/2060779) accepted in Debian `26.11.15+ds-2` closing [Debian #1159006](https://bugs.debian.org/1159006); sync request [LP #2194288](https://bugs.launchpad.net/bugs/2194288) filed to drop the Ubuntu delta)
 - [ ] **Tech:** Update `inkscape` to 1.4.4 in Debian for 27.04 auto-sync ([Salsa MR !11](https://salsa.debian.org/multimedia-team/inkscape/-/merge_requests/11) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
 - [ ] **Tech:** Update `darktable` to 5.6.2 in Debian for 27.04 auto-sync ([Salsa MR !10](https://salsa.debian.org/debian-phototools-team/darktable/-/merge_requests/10) opened against `master-5.6`; zero Ubuntu delta)
 - [ ] **Tech:** Update `scribus` to 1.6.7 in Debian for 27.04 auto-sync ([Salsa MR !5](https://salsa.debian.org/debian/scribus/-/merge_requests/5) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
@@ -48,9 +50,9 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [ ] **Creative:** Flag abandoned or broken apps in the current seed
 - [ ] **Creative:** Decide on remaining third-party snap in the seed (`gtk-theme-orchis`; `freeshow` dropped in [MP #518650](https://code.launchpad.net/~steelf/ubuntu-seeds/+git/ubuntustudio/+merge/518650) because it broke `core26` ISO builds)
 - [ ] **Tech:** Add [`rtcqs`](https://codeberg.org/rtcqs/rtcqs) audio diagnostics tool to `ubuntustudio-audio-core` ([Debian #1158383](https://bugs.debian.org/1158383) - lets users check real-time audio readiness in one command)
-- [ ] **Tech:** Load the in-tree `ntsync` kernel module in `ubuntustudio-performance-tweaks` (`ubuntustudio-ntsync.conf` - `/dev/ntsync` already gets `0666` on 27.04 kernel 7.3; speeds up multi-threaded Wine audio plugins, spotted during 27.04 `vstenv` testing from [Discourse #93543](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543))
+- [x] **Tech:** Load the in-tree `ntsync` kernel module in `ubuntustudio-performance-tweaks` (`ubuntustudio-ntsync.conf` - included in `ubuntustudio-default-settings 27.04.3`, [LP #2194293](https://bugs.launchpad.net/bugs/2194293); `/dev/ntsync` already gets `0666` on 27.04 kernel 7.3)
 - [ ] **Tech:** Drop leftover `core24` snaps from tenacious seed once `firefox` settles on `core26` (reduces ISO size and removes duplicate runtime)
-- [ ] **Tech:** Land `ubuntustudio-installer` 3.0.0 in `tenacious` (rewritten Qt 6 / GTK 4 UI shared by Installer and Audio Configuration, explicit checked package removal replacing `apt-get autoremove`, silent first-boot audio setup before display manager, and Audio Configuration fixes for `jack.self-connect-mode`, Dummy Device, FireWire FFADO with `nofail`, and GRUB `writeparams`)
+- [ ] **Tech:** Land `ubuntustudio-installer` 3.0.0 in `tenacious` (rewritten Qt 6 / GTK 4 UI shared by Installer and Audio Configuration, `System audio packages` group, explicit checked package removal replacing `apt-get autoremove`, silent first-boot audio setup before display manager, WirePlumber no-suspend option preventing USB audio clicks and wakeup stalls after idle suspend, PipeWire auto sample rate switching, and Audio Configuration fixes for `jack.self-connect-mode`, Dummy Device, FireWire FFADO with `nofail`, and GRUB `writeparams`)
 - [ ] **Tech:** Monitor `update_excuses` for FTBFS / autopkgtest blockers (keep packages migrating cleanly into 27.04)
 - [ ] **Tech:** Test Snapshot 3 (2027-01-28) on [Test Observer](https://tests.ubuntu.com)
 
