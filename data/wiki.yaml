@@ -37,8 +37,8 @@ pages:
     summary: What is changing in the next release.
   - wiki: Ubuntu_Studio/dev/testing
     file: testing
-    title: ISO Testing Guide
-    summary: How to test daily images and report results.
+    title: Testing Guide
+    summary: How to test daily images and new packages.
   - wiki: Ubuntu_Studio/dev/access
     file: access
     title: Access & Resources
