@@ -23,13 +23,12 @@ You install the newer version once, with the command on this page. After that, t
 
 1. If your apps do what you need, keep the original versions.
 2. If you need a newer version of an app, look in Ubuntu Backports first.
-3. If it is not there, wait for it if you can. We may already have a [test version in our PPA](/help/test-new-versions/), but do not use it on a computer you need for work.
-4. If you cannot wait, look at [other ways](#other-ways). Keep in mind that Snap and Flatpak apps may not see your plugins or external drives.
+3. If it is not there, wait for it if you can. If you cannot wait, look at [other ways](#other-ways).
 
 ## Before you start
 
-- **Make a copy of your projects.** A new version can convert them, and the old one may not open them after that. For darktable, also copy the folder `.config/darktable` from your home folder. It has your photo library.
-- **Open a terminal.** You type all commands from this page there. If it asks for your password, type it and press **Enter**. You do not see the password while you type.
+- **Make a copy of your projects.** A new version can convert them, and the old one may not open them after that.
+- **Open a terminal.** Copy the commands from this page and paste them there with **Ctrl+Shift+V**. If it asks for your password, type it and press **Enter**. You do not see the password while you type.
 
 ## Update an app from Ubuntu Backports
 
@@ -44,11 +43,11 @@ apt list --upgradable -t resolute-backports
 
 {{< image src="newer_apps_backports_list.png" alt="Terminal with a list of installed apps that have a newer version in resolute-backports" width=640 >}}
 
-You only see the list, nothing changes yet. "Resolute" is the code name of Ubuntu 26.04.
+Nothing changes yet, you only see the list. Look for lines with `resolute-backports`. "Resolute" is the code name of Ubuntu 26.04. Other lines are your usual system updates.
 
-If you see `(END)` at the bottom, press **Q** to close the list. If the lines are cut, make the terminal window wider and run the command again.
+If your app is not in the list, Backports does not have a newer version of it yet. See [what we recommend](#what-we-recommend).
 
-Look at the lines with `resolute-backports`. Other lines are your usual system updates. If your app is not in the list, it is not in Backports yet. See [what we recommend](#what-we-recommend).
+If you see `(END)` at the bottom, press **Q** to close the list. If the lines are cut, make the window wider and run the command again.
 
 ### 2. Install the newer version
 
@@ -72,33 +71,32 @@ The original version is the one that comes with Ubuntu Studio 26.04 LTS, without
    sudo apt remove lsp-plugins-lv2 lsp-plugins-r3d-glx
    ```
 
-2. Install the app again. Now you get the original version:
+   Before you press **Y**, read the list under **Removing**. If you see plugins for this app, write their names down too. If you see other apps that you use, press **N** and [ask us](/help/).
+
+2. Install the app again. Now you get the original version. If step 1 removed any plugins, add their names at the end:
 
    ```bash
    sudo apt install lsp-plugins-lv2
    ```
 
-Sometimes step 1 also removes a plugin that works only with this app. Write its name down too, and install it again after step 2.
+Your projects are not deleted. If the new version already converted them, use the copy that you made.
 
-If you do not have the names, this command shows everything on your computer that comes from Backports:
+If you did not write the names down, this command shows everything that you have from Backports:
 
 ```bash
 apt list --installed | grep bpo
 ```
 
-{{< note >}}
-**Before you press Y**, read what will be removed. If you see other apps that you use, press **N** and [ask us](/help/). Your projects are not deleted. If the new version already converted them, use the copy that you made.
-{{< /note >}}
-
 ## Security updates
 
-The Ubuntu Security Team does not check Backports. Security fixes come from the people who made the package, so they can take longer. This is why we recommend updating only the apps you need. You can read more on the [Ubuntu help page about Backports](https://help.ubuntu.com/community/UbuntuBackports).
+The Ubuntu Security Team does not update apps from Backports. Fixes come from the people who made the package, so they can take longer. This is why we recommend updating only the apps you need. You can read more on the [Ubuntu help page about Backports](https://help.ubuntu.com/community/UbuntuBackports).
 
 ## Other ways
 
 - **Snap or Flatpak:** search for the app on [Snapcraft](https://snapcraft.io/) or [Flathub](https://flathub.org/). You can have it together with the version from Ubuntu Studio. It may not see your plugins or external drives.
 - **AppImage:** one file that you download from the official website of the app and run. You update it yourself.
 - **Newer Ubuntu Studio:** all apps are newer, but you need to upgrade the whole system again every few months. Take it from the [Download](/download/) page. Our [FAQ](/help/faq/) helps you choose.
+- **Test version from our PPA:** we may already be testing the app you need. Do not use test versions on a computer you need for work. See [Test New Versions from Our PPA](/help/test-new-versions/).
 
 We do not recommend PPAs from people you do not know. Ubuntu does not check them, and they can replace important parts of your system.
 
@@ -106,14 +104,12 @@ We do not recommend PPAs from people you do not know. Ubuntu does not check them
 
 **You see "Release 'resolute-backports' was not found".** The app is not in Backports, or there is a mistake in its name.
 
-**You see "Unsatisfied dependencies" when you install.** The app needs other packages from Backports too. Try `sudo apt install -t resolute-backports` and the name of the app.
+**You see "Unsatisfied dependencies" when you install.** The app needs other packages from Backports too. Try this command with the name of your app:
+
+```bash
+sudo apt install -t resolute-backports lsp-plugins-lv2
+```
 
 **You see "Unsatisfied dependencies" when you go back.** A part of the newer version is still installed. Find it with `apt list --installed | grep bpo`, remove it, and install the app again.
 
-**The app does not start.** Start it from a terminal and send us the last lines that you see, or go back to the original version.
-
-Still stuck? [Ask us](/help/).
-
-## Help us test
-
-Before we send a new version to Backports, we test it in our own PPA. If you have a second computer or a virtual machine, you can [help us test new versions](/help/test-new-versions/).
+**The app does not open.** Go back to the original version and [tell us](/help/) which app and version it was.
