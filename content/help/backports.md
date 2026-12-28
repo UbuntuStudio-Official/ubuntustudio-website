@@ -33,20 +33,26 @@ You install the newer version once, with the command on this page. After that, t
 
 ## Update an app from Ubuntu Backports
 
-Our example is `lsp-plugins-lv2`, a set of audio plugins. For another app, use its name instead, for example `ardour` or `obs-studio`.
+### 1. See what is there
 
-First, check if Backports has a newer version:
+These commands show all apps on your computer that have a newer version in Backports:
 
 ```bash
 sudo apt update
-apt list -a lsp-plugins-lv2
+apt list --upgradable -t resolute-backports
 ```
 
-{{< image src="newer_apps_list.png" alt="Terminal with two versions of the app, the newer one in resolute-backports" width=640 >}}
+{{< image src="newer_apps_backports_list.png" alt="Terminal with a list of installed apps that have a newer version in resolute-backports" width=640 >}}
 
-Look for a line with `resolute-backports`. "Resolute" is the code name of Ubuntu 26.04. If there is no such line, the app is not in Backports yet. See [what we recommend](#what-we-recommend).
+You only see the list, nothing changes yet. "Resolute" is the code name of Ubuntu 26.04.
 
-If the line is there, close the app and run:
+If you see `(END)` at the bottom, press **Q** to close the list. If the lines are cut, make the terminal window wider and run the command again.
+
+Look at the lines with `resolute-backports`. Other lines are your usual system updates. If your app is not in the list, it is not in Backports yet. See [what we recommend](#what-we-recommend).
+
+### 2. Install the newer version
+
+Our example is `lsp-plugins-lv2`, a set of audio plugins. For another app, use its name from the list, the part before the `/`. Close the app and run:
 
 ```bash
 sudo apt install lsp-plugins-lv2/resolute-backports
@@ -86,7 +92,7 @@ apt list --installed | grep bpo
 
 ## Security updates
 
-The Ubuntu Security Team does not check Backports. Security fixes come from the people who made the package, so they can take longer.
+The Ubuntu Security Team does not check Backports. Security fixes come from the people who made the package, so they can take longer. This is why we recommend updating only the apps you need. You can read more on the [Ubuntu help page about Backports](https://help.ubuntu.com/community/UbuntuBackports).
 
 ## Other ways
 
@@ -99,6 +105,8 @@ We do not recommend PPAs from people you do not know. Ubuntu does not check them
 ## If something goes wrong
 
 **You see "Release 'resolute-backports' was not found".** The app is not in Backports, or there is a mistake in its name.
+
+**You see "Unsatisfied dependencies" when you install.** The app needs other packages from Backports too. Try `sudo apt install -t resolute-backports` and the name of the app.
 
 **You see "Unsatisfied dependencies" when you go back.** A part of the newer version is still installed. Find it with `apt list --installed | grep bpo`, remove it, and install the app again.
 
