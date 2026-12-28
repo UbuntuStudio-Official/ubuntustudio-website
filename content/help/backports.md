@@ -15,13 +15,16 @@ Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on
 | [Snap, Flatpak, or AppImage](#other-ways) | An app that works separately from your system | Apps that are not in Backports |
 | [Newer Ubuntu Studio](#other-ways) | A whole new system | People who want everything new |
 
-**Ubuntu Backports** is a part of Ubuntu with newer versions of some apps. It is already on, but **your system does not tell you about these versions and does not install them by itself**. You install the newer version once, with the command on this page. After that, the next versions of this app from Backports come together with your system updates. Your other apps stay as they are.
+**Ubuntu Backports** is a part of Ubuntu with newer versions of some apps. It is already on, but **your system does not tell you about these versions and does not install them by itself**.
+
+You install the newer version once, with the command on this page. After that, the next versions of this app from Backports come together with your system updates. Your other apps stay as they are.
 
 ### What we recommend
 
 1. If your apps do what you need, keep the original versions.
 2. If you need a newer version of an app, look in Ubuntu Backports first.
-3. If it is not there, try a Snap, Flatpak, or AppImage.
+3. If it is not there, wait for it if you can. We may already have a [test version in our PPA](/help/test-new-versions/), but do not use it on a computer you need for work.
+4. If you cannot wait, look at [other ways](#other-ways). Keep in mind that Snap and Flatpak apps may not see your plugins or external drives.
 
 ## Before you start
 
@@ -41,7 +44,7 @@ apt list -a lsp-plugins-lv2
 
 {{< image src="newer_apps_list.png" alt="Terminal with two versions of the app, the newer one in resolute-backports" width=640 >}}
 
-Look for a line with `resolute-backports`. "Resolute" is the code name of Ubuntu 26.04. If there is no such line, the app is not in Backports yet. See [other ways](#other-ways).
+Look for a line with `resolute-backports`. "Resolute" is the code name of Ubuntu 26.04. If there is no such line, the app is not in Backports yet. See [what we recommend](#what-we-recommend).
 
 If the line is there, close the app and run:
 
@@ -105,4 +108,4 @@ Still stuck? [Ask us](/help/).
 
 ## Help us test
 
-Before we send a new version to Backports, we test it in our own PPA. If you have a second computer or a virtual machine, you can [help us test new packages](/get-involved/development/testing/#testing-new-packages).
+Before we send a new version to Backports, we test it in our own PPA. If you have a second computer or a virtual machine, you can [help us test new versions](/help/test-new-versions/).
