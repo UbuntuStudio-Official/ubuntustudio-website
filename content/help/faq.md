@@ -22,7 +22,7 @@ Yes, also for paid work. You can use it on as many computers as you like.
 
 ### LTS or the newest version?
 
-Take **{{< release "lts" "label" >}}** if you want to install once and work. It gets updates until {{< release "lts" "supported_until" >}}. Take **{{< release "interim" "label" >}}** if you need newer apps or have very new hardware. It gets updates until {{< release "interim" "supported_until" >}}, then you need to upgrade.
+Take **{{< release "lts" "label" >}}** if you want to install once and work. It gets updates until {{< release "lts" "supported_until" >}}. Take **{{< release "interim" "label" >}}** if you need newer apps or have very new hardware. It gets updates until {{< release "interim" "supported_until" >}}, then you need to upgrade. You can also stay on the LTS and [get newer versions of some apps](/help/backports/).
 
 ### When is the next version coming out?
 
