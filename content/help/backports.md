@@ -84,7 +84,7 @@ Read the list, then press **Y** and **Enter**. The list can also have normal Ubu
    sudo apt remove lsp-plugins-lv2 lsp-plugins-r3d-glx
    ```
 
-2. Install the app again. Now you get the normal version:
+2. Install the app again. Now you get the normal version. If step 1 also removed a plugin of this app, add its name to the command:
 
    ```bash
    sudo apt install lsp-plugins-lv2
@@ -110,7 +110,7 @@ sudo ppa-purge ppa:ubuntustudio-ppa/backports-staging
 Then run `apt list --installed | grep bpo`. If you still see an app there, go back with [the steps for one app](#one-app).
 
 {{< note >}}
-Your settings and projects stay. If the new version already converted them, use your copy. Read the list before you press **Y**. If apt wants to remove other apps you use, press **N** and [ask us](/help/).
+Your settings and projects stay. If the new version already converted them, use your copy. Read the list before you press **Y**. If apt wants to remove other apps, not only plugins of this app, press **N** and [ask us](/help/).
 {{< /note >}}
 
 ## Good to know
