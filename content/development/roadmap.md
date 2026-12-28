@@ -6,7 +6,7 @@ url: "/get-involved/development/roadmap/"
 weight: 30
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
-wiki_edited: "2026-12-27"
+wiki_edited: "2026-12-28"
 ---
 
 ## Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap
@@ -36,7 +36,7 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [ ] **Tech:** Fix `blender` Extensions add-on error ([Debian #1151174](https://bugs.debian.org/1151174), [Salsa MR !33](https://salsa.debian.org/multimedia-team/blender/-/merge_requests/33) - fixes Extensions tab failing to load out of the box, found in 27.04 testing)
 - [x] **Tech:** Sync `shotcut` 26.11.15 from Debian ([LP #2194087](https://bugs.launchpad.net/bugs/2194087), [LP #2194288](https://bugs.launchpad.net/bugs/2194288) - `patchelf` fix for [LP #2060779](https://bugs.launchpad.net/bugs/2060779) accepted in Debian `26.11.15+ds-2` closing [Debian #1159006](https://bugs.debian.org/1159006); synced to `tenacious` dropping the Ubuntu delta)
 - [ ] **Tech:** Update `inkscape` to 1.4.4 in Debian for 27.04 auto-sync ([Salsa MR !11](https://salsa.debian.org/multimedia-team/inkscape/-/merge_requests/11) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
-- [ ] **Tech:** Update `darktable` to 5.6.2 in Debian for 27.04 auto-sync ([Salsa MR !10](https://salsa.debian.org/debian-phototools-team/darktable/-/merge_requests/10) opened against `master-5.6`; zero Ubuntu delta)
+- [ ] **Tech:** Update `darktable` to 5.8.0 in Debian for 27.04 auto-sync and 26.04 LTS backport ([Salsa MR !10](https://salsa.debian.org/debian-phototools-team/darktable/-/merge_requests/10) updated to 5.8.0+ds, builds on sid and resolute; zero Ubuntu delta)
 - [ ] **Tech:** Update `scribus` to 1.6.7 in Debian for 27.04 auto-sync ([Salsa MR !5](https://salsa.debian.org/debian/scribus/-/merge_requests/5) opened, built against `poppler 26.11` and `gcc 16`; zero Ubuntu delta)
 - [ ] **Tech:** Update `obs-pipewire-audio-capture` to 1.2.2 in Debian for 27.04 auto-sync ([Salsa MR !1](https://salsa.debian.org/debian/obs-pipewire-audio-capture/-/merge_requests/1); zero Ubuntu delta)
 - [ ] **Tech:** Update `fmit` to 1.4.7 in Debian for 27.04 auto-sync ([Salsa MR !2](https://salsa.debian.org/debian/fmit/-/merge_requests/2); zero Ubuntu delta)
