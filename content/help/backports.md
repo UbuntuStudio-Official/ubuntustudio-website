@@ -2,18 +2,21 @@
 title: "Get Newer Apps on 26.04 LTS"
 topic: "Getting started"
 weight: 25
-summary: "Get a newer version of one app, and go back if something does not work."
+summary: "Update one app or get all our newer apps at once, and go back if something does not work."
 ---
 
-Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on the version they had at release. This keeps your computer predictable while you work on a project. If you need a newer version of an app, you can update only this app.
+Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on the version they had at release. This keeps your computer predictable while you work on a project. If you need newer versions, you can update one app or all the apps we have.
 
 ## What do you want?
 
 | You want | Do this |
 |---|---|
 | A newer version of **one app** | [Update one app](#update-one-app) |
+| **All newer apps** that we have | [Update all apps](#update-all-apps) |
 | The **old version** back | [Go back](#go-back-to-the-normal-version) |
 | An app that is not here | [Other ways](#other-ways) |
+
+If you are not sure, update one app. The rest of your system stays as it is.
 
 {{< note >}}
 **Make a copy of your projects first.** A new version can convert them, and the old one may not open them after that. For darktable, also copy the folder `.config/darktable` from your home folder. It has your photo library.
@@ -44,7 +47,7 @@ Write down the names under **Upgrading** and **Installing**, you need them if yo
 
 ### If you do not see it
 
-Look in [our PPA](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging). We build newer apps there before they go to Backports, so these are **test versions**. If your app is there, run these commands one by one. The example is `darktable`:
+Look in [our PPA](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging). We put newer apps there first, and later send them to Backports. We test each one on a clean system, but it is still newer and less tested than the normal version. If your app is there, run these commands one by one. The example is `darktable`:
 
 ```bash
 sudo add-apt-repository ppa:ubuntustudio-ppa/backports-staging
@@ -56,7 +59,24 @@ sudo add-apt-repository --remove ppa:ubuntustudio-ppa/backports-staging
 
 Here too, write down the names under **Upgrading** and **Installing**. The last command turns the PPA off, so it does not update your other apps. Your new version stays.
 
+## Update all apps
+
+This installs the newer version of every app that you have and that is in our PPA. Later you get more of them with your normal updates. Do not do this in the middle of an important project.
+
+[See what is in the PPA now](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging), then run:
+
+```bash
+sudo add-apt-repository ppa:ubuntustudio-ppa/backports-staging
+sudo apt upgrade
+```
+
+{{< image src="newer_apps_ppa_all.png" alt="Terminal with a list of apps under Upgrading and the question Continue" width=640 >}}
+
+Read the list, then press **Y** and **Enter**. The list can also have normal Ubuntu updates.
+
 ## Go back to the normal version
+
+### One app
 
 1. Remove the packages that you wrote down. For our example:
 
@@ -75,6 +95,19 @@ Did not write the names down? This command shows all newer packages you have:
 ```bash
 apt list --installed | grep bpo
 ```
+
+### All apps
+
+These commands turn our PPA off and bring back the normal versions:
+
+```bash
+sudo apt install ppa-purge
+sudo ppa-purge ppa:ubuntustudio-ppa/backports-staging
+```
+
+{{< image src="newer_apps_purge.png" alt="Terminal with the apps that go back to their normal versions" width=640 >}}
+
+Then run `apt list --installed | grep bpo`. If you still see an app there, go back with [the steps for one app](#one-app).
 
 {{< note >}}
 Your settings and projects stay. If the new version already converted them, use your copy. Read the list before you press **Y**. If apt wants to remove other apps you use, press **N** and [ask us](/help/).
