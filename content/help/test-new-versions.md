@@ -15,9 +15,9 @@ A PPA is an extra software source that you turn on yourself. This page shows how
 
 ## Before you start
 
-- **Look what is in the PPA now.** Open [the list of apps](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging). It changes often.
+- **See what is in the PPA now.** Open [the list of apps](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging). It changes often.
 - **Make a copy of your projects.** A new version can convert them, and the old one may not open them after that. For darktable, also copy the folder `.config/darktable` from your home folder. It has your photo library.
-- **Open a terminal.** You type all commands from this page there. If it asks for your password, type it and press **Enter**. You do not see the password while you type.
+- **Open a terminal.** Copy the commands from this page and paste them there with **Ctrl+Shift+V**. If it asks for your password, type it and press **Enter**. You do not see the password while you type.
 
 ## Install one app
 
@@ -82,17 +82,19 @@ The original version is the one that comes with Ubuntu Studio 26.04 LTS.
    sudo apt remove darktable darktable-lua-scripts
    ```
 
-2. Install the app again. The PPA must be off, as in step 4 above:
+   Before you press **Y**, read the list under **Removing**. If you see plugins for this app, write their names down too. If you see other apps that you use, press **N** and [ask us](/help/).
+
+2. Install the app again. The PPA must be off, as in step 4 of [Install one app](#install-one-app). If step 1 removed any plugins, add their names at the end:
 
    ```bash
    sudo apt install darktable
    ```
 
-Sometimes step 1 also removes a plugin that works only with this app. Write its name down too, and install it again after step 2.
+Your projects are not deleted. If the new version already converted them, use the copy that you made.
 
 ### Everything from the PPA
 
-These commands bring back the original versions and turn the PPA off:
+These commands bring back the original versions and turn the PPA off. Read the list before you press **Y**:
 
 ```bash
 sudo apt install ppa-purge
@@ -102,7 +104,3 @@ sudo ppa-purge ppa:ubuntustudio-ppa/backports-staging
 {{< image src="newer_apps_purge.png" alt="Terminal with darktable under the packages that will be downgraded" width=640 >}}
 
 To check the result, run `apt list --installed | grep '~ppa'`. If one of your apps is still in the list, use [the steps for one app](#one-app).
-
-{{< note >}}
-**Before you press Y**, read what will be removed. If you see other apps that you use, press **N** and [ask us](/help/). Your projects are not deleted. If the new version already converted them, use the copy that you made.
-{{< /note >}}
