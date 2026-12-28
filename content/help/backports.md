@@ -15,7 +15,7 @@ Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on
 | [Snap, Flatpak, or AppImage](#other-ways) | An app that works separately from your system | Apps that are not in Backports |
 | [Newer Ubuntu Studio](#other-ways) | A whole new system | People who want everything new |
 
-**Ubuntu Backports** is a part of Ubuntu with newer versions of some apps. It is already on, but it does not install anything by itself. You choose which app you want to update, and your other apps stay as they are.
+**Ubuntu Backports** is a part of Ubuntu with newer versions of some apps. It is already on, but **your system does not tell you about these versions and does not install them by itself**. You install the newer version once, with the command on this page. After that, the next versions of this app from Backports come together with your system updates. Your other apps stay as they are.
 
 ### What we recommend
 
@@ -52,8 +52,6 @@ sudo apt install lsp-plugins-lv2/resolute-backports
 {{< image src="newer_apps_install.png" alt="Terminal with two packages under Upgrading and the question Continue" width=640 >}}
 
 Write down all names under **Upgrading** and **Installing**. You need them if you want to go back later. Then press **Y** and **Enter**.
-
-After that, the next versions of this app from Backports come together with your system updates.
 
 ## Go back to the original version
 
