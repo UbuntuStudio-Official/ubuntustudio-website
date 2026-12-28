@@ -4,7 +4,7 @@ aliases:
   - /getting-started/
   - /help/content/setups/
   - /help/content/setups/10-postinstall/
-topic: "Getting started"
+topic: "Install and update"
 weight: 10
 summary: "From download to your first project in five steps."
 ---

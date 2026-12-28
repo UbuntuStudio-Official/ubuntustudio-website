@@ -108,7 +108,7 @@ content:
         required: true
         # Same list as in data/help.yaml, which also sets the order.
         options:
-          values: ["Getting started", "Audio", "FAQ"]
+          values: ["Install and update", "Audio", "FAQ"]
       - name: weight
         label: Order in Topic
         type: number

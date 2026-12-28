@@ -86,7 +86,7 @@ Ubuntu Studio is not supported inside virtual machines for production work. Low-
 
 {{< /tab >}}
 
-{{< tab id="start" title="Getting Started" >}}
+{{< tab id="start" title="Installation" >}}
 
 {{< cards >}}
 {{< card tag="Fresh install" title="Getting Started (5 Steps)" button="Open 5-Step Guide" url="help/getting-started/" >}}
