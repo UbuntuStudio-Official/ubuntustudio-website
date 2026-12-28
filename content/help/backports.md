@@ -1,6 +1,6 @@
 ---
 title: "Get Newer Apps on 26.04 LTS"
-topic: "Getting started"
+topic: "Install and update"
 weight: 25
 summary: "Install a newer version of an app from Ubuntu Backports, and go back if something does not work."
 ---
@@ -13,7 +13,7 @@ Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on
 |---|---|---|
 | [Ubuntu Backports](#update-an-app-from-ubuntu-backports) **(recommended)** | A newer version from Ubuntu itself | Most people |
 | [Snap, Flatpak, or AppImage](#other-ways) | An app that works separately from your system | Apps that are not in Backports |
-| [Newer Ubuntu Studio](#other-ways) | A whole new system | People who want everything new |
+| [Newer Ubuntu Studio](#other-ways) | A newer system with newer apps | People who can upgrade every few months |
 
 **Ubuntu Backports** is a part of Ubuntu with newer versions of some apps. It is already on, but **your system does not tell you about these versions and does not install them by itself**.
 
@@ -65,7 +65,7 @@ Write down all names under **Upgrading** and **Installing**. You need them if yo
 
 The original version is the one that comes with Ubuntu Studio 26.04 LTS, without Backports.
 
-1. Remove everything that you wrote down. In our example, these are two names:
+1. Remove all packages that you wrote down. In our example, there are two:
 
    ```bash
    sudo apt remove lsp-plugins-lv2 lsp-plugins-r3d-glx
@@ -81,7 +81,7 @@ The original version is the one that comes with Ubuntu Studio 26.04 LTS, without
 
 Your projects are not deleted. If the new version already converted them, use the copy that you made.
 
-If you did not write the names down, this command shows everything that you have from Backports:
+If you did not write the names down, this command shows all packages that you have from Backports:
 
 ```bash
 apt list --installed | grep bpo

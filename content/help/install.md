@@ -2,7 +2,7 @@
 title: "Install Ubuntu Studio"
 aliases:
   - /help/content/setups/05-installation/
-topic: "Getting started"
+topic: "Install and update"
 weight: 17
 summary: "Install Ubuntu Studio from your USB stick, step by step."
 ---

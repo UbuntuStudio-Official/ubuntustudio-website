@@ -1,6 +1,6 @@
 ---
 title: "Test New Versions from Our PPA"
-topic: "Getting started"
+topic: "Install and update"
 weight: 26
 summary: "Try a newer version of an app from the Ubuntu Studio PPA, tell us how it works, and go back."
 ---
@@ -47,9 +47,9 @@ This is the best way to test. Only one app changes, and the rest of your system 
 
 The test version stays installed. When the app comes to Ubuntu Backports, your system updates switch it to that version.
 
-## Install everything from the PPA
+## Update all your apps
 
-Do this only on a test computer or in a virtual machine. It updates all apps that have a test version, and you get new test versions with your system updates.
+This updates all apps that you already have and that are in the PPA. It does not install new apps. The PPA stays on, so you also get the next test versions with your system updates. Do this only on a test computer or in a virtual machine.
 
 ```bash
 sudo add-apt-repository ppa:ubuntustudio-ppa/backports-staging
@@ -76,7 +76,7 @@ The original version is the one that comes with Ubuntu Studio 26.04 LTS.
 
 ### One app
 
-1. Remove everything that you wrote down. In our example, these are two names:
+1. Remove all packages that you wrote down. In our example, there are two:
 
    ```bash
    sudo apt remove darktable darktable-lua-scripts
@@ -92,7 +92,7 @@ The original version is the one that comes with Ubuntu Studio 26.04 LTS.
 
 Your projects are not deleted. If the new version already converted them, use the copy that you made.
 
-### Everything from the PPA
+### All apps
 
 These commands bring back the original versions and turn the PPA off. Read the list before you press **Y**:
 

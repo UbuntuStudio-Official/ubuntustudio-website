@@ -2,7 +2,7 @@
 title: "Make a Bootable USB Stick"
 aliases:
   - /help/content/setups/00-bootmedia/
-topic: "Getting started"
+topic: "Install and update"
 weight: 15
 summary: "Put Ubuntu Studio on a USB stick from Windows, macOS, or Ubuntu."
 ---
