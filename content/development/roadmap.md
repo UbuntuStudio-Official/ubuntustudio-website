@@ -6,7 +6,7 @@ url: "/get-involved/development/roadmap/"
 weight: 30
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
-wiki_edited: "2026-12-28"
+wiki_edited: "2026-12-29"
 ---
 
 ## Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap
@@ -52,7 +52,8 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 - [ ] **Tech:** Add [`rtcqs`](https://codeberg.org/rtcqs/rtcqs) audio diagnostics tool to `ubuntustudio-audio-core` ([Debian #1158383](https://bugs.debian.org/1158383) - lets users check real-time audio readiness in one command)
 - [x] **Tech:** Load the in-tree `ntsync` kernel module in `ubuntustudio-performance-tweaks` (`ubuntustudio-ntsync.conf` - included in `ubuntustudio-default-settings 27.04.3`, [LP #2194293](https://bugs.launchpad.net/bugs/2194293); `/dev/ntsync` already gets `0666` on 27.04 kernel 7.3)
 - [ ] **Tech:** Drop leftover `core24` snaps from tenacious seed once `firefox` settles on `core26` (reduces ISO size and removes duplicate runtime)
-- [ ] **Tech:** Land `ubuntustudio-installer` 3.0.0 in `tenacious` (rewritten Qt 6 / GTK 4 UI shared by Installer and Audio Configuration, `System audio packages` group, explicit checked package removal replacing `apt-get autoremove`, silent first-boot audio setup before display manager, WirePlumber no-suspend option preventing USB audio clicks and wakeup stalls after idle suspend, PipeWire auto sample rate switching, and Audio Configuration fixes for `jack.self-connect-mode`, Dummy Device, FireWire FFADO with `nofail`, and GRUB `writeparams`)
+- [ ] **Tech:** Land `ubuntustudio-installer` 3.0.0 in `tenacious` (redesigned Qt 6 / GTK 4 Installer and Audio Configuration; `3.0.0~ppa2` test builds published in [`ppa:ubuntustudio-dev/ubuntustudio-installer`](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/ubuntustudio-installer) for 24.04 LTS, 26.04 LTS, and 27.04 Dev with Call for Testing on [Discourse #93714](https://discourse.ubuntu.com/t/call-for-testing-redesigned-ubuntu-studio-installer-and-audio-configuration-3-0/93714) and [ubuntustudio.org](https://www.ubuntustudio.org/2026/12/call-for-testing-installer-and-audio-config-3-0/))
+- [ ] **Tech:** Maintain curated 26.04 LTS (`resolute-backports`) creative-app backports via [`ppa:ubuntustudio-ppa/backports-staging`](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging) (`darktable 5.8.0` and `obs-studio 33.0.3` built and verified in staging; queue includes `ardour`, `audacity`, `gimp`, `lsp-plugins`, and `shotcut`)
 - [ ] **Tech:** Monitor `update_excuses` for FTBFS / autopkgtest blockers (keep packages migrating cleanly into 27.04)
 - [ ] **Tech:** Test Snapshot 3 (2027-01-28) on [Test Observer](https://tests.ubuntu.com)
 
@@ -81,6 +82,7 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 
 - [x] **Joint:** Launch redesigned official website at [ubuntustudio.org](https://www.ubuntustudio.org/) (Hugo static site, updated Help/FAQ and Development pages)
 - [x] **Tech:** Audit and update [`/help/audio-configuration/`](https://www.ubuntustudio.org/help/audio-configuration/) and [`/help/ubuntu-studio-installer/`](https://www.ubuntustudio.org/help/ubuntu-studio-installer/) against 26.04 LTS and 27.04 packages with fresh Qt 6 screenshots
+- [x] **Tech:** Publish [`/help/backports/`](https://www.ubuntustudio.org/help/backports/) and [`/help/test-new-versions/`](https://www.ubuntustudio.org/help/test-new-versions/) guides for 26.04 LTS users and PPA testers
 - [ ] **Creative:** Review website content (workflows section / blog series)
 - [ ] **Tech:** Write Windows audio plugins guide (`vstenv` / `vstbridge` / `yabridge` + troubleshooting from [Discourse #93543](https://discourse.ubuntu.com/t/running-windows-audio-plugins-yabridge-vstbridge-on-ubuntu-studio/93543)) for `ubuntustudio.org/help/`
 - [ ] **Joint:** Add release version tags/badges to `ubuntustudio.org/help/` pages (extending the wiki release-tagging idea so users and maintainers can see which Ubuntu Studio release each guide covers)
