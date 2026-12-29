@@ -10,7 +10,7 @@ Sometimes we build a newer version of an app for Ubuntu Studio 26.04 LTS. It can
 A PPA is an extra software source that you turn on yourself. You can test apps from it in two ways: using **Ubuntu Studio Installer** or manually in the **terminal**. Our example is **darktable**, but the steps are the same for every app.
 
 {{< note >}}
-**These are test versions.** Something may not work, so do not use them on a computer you need for work. If you only want a newer app, see [Get Newer Apps on 26.04 LTS](/help/backports/).
+**These are unofficial packages.** They are built by the Ubuntu Studio team in our PPA and have not been reviewed for the official Ubuntu archive yet. If you prefer official Ubuntu packages, see [Newer Apps via Ubuntu Backports](/help/backports/).
 {{< /note >}}
 
 ## Before you start
@@ -74,7 +74,7 @@ The test version stays installed. When the app comes to Ubuntu Backports, your s
 
 ### Update all your apps
 
-This updates all apps that you already have and that are in the PPA. It does not install new apps. The PPA stays on, so you also get the next test versions with your system updates. Do this only on a test computer or in a virtual machine.
+This updates all apps that you already have and that are in the PPA. It does not install new apps. The PPA stays on, so you also get future updates from this PPA together with your regular system updates.
 
 ```bash
 sudo add-apt-repository ppa:ubuntustudio-ppa/backports-staging
