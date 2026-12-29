@@ -5,25 +5,20 @@ weight: 25
 summary: "Install a newer version of an app from Ubuntu Backports, and go back if something does not work."
 ---
 
-Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on the version they had at release. This keeps your computer predictable while you work on a project. This page shows how to install a newer version of an app, and how to go back to the original one.
+Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on the version they had at release. This keeps your computer predictable while you work on a project. If your current apps do what you need, keep the original versions. If you need a newer release of an app, check Ubuntu Backports first.
 
 ## Ways to get newer apps
 
 | Way | What you get | Good for |
 |---|---|---|
 | [Ubuntu Backports](#update-an-app-from-ubuntu-backports) **(recommended)** | A newer version from Ubuntu itself | Most people |
-| [Snap, Flatpak, or AppImage](#other-ways) | An app that works separately from your system | Apps that are not in Backports |
+| [Ubuntu Studio Testing PPA](/help/test-new-versions/) | Early test builds before they reach Backports | Testers on a non-production machine |
+| [Snap, Flatpak, or AppImage](#other-ways) | An app that runs separately from your system | Apps that are not in Backports |
 | [Newer Ubuntu Studio](#other-ways) | A newer system with newer apps | People who can upgrade every few months |
 
 **Ubuntu Backports** is a part of Ubuntu with newer versions of some apps. It is already on, but **your system does not tell you about these versions and does not install them by itself**.
 
 You install the newer version once, with the command on this page. After that, the next versions of this app from Backports come together with your system updates. Your other apps stay as they are.
-
-### What we recommend
-
-1. If your apps do what you need, keep the original versions.
-2. If you need a newer version of an app, look in Ubuntu Backports first.
-3. If it is not there, wait for it if you can. If you cannot wait, look at [other ways](#other-ways).
 
 ## Before you start
 
@@ -45,7 +40,7 @@ apt list --upgradable -t resolute-backports
 
 Nothing changes yet, you only see the list. Look for lines with `resolute-backports`. "Resolute" is the code name of Ubuntu 26.04. Other lines are your usual system updates.
 
-If your app is not in the list, Backports does not have a newer version of it yet. You can request it in our [26.04 LTS Backports Megathread](https://discourse.ubuntu.com/t/26-04-lts-backports-megathread/93724) on Ubuntu Discourse, or see [what we recommend](#what-we-recommend).
+If your app is not in the list, Backports does not have a newer version of it yet. You can request it in our [26.04 LTS Backports Megathread](https://discourse.ubuntu.com/t/26-04-lts-backports-megathread/93724) on Ubuntu Discourse, or check [other ways](#other-ways).
 
 If you see `(END)` at the bottom, press **Q** to close the list. If the lines are cut, make the window wider and run the command again.
 
@@ -96,7 +91,7 @@ The Ubuntu Security Team does not update apps from Backports. Fixes come from th
 - **Snap or Flatpak:** search for the app on [Snapcraft](https://snapcraft.io/) or [Flathub](https://flathub.org/). You can have it together with the version from Ubuntu Studio. It may not see your plugins or external drives.
 - **AppImage:** one file that you download from the official website of the app and run. You update it yourself.
 - **Newer Ubuntu Studio:** all apps are newer, but you need to upgrade the whole system again every few months. Take it from the [Download](/download/) page. Our [FAQ](/help/faq/) helps you choose.
-- **Test version from our PPA:** we may already be testing the app you need. Do not use test versions on a computer you need for work. See [Test New Versions from Our PPA](/help/test-new-versions/).
+- **Latest Versions from Our Testing PPA:** early test builds for 26.04 LTS before they reach Backports. Do not use test versions on a computer you need for work. See [Latest Versions from Our Testing PPA](/help/test-new-versions/).
 
 We do not recommend PPAs from people you do not know. Ubuntu does not check them, and they can replace important parts of your system.
 
