@@ -1,10 +1,10 @@
 ---
 # Copied from the Ubuntu Wiki by scripts/sync_wiki.py. Edit the wiki page, not this file.
-title: "ISO Testing Guide"
-linkTitle: "ISO Testing Guide"
+title: "Testing Guide"
+linkTitle: "Testing Guide"
 url: "/get-involved/development/testing/"
 weight: 50
-summary: "How to test daily images and report results."
+summary: "How to test daily images and new packages."
 wiki: "Ubuntu_Studio/dev/testing"
 wiki_edited: "2026-12-28"
 ---
