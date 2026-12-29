@@ -38,7 +38,7 @@ You do not need to run Ubuntu Studio to try them out. Both tools are built for s
 
 ## How to install and roll back
 
-Both apps are in the `ubuntustudio-installer` package. Because this is a testing PPA, please test on a non-production machine or VM if possible.
+Both apps are in the `ubuntustudio-installer` package. These are unofficial builds from our PPA before the official 27.04 upload.
 
 ```bash
 sudo add-apt-repository ppa:ubuntustudio-dev/ubuntustudio-installer

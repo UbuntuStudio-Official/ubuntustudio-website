@@ -1,5 +1,5 @@
 ---
-title: "Get Newer Apps on 26.04 LTS"
+title: "Newer Apps via Ubuntu Backports"
 topic: "Install and update"
 weight: 25
 summary: "Install a newer version of an app from Ubuntu Backports, and go back if something does not work."
@@ -12,7 +12,7 @@ Ubuntu Studio 26.04 LTS gets security and bug fixes, but its apps mostly stay on
 | Way | What you get | Good for |
 |---|---|---|
 | [Ubuntu Backports](#update-an-app-from-ubuntu-backports) **(recommended)** | A newer version from Ubuntu itself | Most people |
-| [Ubuntu Studio Testing PPA](/help/test-new-versions/) | Early test builds before they reach Backports | Testers on a non-production machine |
+| [Ubuntu Studio Testing PPA](/help/test-new-versions/) | Unofficial PPA builds before they reach Backports | People who want the newest builds early |
 | [Snap, Flatpak, or AppImage](#other-ways) | An app that runs separately from your system | Apps that are not in Backports |
 | [Newer Ubuntu Studio](#other-ways) | A newer system with newer apps | People who can upgrade every few months |
 
@@ -91,7 +91,7 @@ The Ubuntu Security Team does not update apps from Backports. Fixes come from th
 - **Snap or Flatpak:** search for the app on [Snapcraft](https://snapcraft.io/) or [Flathub](https://flathub.org/). You can have it together with the version from Ubuntu Studio. It may not see your plugins or external drives.
 - **AppImage:** one file that you download from the official website of the app and run. You update it yourself.
 - **Newer Ubuntu Studio:** all apps are newer, but you need to upgrade the whole system again every few months. Take it from the [Download](/download/) page. Our [FAQ](/help/faq/) helps you choose.
-- **Latest Versions from Our Testing PPA:** early test builds for 26.04 LTS before they reach Backports. Do not use test versions on a computer you need for work. See [Latest Versions from Our Testing PPA](/help/test-new-versions/).
+- **Latest Versions from Our Testing PPA:** unofficial builds for 26.04 LTS prepared by the Ubuntu Studio team before they reach official Backports. See [Latest Versions from Our Testing PPA](/help/test-new-versions/).
 
 We do not recommend PPAs from people you do not know. Ubuntu does not check them, and they can replace important parts of your system.
 
