@@ -50,29 +50,17 @@ You can test on real hardware or in a VM (QEMU/KVM with UEFI or VirtualBox, mini
 
 ## Testing New Packages
 
-We test new versions of creative apps in our own PPAs before they go to Ubuntu Backports or into a new release. Audio interfaces, MIDI controllers, cameras, and drawing tablets often behave differently than in a virtual machine, so tests on real hardware help us a lot.
+We test new versions of creative apps in our testing PPA before they go to Ubuntu Backports or into a new release. Audio interfaces, MIDI controllers, cameras, and drawing tablets often behave differently than in a virtual machine, so tests on real hardware help us a lot.
 
-**Important:** These PPAs are only for testing. Do not use them on a computer you need for work, and make a copy of your projects first. A new version can convert a project so that the old one cannot open it. If you only want a newer app, see [Get Newer Apps on 26.04 LTS](https://ubuntustudio.org/help/backports/).
+**Important:** This PPA is only for testing. Do not use it on a computer you need for work, and make a copy of your projects first. A new version can convert a project so that the old one cannot open it. If you only want a newer app, see [Get Newer Apps on 26.04 LTS](https://ubuntustudio.org/help/backports/).
 
-### Our Testing PPAs
+### Our Testing PPA
 
 - **`ppa:ubuntustudio-ppa/backports-staging`** - newer creative apps for **Ubuntu Studio 26.04 LTS** (`resolute`), before we send them to Ubuntu Backports. [See what is there now.](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging)
-- **`ppa:ubuntustudio-dev/ubuntustudio-installer`** - test builds of Ubuntu Studio Installer and Ubuntu Studio Audio Configuration. Both are in one package, `ubuntustudio-installer`. [See which releases it supports.](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/ubuntustudio-installer)
 
 ### Test an App
 
 Our website has a step-by-step guide with screenshots: [Test New Versions from Our PPA](https://www.ubuntustudio.org/help/test-new-versions/). It shows how to update one app or all your apps from the PPA, and how to go back.
-
-### Test the Installer and Audio Configuration
-
-    sudo add-apt-repository ppa:ubuntustudio-dev/ubuntustudio-installer
-    sudo apt update
-    sudo apt install ubuntustudio-installer
-
-Please try these things and tell us what happened:
-
-- Installer: add one app, add a full suite, remove an app you do not need.
-- Audio Configuration: change the buffer size, open all three tabs, press Apply and then cancel the password window.
 
 ### What to Test in an App
 
