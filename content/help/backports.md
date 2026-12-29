@@ -89,7 +89,7 @@ apt list --installed | grep bpo
 
 ## Security updates
 
-The Ubuntu Security Team does not update apps from Backports. Fixes come from the people who made the package, so they can take longer. This is why we recommend updating only the apps you need. You can read more on the [Ubuntu help page about Backports](https://help.ubuntu.com/community/UbuntuBackports).
+The Ubuntu Security Team does not update apps from Backports. Fixes come from the people who made the package, so they can take longer. This is why we recommend updating only the apps you need. You can read more on the [Ubuntu help page about Backports](https://ubuntu.com/project/docs/how-ubuntu-is-made/processes/backports/).
 
 ## Other ways
 
