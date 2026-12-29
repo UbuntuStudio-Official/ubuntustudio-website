@@ -68,7 +68,7 @@ Then write to us in [Matrix](https://matrix.to/#/#ubuntustudio:ubuntu.com) or on
 
 ## Ask for an app
 
-Do you need a newer version of an app that is not in the PPA? Write to us in the same places. Tell us which app and version you need, and what you need it for. We cannot build everything, but it helps us choose what to do next.
+Do you need a newer version of an app that is not in the PPA? Post a request in our [26.04 LTS Backports Megathread](https://discourse.ubuntu.com/t/26-04-lts-backports-megathread/93724) on Ubuntu Discourse, or write to us in [Matrix](https://matrix.to/#/#ubuntustudio:ubuntu.com). Tell us which app and version you need, and what you need it for. We cannot build everything, but it helps us choose what to do next.
 
 ## Go back to the original version
 

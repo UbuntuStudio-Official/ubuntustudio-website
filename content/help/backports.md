@@ -45,7 +45,7 @@ apt list --upgradable -t resolute-backports
 
 Nothing changes yet, you only see the list. Look for lines with `resolute-backports`. "Resolute" is the code name of Ubuntu 26.04. Other lines are your usual system updates.
 
-If your app is not in the list, Backports does not have a newer version of it yet. See [what we recommend](#what-we-recommend).
+If your app is not in the list, Backports does not have a newer version of it yet. You can request it in our [26.04 LTS Backports Megathread](https://discourse.ubuntu.com/t/26-04-lts-backports-megathread/93724) on Ubuntu Discourse, or see [what we recommend](#what-we-recommend).
 
 If you see `(END)` at the bottom, press **Q** to close the list. If the lines are cut, make the window wider and run the command again.
 
