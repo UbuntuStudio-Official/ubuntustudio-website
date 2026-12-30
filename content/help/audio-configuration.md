@@ -76,64 +76,10 @@ On Ubuntu Studio 26.04 LTS, the same features are shown as a menu list instead o
 
 ### Version 3.0 for testing
 
-Ubuntu Studio Audio Configuration 3.0 has a new window and fixes several errors of the old version. It is planned for Ubuntu Studio 27.04. You can already try it on 24.04 LTS, 26.04 LTS and the development version of 27.04. We took the pictures on Ubuntu Studio 26.04 LTS.
+There is also a new version 3.0 with a new window and more options. It is a test version for now.
 
-{{< note >}}
-This is a test version from our PPA, not an official Ubuntu package. It comes together with **Ubuntu Studio Installer 3.0**, because both apps are in one package.
-{{< /note >}}
-
-#### Install it
-
-1. Open **Konsole** and add our PPA. Press **Enter** when it asks:
-
-   ```bash
-   sudo add-apt-repository ppa:ubuntustudio-dev/ubuntustudio-installer
-   ```
-
-   {{< image src="audio3_ppa_add.png" alt="Terminal with the question Press Enter to continue" width=640 >}}
-
-2. Install the new version:
-
-   ```bash
-   sudo apt install ubuntustudio-installer
-   ```
-
-   {{< image src="audio3_ppa_install.png" alt="Terminal after the installation of ubuntustudio-installer 3.0.0" width=640 >}}
-
-3. Open **Ubuntu Studio Audio Configuration** from the application menu.
-
-#### What you can set
-
-After each change, click **Apply** at the bottom. **Reset to recommended** brings back our settings for the open page.
-
-**Sound** shows the buffer size, the sample rate and the delay. On the standard Ubuntu Studio desktop, you change them in the **`pw`** widget. There are two more options:
-
-- **Keep audio devices awake**: try it if your audio interface clicks or starts late after a few seconds of silence.
-- **Switch sample rate automatically**: the sample rate follows your music, from 44.1 to 192 kHz.
-
-{{< image src="audio3_sound.png" alt="Sound page of Ubuntu Studio Audio Configuration 3.0" width=640 >}}
-
-**Connections** has the settings for JACK apps and the dummy device. Leave **Use PipeWire for JACK apps** on. Ardour, REAPER and other music apps need it.
-
-{{< image src="audio3_connections.png" alt="Connections page of Ubuntu Studio Audio Configuration 3.0" width=640 >}}
-
-**Kernel** has the options that help with low latency. The first three are on, and this is right for most people. You need to restart the computer after a change.
-
-{{< image src="audio3_kernel.png" alt="Kernel page of Ubuntu Studio Audio Configuration 3.0" width=640 >}}
-
-#### Go back to the old version
-
-1. If you turned on options on the **Sound** page, click **Reset to recommended** and **Apply** there. The old version cannot turn them off.
-2. Run these commands in **Konsole**. Press **Y** when it asks:
-
-   ```bash
-   sudo apt install ppa-purge
-   sudo ppa-purge ppa:ubuntustudio-dev/ubuntustudio-installer
-   ```
-
-   {{< image src="audio3_ppa_purge.png" alt="Terminal with ubuntustudio-installer in the list of packages that will be downgraded" width=640 >}}
-
-This brings back the version from Ubuntu and turns the PPA off. Does it work for you, or did you find an error? Tell us in the [testing topic on Ubuntu Discourse](https://discourse.ubuntu.com/t/call-for-testing-redesigned-ubuntu-studio-installer-and-audio-configuration-3-0/93714).
+- [Install the 3.0 Test Version](/help/install-version-3/)
+- [Audio Configuration 3.0](/help/audio-configuration-3/): what every option does
 
 ## Notes on Kernel Boot Parameters and Legacy Releases
 

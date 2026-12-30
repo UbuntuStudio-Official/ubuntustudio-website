@@ -13,6 +13,10 @@ summary: "Add Ubuntu Studio apps to Ubuntu or another flavor you already use."
 
 Note that this does not *convert* your installation into Ubuntu Studio, but simply adds its benefits onto your existing installation. For regular support you should still seek help from the help channels of the flavor you installed.
 
+{{< note >}}
+There is also a new version 3.0 with a search field, test versions of apps and a better way to remove apps. It is a test version for now. See [Install the 3.0 Test Version](/help/install-version-3/).
+{{< /note >}}
+
 ## Installing
 
 First, make sure you are running [Ubuntu or an official Ubuntu flavor](https://ubuntu.com/download/flavours). You can install **Ubuntu Studio Installer** from your graphical app store (**Discover** or **App Center**), or from a terminal:
