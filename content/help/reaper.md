@@ -66,7 +66,7 @@ Open the application menu, type `reaper` and click **REAPER**.
 
 {{< image src="reaper_menu.png" alt="Ubuntu Studio application menu with REAPER in the search results" width=320 >}}
 
-If you do not have a license yet, REAPER shows this window at the start. Wait a few seconds and click **Still Evaluating**. If you have a license, click **Import license key…** and choose your file.
+Without a license, REAPER shows this window at the start. During your 60 days, wait a few seconds and click **Still Evaluating**. If you want to keep REAPER after that, buy a license, click **Import license key…** and choose your file.
 
 {{< image src="reaper_first_run.png" alt="REAPER window about the license with the Still Evaluating button" width=500 >}}
 
