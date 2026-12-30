@@ -175,7 +175,11 @@ These steps are the same for both bridges. Our example is the Windows version of
 
    {{< image src="windows_plugins_carla_vst3_gui.png" alt="The Windows version of Dragonfly Hall Reverb open in Carla" width=640 >}}
 
-### REAPER and Bitwig Studio
+### REAPER
+
+Start REAPER again. It finds the new plugins by itself. Click **FX** on your track, choose the line that starts with **VST3** and click **Add**. See our [REAPER](/help/reaper/#windows-plugins) page for pictures.
+
+### Bitwig Studio
 
 Scan for plugins again in the settings. Your plugins are in the hidden folders `.vst`, `.vst3` and `.clap` in your home folder.
 
