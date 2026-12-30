@@ -9,7 +9,7 @@ wiki: "Ubuntu_Studio/dev/testing"
 wiki_edited: "2026-12-29"
 ---
 
-This page explains how to test Ubuntu Studio development ISOs (daily builds, monthly snapshots, Beta, and Release Candidate), and how to test new packages before everyone gets them.
+This page explains how to test Ubuntu Studio development ISOs (daily builds, monthly snapshots, Beta, and Release Candidate).
 
 ## Before You Start
 
@@ -46,38 +46,6 @@ You can test on real hardware or in a VM (QEMU/KVM with UEFI or VirtualBox, mini
 - If you are not sure which package owns the bug, ask in [\#ubuntustudio:ubuntu.com](https://matrix.to/#/#ubuntustudio:ubuntu.com) on Matrix or on [Ubuntu Discourse](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188).
 - Note: First-time testers are welcome to drop a quick summary of their run in `#ubuntustudio:ubuntu.com` or on [Ubuntu Discourse](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188).
 
-  
+## Testing New App Versions
 
-## Testing New Packages
-
-We test new versions of creative apps in our testing PPA before they go to Ubuntu Backports or into a new release. Audio interfaces, MIDI controllers, cameras, and drawing tablets often behave differently than in a virtual machine, so tests on real hardware help us a lot.
-
-**Important:** This PPA is only for testing. Do not use it on a computer you need for work, and make a copy of your projects first. A new version can convert a project so that the old one cannot open it. If you only want a newer app, see [Get Newer Apps on 26.04 LTS](https://ubuntustudio.org/help/backports/).
-
-### Our Testing PPA
-
-- **`ppa:ubuntustudio-ppa/backports-staging`** - newer creative apps for **Ubuntu Studio 26.04 LTS** (`resolute`), before we send them to Ubuntu Backports. [See what is there now.](https://launchpad.net/~ubuntustudio-ppa/+archive/ubuntu/backports-staging)
-
-### Test an App
-
-Our website has a step-by-step guide with screenshots: [Test New Versions from Our PPA](https://www.ubuntustudio.org/help/test-new-versions/). It shows how to update one app or all your apps from the PPA, and how to go back.
-
-### What to Test in an App
-
-- Open a **copy** of a real project, save it, close the app, and open it again.
-- Use the hardware you have: audio interface, MIDI, camera, tablet, external drive.
-- Check your plugins, and import and export of the formats you use.
-- If something is slower or missing, compare it with the version you had before.
-
-### Tell Us What You Found
-
-Write in [\#ubuntustudio:ubuntu.com](https://matrix.to/#/#ubuntustudio:ubuntu.com) on Matrix or on [Ubuntu Discourse](https://discourse.ubuntu.com/c/flavors/ubuntustudio/188). "It works" is also useful. Do not use `ubuntu-bug` for PPA packages; share feedback on Matrix or Discourse instead.
-
-You can copy this:
-
-    Ubuntu Studio version:
-    Package and version (from apt-cache policy):
-    Hardware:
-    What I tested:
-    Works / does not work:
-    Error text from the terminal, if any:
+If you want to test newer versions of creative apps on Ubuntu Studio 26.04 LTS before they reach Ubuntu Backports, see [Test New Versions from Our PPA](https://www.ubuntustudio.org/help/test-new-versions/) on our website.
