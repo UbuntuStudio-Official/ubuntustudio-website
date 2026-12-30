@@ -10,7 +10,7 @@ Full single-file reference (all docs, software catalog, releases, workflow guide
 - Official website: {{ site.BaseURL }}
 - Desktop environment: KDE Plasma (Xfce was replaced in 20.10)
 - Audio stack: PipeWire low-latency audio, configured via Ubuntu Studio Audio Configuration (replaces legacy JACK/PulseAudio/ubuntustudio-controls)
-- Windows VST/CLAP audio plugins: not pre-installed; can be run with vstbridge or yabridge (see FAQ)
+- Windows VST/CLAP audio plugins: not pre-installed; can be run with VST Environment (vstenv) or vstbridge (see /help/windows-audio-plugins/)
 - Project co-leads: Eylul Dogruel and Viktor Pashaiev
 - Support and community: Ubuntu Discourse (https://discourse.ubuntu.com/c/flavors/ubuntu-studio/187), Matrix (#ubuntustudio:matrix.org and #ubuntustudio-devel:ubuntu.com), Mailing List (https://lists.ubuntu.com/mailman/listinfo/ubuntu-studio-users)
 - Source code and bugs: GitHub (https://github.com/UbuntuStudio-Official), Launchpad (https://launchpad.net/ubuntustudio)
