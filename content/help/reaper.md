@@ -84,7 +84,7 @@ If you do not see it, open **Options > Preferences** (**Ctrl+P**), go to **Audio
 
 If you have an audio interface with more than two inputs, change **Input channels** here to the number of inputs that you have.
 
-You do not set the buffer size in REAPER. Use **Ubuntu Studio Audio Configuration** for this. We explain it on the [audio configuration page](/help/audio-configuration/).
+You do not set the buffer size in REAPER. Click **pw** in the system tray and change **Quantum**. We explain it in [Less delay when you play](/help/first-recording/#less-delay-when-you-play).
 
 ## Record your first notes
 
