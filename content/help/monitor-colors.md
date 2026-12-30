@@ -2,12 +2,12 @@
 title: "Monitor Colors and ICC Profiles"
 topic: "Graphics"
 weight: 20
-summary: "Give your monitor a color profile, set up Krita, GIMP and darktable to match, and measure your monitor with DisplayCAL."
+summary: "Give your monitor a color profile and set up Krita, GIMP and darktable to match."
 ---
 
 Your photo looks fine on your screen, but on another one it is too red or too dark? Every monitor shows colors a bit differently. A **color profile** (a file that ends in `.icc` or `.icm`) tells the system how your monitor does it, so the system can correct the colors.
 
-This page shows how to set a profile, what to choose in **Krita**, **GIMP** and **darktable**, and how to measure your own monitor. It is for **Ubuntu Studio 26.04 LTS**.
+This page shows how to set a profile and what to choose in **Krita**, **GIMP** and **darktable**. It is for **Ubuntu Studio 26.04 LTS**.
 
 {{< note >}}
 **The most important rule:** set the profile of your monitor in System Settings and nowhere else. If you also choose it in Krita or GIMP, the colors are corrected twice and look wrong.
@@ -17,7 +17,7 @@ This page shows how to set a profile, what to choose in **Krita**, **GIMP** and 
 
 - **You draw or edit photos for the web, and your colors look fine.** You can leave everything as it is.
 - **You print, work for clients, or your screen looks too colorful.** A profile helps.
-- **You need colors you can really trust.** Then measure your monitor with a colorimeter, a small device that you put on the screen. [How to do it](#measure-your-own-monitor).
+- **You need colors you can really trust.** Then you need a profile that was measured on your own monitor.
 
 ## Get a profile
 
@@ -25,7 +25,7 @@ There are three ways, from the simplest to the best:
 
 1. **Built-in** - the monitor tells the system about its colors. You do not need a file. Not every monitor supports it, and the values are not always exact.
 2. **From the manufacturer** - look for your model on the website, on the page with drivers. Sometimes the `.icc` or `.icm` file is inside a driver for Windows, in a `.zip` file. This profile is made for the model, not for the monitor on your desk.
-3. **Measured** - you make a profile of your own monitor with a colorimeter. This is the best one.
+3. **Measured** - a profile of your own monitor, made with a colorimeter, a small device that you put on the screen. This is the best one. Monitors change with time, so measure again every few months if color is important for your work.
 
 Do not use a profile from somebody else with the same monitor. Two monitors of the same model can look different.
 
@@ -92,63 +92,6 @@ Do not choose the profile of your monitor here, even if an older guide says so. 
 {{< note >}}
 This is for darktable 5.4, the version in Ubuntu Studio 26.04. From version 5.8, darktable works together with the system. If you have a newer version, leave **system display profile**.
 {{< /note >}}
-
-## Measure your own monitor
-
-For this you need a colorimeter, for example from Calibrite, X-Rite or Datacolor. We did not have one for this page, so we show the settings, but we could not test the measurement itself.
-
-### Install DisplayCAL from Flathub
-
-DisplayCAL is already in the menu of Ubuntu Studio 26.04, but this version does not start. It does not work with the Python version in 26.04. Use the version from Flathub:
-
-```bash
-sudo apt install flatpak
-sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-sudo flatpak install flathub net.displaycal.DisplayCAL
-```
-
-It needs about 1.6 GB of disk space, because it brings everything it needs, and the download can take a few minutes. Then start it with this command:
-
-```bash
-flatpak run net.displaycal.DisplayCAL
-```
-
-After you log out and in again, you also find it in the application menu. If you see DisplayCAL there twice, one of them is the old version that does not start.
-
-### Before you measure
-
-1. Turn the monitor on at least 30 minutes before.
-2. In **Display Configuration**, set **Color profile** to **None**. This is important. If there is a profile, the new one will be wrong.
-3. Turn off **Night Light** and **HDR**.
-4. Set **Scale** to **100%** if you can. With other values the color patches can be in the wrong place.
-5. Set the brightness of the monitor to a level that is good for your room, and do not change it later.
-
-### Set up DisplayCAL
-
-1. Connect the colorimeter and open DisplayCAL. It should show up under **Instrument**. If it does not, click the round arrow next to the monitor.
-
-   {{< image src="color_displaycal.png" alt="DisplayCAL with the monitor and the instrument" width=640 >}}
-
-2. Open the **Calibration** tab.
-3. Turn off **Interactive display adjustment** and set **Tone curve** to **As measured**.
-4. The button at the bottom now says **Profile only**. This is what you want. The system makes the correction itself, so DisplayCAL only needs to measure.
-
-   {{< image src="color_displaycal_calibration.png" alt="Calibration tab with Tone curve As measured and the button Profile only" width=640 >}}
-
-5. Click **Profile only**. If DisplayCAL asks about calibration corrections, turn off the option to embed them in the profile.
-6. Put the colorimeter on the screen where DisplayCAL shows the window, and start. It takes from a few minutes to more than half an hour. Do not move other windows over the test window during this time.
-
-### Use the new profile
-
-When the measurement is done, do not install the profile in DisplayCAL. Copy it to your documents:
-
-```bash
-cp ~/.var/app/net.displaycal.DisplayCAL/data/DisplayCAL/storage/*/*.icc ~/Documents/
-```
-
-Then set it in System Settings, as shown in [Set the profile](#set-the-profile).
-
-Monitors change with time. If color is important for your work, measure again every few months.
 
 ## Save pictures with the right colors
 
