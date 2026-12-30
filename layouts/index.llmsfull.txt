@@ -11,7 +11,7 @@ Website: {{ site.BaseURL }}
 - Official Ubuntu flavor, maintained by community volunteers (not affiliated with Canonical Ltd.)
 - Desktop environment: KDE Plasma (Xfce was replaced in 20.10)
 - Audio stack: PipeWire low-latency audio configured with Ubuntu Studio Audio Configuration (replaces legacy JACK/PulseAudio/ubuntustudio-controls)
-- Windows audio plugins (VST/CLAP): not pre-installed; run via vstbridge or yabridge (details in FAQ below)
+- Windows audio plugins (VST/CLAP): not pre-installed; run via VST Environment (vstenv) or vstbridge (see /help/windows-audio-plugins/)
 - Project co-leads: Eylul Dogruel and Viktor Pashaiev
 - Support forum: https://discourse.ubuntu.com/c/flavors/ubuntu-studio/187
 - Matrix chat: #ubuntustudio:matrix.org (users), #ubuntustudio-devel:ubuntu.com (development)
