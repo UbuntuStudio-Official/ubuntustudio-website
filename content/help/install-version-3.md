@@ -22,11 +22,11 @@ This is a test version from our PPA, not an official Ubuntu package. A PPA is an
 - You do not need Ubuntu Studio. The package also works on Ubuntu, Kubuntu and the other official flavors.
 - You do not have to remove the old version. The new one replaces it.
 
-We took the pictures on Ubuntu Studio 26.04 LTS.
+We took the pictures on Ubuntu Studio 26.04 LTS and Ubuntu 26.04 LTS.
 
 ## Install it
 
-1. Open a terminal. In Ubuntu Studio, it is **Konsole**. Add our PPA:
+1. Open a terminal. In Ubuntu Studio and Kubuntu, it is **Konsole**. In Ubuntu, it is **Terminal**. Add our PPA:
 
    ```bash
    sudo add-apt-repository ppa:ubuntustudio-dev/ubuntustudio-installer
@@ -42,11 +42,19 @@ We took the pictures on Ubuntu Studio 26.04 LTS.
    sudo apt install ubuntustudio-installer
    ```
 
+   On Ubuntu, it also installs some packages that the apps need. Press **Enter** when you see **Continue?**
+
+   {{< image src="audio3_ubuntu_install.png" alt="Terminal in Ubuntu with the question Continue" width=640 >}}
+
+   On Ubuntu Studio, the list is shorter:
+
    {{< image src="audio3_ppa_install.png" alt="Terminal after the installation of ubuntustudio-installer 3.0.0" width=640 >}}
 
 3. Open **Ubuntu Studio Installer** or **Ubuntu Studio Audio Configuration** from the application menu. If you see a list of sections on the left, you have the new version.
 
    {{< image src="installer3_main.png" alt="Ubuntu Studio Installer 3.0 with the list of sections on the left" width=640 >}}
+
+On Ubuntu, Kubuntu and other flavors, do the [first setup](/help/audio-configuration-3/#first-setup-on-ubuntu) in Audio Configuration next.
 
 New test versions come with your normal system updates while the PPA is on.
 
