@@ -11,7 +11,7 @@ Churches, synagogues, mosques, temples, and every other community of faith depen
 
 ## Lyrics, scripture, and presentations
 
-- **FreeShow** – a free, open-source presentation program designed for showing text on a big screen, from small congregations to large venues. It supports song lyrics, scripture, media, timers, a separate stage display for the platform, and remote control. It is installed by default on Ubuntu Studio.
+- **FreeShow** – a free, open-source presentation program designed for showing text on a big screen, from small congregations to large venues. It supports song lyrics, scripture, media, timers, a separate stage display for the platform, and remote control. It is installed by default on Ubuntu Studio 26.04 LTS and 26.10.
 - **OpenLP** – a church lyrics projection application with a song database, Bible texts, service planning, and presentations.
 - **LibreOffice Impress** – a conventional slide presentation tool for announcements and sermons.
 - **Inkscape, GIMP, and Krita** – create motion backgrounds, slides, banners, and graphics.
@@ -53,7 +53,7 @@ Churches, synagogues, mosques, temples, and every other community of faith depen
 - **LibreOffice Writer** and **Calc** – letters, order of service, schedules, rosters, and budgets.
 - **Calibre** – prepare and convert e-book editions of devotionals and study guides.
 - **Thunderbird** – email for the office and for communicating with your congregation.
-- Scribus, Calibre, and a large font collection are part of the Publishing workflow. See [Publishers](/ubuntu-studio-for-publishers/).
+- Scribus and Calibre are part of the Publishing workflow, which you add with **Ubuntu Studio Installer**. See [Publishers](/ubuntu-studio-for-publishers/).
 
 {{< image src="houses-of-worship-2-3b20a1fef3.jpg" alt="Stage setup featuring a large illuminated cross, colorful background lighting, and a drum kit." width=1024 align="center" caption=`*Photo: Ruthanne Reid, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mars_Hill_Church,_Ballard_location,_worship_band_stage.jpg)*` >}}
 
@@ -68,7 +68,7 @@ Churches, synagogues, mosques, temples, and every other community of faith depen
 
 1.  [Download Ubuntu Studio](/download/), or add the Ubuntu Studio workflows to an existing Ubuntu system with the **Ubuntu Studio Installer**.
 2.  Open FreeShow or OpenLP and build your first service.
-3.  Set up OBS Studio for streaming, and Ubuntu Studio Audio Configuration for your sound interface.
+3.  Set up OBS Studio for streaming, and choose your sound interface from the speaker icon in the system tray.
 
 *See also: [Musicians](/ubuntu-studio-for-musicians/) · [Audio Engineers](/ubuntu-studio-for-audio-engineers/) · [Video Production](/ubuntu-studio-for-video-production/) · [Publishers](/ubuntu-studio-for-publishers/)*
 

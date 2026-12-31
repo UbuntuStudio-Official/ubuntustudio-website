@@ -25,7 +25,7 @@ Illustrators, concept artists, designers, animators, comic creators, and 3D arti
 
 ## Animate
 
-- **Synfig Studio** – 2D vector animation with a timeline, tweening, and bones, for cartoons and motion graphics.
+- **Synfig Studio** – 2D vector animation with a timeline, tweening, and bones, for cartoons and motion graphics. It comes with Ubuntu Studio 26.10, but is not available in 26.04 LTS.
 - **Pencil2D** – simple, fast hand-drawn 2D animation, great for frame-by-frame work.
 - **Krita** – also supports frame-by-frame animation inside your painting workflow.
 - **Kdenlive** – assemble your animation, music, and sound into a finished video.
@@ -53,9 +53,9 @@ Illustrators, concept artists, designers, animators, comic creators, and 3D arti
 
 ## Get started
 
-1.  1\. [Download Ubuntu Studio](/download/), or add the graphics workflow to an existing Ubuntu system using the **Ubuntu Studio Installer**.
-2.  2\. Plug in your tablet and open Krita, then create a new canvas.
-3.  3\. Explore Inkscape, Blender, and Synfig Studio when you’re ready to branch out.
+1.  [Download Ubuntu Studio](/download/), or add the graphics workflow to an existing Ubuntu system using the **Ubuntu Studio Installer**.
+2.  Plug in your tablet and open Krita, then create a new canvas.
+3.  Explore Inkscape, Blender, and Pencil2D when you’re ready to branch out.
 
 *See also: [Photographers](/ubuntu-studio-for-photographers/) · [Publishers](/ubuntu-studio-for-publishers/) · [Video Production](/ubuntu-studio-for-video-production/)*
 

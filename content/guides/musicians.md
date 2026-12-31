@@ -16,7 +16,7 @@ Whether you play guitar in the garage, compose for a string quartet, produce ele
 - **LMMS** – a pattern-based music production studio, popular for electronic music and beat making.
 - **Audacity** – quick, simple audio recording and editing for demos, podcasts, and cleanup.
 - **Hydrogen** – an advanced drum machine and pattern sequencer, with extra drum kits and effects included.
-- **Sonic Pi, SuperCollider, Csound, Pure Data, and BespokeSynth** – live-coding and modular environments for experimental and generative music.
+- **Csound, Pure Data, and BespokeSynth** – modular environments for experimental and generative music. Ubuntu Studio 26.10 also comes with **Sonic Pi** and **SuperCollider** for live coding.
 
 ## Notation and learning
 
@@ -43,9 +43,9 @@ A large collection of software instruments is ready to play, using the LV2 plugi
 
 ## Play live and perform
 
-- **SooperLooper and Freewheeling** – live looping instruments for building up a performance layer by layer.
+- **Freewheeling** – a live looping instrument for building up a performance layer by layer.
 - **Mixxx** – DJ software for mixing, beatmatching, and playing live sets.
-- **IDJC** – a streaming DJ console for broadcasting to Icecast or SHOUTcast servers, and **DiscoDOS** for tracking and analyzing your sets.
+- **IDJC** – a streaming DJ console for broadcasting to Icecast or SHOUTcast servers. Ubuntu Studio 26.04 LTS also comes with **DiscoDOS** for tracking and analyzing your sets.
 - **JackTrip** – play together with other musicians over the Internet with very low latency.
 - **Ableton Link utilities** – keep tempo in sync between multiple applications and devices.
 - **Carla** – host all your plugins and instruments in one rack, and save it as a stage setup.
@@ -54,7 +54,7 @@ A large collection of software instruments is ready to play, using the LV2 plugi
 
 Ubuntu Studio is built so that audio and MIDI devices simply work together:
 
-- **Ubuntu Studio Audio Configuration** and **PipeWire** with JACK support handle low-latency audio, including USB interfaces, Focusrite Scarlett and Clarett devices (through Scarlett GUI), and FireWire interfaces (through FFADO).
+- **Ubuntu Studio Audio Configuration** and **PipeWire** with JACK support handle low-latency audio, including USB interfaces, Focusrite Scarlett and Clarett devices (through Scarlett GUI, which you [install yourself](/help/first-recording/) on 26.04 LTS), and FireWire interfaces (through FFADO).
 - **Patchance**, **Helvum**, and **QjackCtl** let you patch any audio or MIDI source to any destination, like a virtual patch bay.
 - **Ray Session** saves your entire setup, including all the applications and their connections, so you can come back to a project exactly where you left it.
 - **QMidiNet** sends MIDI between computers over the network, and **A2jmidid** bridges ALSA and JACK MIDI devices.
@@ -64,7 +64,7 @@ Ubuntu Studio is built so that audio and MIDI devices simply work together:
 ## Get started
 
 1.  [Download Ubuntu Studio](/download/) and install it or add the Ubuntu Studio audio workflow to an existing Ubuntu system using the **Ubuntu Studio Installer**.
-2.  Open **Ubuntu Studio Audio Configuration** and pick your audio interface.
+2.  Click the speaker icon in the system tray and choose your audio interface. Then set the buffer size in the **pw** widget next to it.
 3.  Launch Ardour or Qtractor, create a new session, and start playing.
 
 Ubuntu Studio is free software, built by volunteers, and always free of charge.

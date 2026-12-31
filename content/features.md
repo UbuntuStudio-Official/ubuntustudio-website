@@ -17,7 +17,7 @@ summary: "See the apps that come with Ubuntu Studio for audio, video, graphics, 
 Whatever you create - music, video, art, photos, or books - Ubuntu Studio gives you a ready-to-use toolkit on **KDE Plasma**.
 
 {{< callout >}}
-**Install only what you need:** during setup you can pick a single creative suite, combine two, or install all five if you work across multiple disciplines. You can always add or remove suites later with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
+**Install only what you need:** the full installation comes with the audio, graphics, video, and photography suites. If you want less, choose the minimized installation and add only the suites you use. You add or remove suites at any time with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/). The publishing suite is always added this way.
 {{< /callout >}}
 {{< /intro >}}
 
@@ -30,7 +30,7 @@ Preconfigured with PipeWire low-latency routing and JACK compatibility for recor
 {{< apps "audio" >}}
 
 {{< callout >}}
-**PipeWire, JACK & Audio Configuration:** [PipeWire](https://pipewire.org/) handles desktop sound and pro audio together, with a built-in JACK interface. Use **Ubuntu Studio Audio Configuration** to tune buffer size, sample rate, or low-latency kernel boot parameters. [Read the Audio Setup Guide ›](/help/audio-configuration/)
+**PipeWire, JACK & Audio Configuration:** [PipeWire](https://pipewire.org/) handles desktop sound and pro audio together, with a built-in JACK interface. Set the buffer size and sample rate in the **pw** widget in the system tray, and open **Ubuntu Studio Audio Configuration** for JACK and low-latency kernel options. [Read the Audio Setup Guide ›](/help/audio-configuration/)
 {{< /callout >}}
 
 {{< /tab >}}
@@ -61,7 +61,7 @@ RAW image development, tethered camera shooting, monitor calibration, and photo 
 
 {{< tab id="publishing" title="Publishing" >}}
 
-Print layout, manuscripts, font design, PDF tools, OCR scanning, and e-book production.
+Print layout, manuscripts, font design, PDF tools, OCR scanning, and e-book production. LibreOffice comes with Ubuntu Studio. You add Scribus, Calibre, and the other publishing apps with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
 
 {{< apps "publishing" >}}
 

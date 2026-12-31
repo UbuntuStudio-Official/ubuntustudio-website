@@ -14,7 +14,7 @@ A recording studio, whether it’s a commercial facility, a school, a rehearsal-
 - **Ardour** is the center of the studio: unlimited audio and MIDI tracks, comping, punch in/out, flexible monitoring, automation, and mixing on a single timeline.
 - **Qtractor** is a quick, lightweight alternative for MIDI-heavy tracking.
 - **Audacity** is handy for quick edits, restoration, and file preparation between sessions.
-- **Ubuntu Studio Audio Configuration** sets up your interface, sample rate, and buffer size from a simple menu. USB and class-compliant interfaces work out of the box; Focusrite Scarlett and Clarett (through Scarlett GUI) and FireWire devices (through FFADO) are supported, too.
+- **The speaker icon and the pw widget** in the system tray are where you choose your interface, sample rate, and buffer size. USB and class-compliant interfaces work out of the box; Focusrite Scarlett and Clarett (through Scarlett GUI, which you [install yourself](/help/first-recording/) on 26.04 LTS) and FireWire devices (through FFADO) are supported, too.
 - **Real-time tuning** is built in: a low-latency PipeWire/JACK configuration with real-time priorities, plus **rtirq**, so you can track at small buffer sizes without drop-outs.
 
 ## Monitoring and routing
@@ -56,7 +56,7 @@ Ubuntu Studio’s audio plugin collection gives engineers a complete rack of pro
 ## Get started
 
 1.  [Download Ubuntu Studio](/download/) and install it on your studio computers.
-2.  Use **Ubuntu Studio Audio Configuration** to select your interface.
+2.  Click the speaker icon in the system tray and choose your audio interface. Then set the buffer size in the **pw** widget next to it.
 3.  Open Ardour, create a session from a template, and arm your first track.
 
 *See also: [Audio Engineers](/ubuntu-studio-for-audio-engineers/) · [Musicians](/ubuntu-studio-for-musicians/) · [Video Production](/ubuntu-studio-for-video-production/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*

@@ -29,8 +29,8 @@ Want to look around first? Choose **Try Ubuntu Studio**. Nothing on your compute
 
 1. On **Type of installation**, keep **Interactive installation**.
 2. On **Applications**, choose how much you want:
-   - **Ubuntu Studio Desktop** installs all our creative apps. This is the best choice for most people.
-   - **Ubuntu Studio Desktop (minimized)** installs only the basics. You can add the apps you need later with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
+   - **Ubuntu Studio Desktop** installs our apps for audio, graphics, video and photography. This is the best choice for most people. Publishing apps, such as Scribus and Calibre, are not included. You can add them later with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
+   - **Ubuntu Studio Desktop (minimized)** installs only the basics. You can add the apps you need later in the same way.
 
 {{< image src="install_2604_apps.png" alt="Applications screen with the minimized and the full installation" width=640 >}}
 
