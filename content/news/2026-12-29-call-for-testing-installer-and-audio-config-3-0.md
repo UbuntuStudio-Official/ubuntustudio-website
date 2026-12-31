@@ -16,7 +16,7 @@ Test builds of the redesigned **Ubuntu Studio Installer 3.0** and **Ubuntu Studi
 
 You do not need to run Ubuntu Studio to try them out. Both tools are built for standard Ubuntu GNOME, Kubuntu, and other Ubuntu flavors as well as Ubuntu Studio, so anyone interested can help test before the 27.04 upload.
 
-{{< image src="installer_3_0_plasma_dark.png" alt="Redesigned Ubuntu Studio Installer 3.0 and Audio Configuration 3.0 running on Ubuntu Studio 27.04 KDE Plasma" caption=`Ubuntu Studio Installer 3.0 and Audio Configuration 3.0 on Ubuntu Studio 27.04 KDE Plasma` >}}
+{{< image src="installer3_gnome.png" alt="Ubuntu Studio Installer 3.0 with Ardour and Hydrogen selected to install" caption=`Ubuntu Studio Installer 3.0 on Ubuntu 26.04 LTS` >}}
 
 ## What changed in Ubuntu Studio Installer 3.0
 
@@ -29,13 +29,13 @@ You do not need to run Ubuntu Studio to try them out. Both tools are built for s
 ## What changed in Ubuntu Studio Audio Configuration 3.0
 
 - **Same native sidebar layout**: Sound, Connections, Performance, and About sections, per-section Reset to recommended, a non-blocking readiness banner for the `audio` group and realtime limits, and unsaved-changes confirmation.
-- **Performance page**: real-time priority for the audio interface, access to CPU DMA latency for apps such as Ardour, memory settings for large sample libraries, and the low-latency kernel options. New in the December 31 build, which also runs PipeWire at a higher priority.
+- **Performance page**: real-time priority for the audio interface, access to CPU DMA latency for apps such as Ardour, memory settings for large sample libraries, and the low-latency kernel options. PipeWire can now also run at a higher priority.
 - **Live PipeWire readout**: shows live buffer size and sample rate via `pw-metadata`, with interactive selectors when no desktop panel widget is installed.
 - **Keep audio devices awake**: new Sound tab option using WirePlumber `session.suspend-timeout-seconds = 0` to prevent clicks and wakeup delays on USB audio interfaces and DACs.
 - **Automatic sample rate switching**: new Sound tab option using PipeWire `default.clock.allowed-rates` from 44.1 kHz to 192 kHz so DAWs and audio files run at their native rate.
 - **Backend fixes**: working `jack.self-connect-mode` without restarting PipeWire on Apply, safe Dummy Device module unload by ID, FireWire switched to `libpipewire-module-ffado-driver` with `ifexists nofail` and `libpipewire-0.3-modules-extra`, allowlisted kernel flags with GRUB rollback in `writeparams`, and `XDG_CONFIG_HOME` support.
 
-{{< image src="installer_3_0_gnome.png" alt="Ubuntu Studio Installer 3.0 and Audio Configuration 3.0 running natively with GTK4 and Libadwaita on Ubuntu 26.04 LTS GNOME" caption=`Both tools running natively with GTK4 on standard Ubuntu 26.04 LTS GNOME` >}}
+{{< image src="audio3_performance.png" alt="Performance page in Ubuntu Studio Audio Configuration 3.0" caption=`The Performance page in Audio Configuration 3.0` >}}
 
 ## How to install and roll back
 
