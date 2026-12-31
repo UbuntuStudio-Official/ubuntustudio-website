@@ -17,8 +17,10 @@
 <meta content="{{ if .IsHome }}Ubuntu Studio{{ else }}{{ $title }}{{ end }}" property="og:title"/>
 <meta content="{{ $description }}" property="og:description"/>
 <meta content="{{ .Permalink }}" property="og:url"/>
+{{- if ne .Kind "404" }}
 <link rel="canonical" href="{{ .Permalink }}"/>
-{{- if or site.Params.noindex .Params.archive .Params.noindex }}
+{{- end }}
+{{- if or site.Params.noindex .Params.archive .Params.noindex (eq .Kind "404") }}
 <meta name="robots" content="noindex"/>
 {{- end }}
 {{- with site.GetPage "/news" }}{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="Ubuntu Studio News" href="{{ .Permalink }}"/>{{ end }}{{ end }}

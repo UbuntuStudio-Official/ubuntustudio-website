@@ -4,6 +4,7 @@ url: "/help/"
 nav_active: "Help"
 aliases:
   - /support/
+  - /category/release-notes/
   - /help/content/support/
   - /help/content/support/UbuntuStudio--FindingSoftware/
   - /help/content/support/UbuntuStudio--RealTimeKernel/
