@@ -30,7 +30,7 @@ When you are ready, follow our [installation guide](/help/install/).
 {{< /guide-step >}}
 
 {{< guide-step "Check your audio setup" >}}
-Desktop sound and most USB audio interfaces work out of the box with PipeWire. If you record music or hear clicks/crackling, open **Ubuntu Studio Audio Configuration** from the application menu to adjust latency.
+Desktop sound and most USB audio interfaces work out of the box with PipeWire. If you hear clicks or crackling, click the **pw** widget in the system tray and choose a bigger buffer size. More options are in **Ubuntu Studio Audio Configuration** in the application menu.
 
 [Read the Audio Setup & Troubleshooting Guide →](/help/audio-configuration/)
 {{< /guide-step >}}

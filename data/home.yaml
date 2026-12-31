@@ -4,9 +4,9 @@ hero:
     Creative freedom.
     Studio performance.
   text: >-
-    A complete, free Linux operating system preconfigured for audio, video,
-    graphics, photography, and publishing - ready out of the box. Built on
-    Ubuntu LTS stability.
+    A complete, free Linux operating system for audio, video, graphics,
+    photography, and publishing, with sound already set up for recording.
+    Built on Ubuntu LTS stability.
   button: Download Ubuntu Studio
   button_url: download/
   link: Getting Started
@@ -19,10 +19,11 @@ news:
   title: Latest news
   link: Read all announcements and release updates
 suites:
-  title: Five creative suites, ready out of the box
+  title: Five creative suites for your work
   text: >-
-    Every creative discipline is preconfigured with open-source tools - pick
-    your area to explore the included apps.
+    Audio, graphics, video, and photography apps come with the full
+    installation. You add the publishing suite with Ubuntu Studio Installer.
+    Pick your area to explore the apps.
   items:
     - name: Audio
       subtitle: Record · Mix · Master

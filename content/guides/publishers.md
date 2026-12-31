@@ -9,7 +9,7 @@ summary: "Write, lay out, and publish books, magazines, e-books, and sheet music
 
 Books, magazines, newsletters, zines, e-books, sheet music, and manuscripts: Ubuntu Studio’s publishing workflow gives authors, editors, designers, and small presses everything they need to take a project from the first draft to the finished page, in print or on a screen.
 
-> **Note:** The publishing workflow and its large font collection are not part of the Ubuntu Studio ISO image, to keep the download a manageable size. You can add them at any time using the **Ubuntu Studio Installer** (`ubuntustudio-publishing` and `ubuntustudio-fonts`).
+> **Note:** The publishing workflow is not part of the Ubuntu Studio ISO image, to keep the download a manageable size. You can add it at any time with **Ubuntu Studio Installer** (`ubuntustudio-publishing`). LibreOffice, Inkscape, GIMP, and the font collection are already installed.
 
 ## Write
 
@@ -20,9 +20,8 @@ Books, magazines, newsletters, zines, e-books, sheet music, and manuscripts: Ubu
 ## Lay out pages
 
 - **Scribus** – professional desktop publishing: page layout for books, magazines, posters, brochures, and forms, with precise typography, master pages, color management, CMYK and spot colors, and press-ready PDF export.
-- **Inkscape** – design covers, logos, and illustrations as vectors. **GIMP** – prepare and retouch images for print. Both are included in the publishing workflow.
+- **Inkscape** – design covers, logos, and illustrations as vectors. **GIMP** – prepare and retouch images for print. Both come with Ubuntu Studio.
 - **Open Clip Art** – thousands of public-domain vector illustrations, installed locally.
-- **Agave** – explore and build color schemes for your design.
 
 ## Work with type
 
@@ -55,7 +54,7 @@ Books, magazines, newsletters, zines, e-books, sheet music, and manuscripts: Ubu
 ## Get started
 
 1.  [Download Ubuntu Studio](/download/), or add to an existing Ubuntu system.
-2.  Open the **Ubuntu Studio Installer** and select the **Publishing** and **Fonts** workflows.
+2.  Open the **Ubuntu Studio Installer** and select the **Publishing** workflow.
 3.  Launch Scribus and start a new document.
 
 *See also: [Graphic Artists](/ubuntu-studio-for-graphic-artists/) · [Photographers](/ubuntu-studio-for-photographers/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*

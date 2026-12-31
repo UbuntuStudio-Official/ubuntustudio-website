@@ -25,7 +25,7 @@ Filmmakers, YouTubers, educators, event crews, and small production teams can pl
 ## Graphics, titles, and animation
 
 - **Blender** – a complete 3D suite for modeling, animation, simulation, visual effects, compositing, and rendering. It even has a built-in video sequence editor.
-- **Synfig Studio** – 2D vector animation for cartoons, explainer videos, and motion graphics.
+- **Synfig Studio** – 2D vector animation for cartoons, explainer videos, and motion graphics. It comes with Ubuntu Studio 26.10, but is not available in 26.04 LTS.
 - **Inkscape** – create logos, lower thirds, title cards, and illustrated backgrounds as scalable vector graphics.
 - **GIMP, Krita, and Pencil2D** – paint and retouch images and backgrounds, create textures and thumbnails, and draw hand-animated sequences. These come with the Ubuntu Studio graphics workflow. See [Graphic Artists](/ubuntu-studio-for-graphic-artists/).
 
@@ -61,7 +61,7 @@ Good video needs good sound, and Ubuntu Studio is first and foremost an audio di
 
 1.  [Download Ubuntu Studio](/download/), or add the video workflow to an existing Ubuntu system with the **Ubuntu Studio Installer**.
 2.  Open Kdenlive, create a project, and drag in your first clips.
-3.  Set up OBS Studio if you’re recording or streaming, and use **Ubuntu Studio Audio Configuration** for your microphone and audio interface.
+3.  Set up OBS Studio if you’re recording or streaming, and choose your microphone and audio interface from the speaker icon in the system tray.
 
 *See also: [Graphic Artists](/ubuntu-studio-for-graphic-artists/) · [Audio Engineers](/ubuntu-studio-for-audio-engineers/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*
 

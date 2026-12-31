@@ -70,7 +70,7 @@ Please do not. TLP conflicts with a package that the desktop needs, and installi
 
 ### Which apps are included?
 
-See [Features](/features/). During installation you can choose only the suites you need.
+See [Features](/features/). The full installation has the audio, graphics, video, and photography apps. If you want only some of them, choose the minimized installation and add your suites with [Ubuntu Studio Installer](/help/ubuntu-studio-installer/). You add the publishing apps in the same way.
 
 ### Can I run Windows audio plugins (VST/CLAP)?
 

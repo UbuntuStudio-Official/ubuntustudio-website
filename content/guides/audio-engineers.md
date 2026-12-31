@@ -40,9 +40,10 @@ The audio plugin workflow installs one of the largest collections of open-source
 
 ## Hardware support
 
-- **Ubuntu Studio Audio Configuration** – choose your interface, sample rate, and buffer size from simple menus, with built-in support for FireWire devices through **FFADO**.
+- **Sound settings and the pw widget** – choose your interface from the speaker icon in the system tray, and set the buffer size and sample rate in the **pw** widget next to it.
+- **Ubuntu Studio Audio Configuration** – low-latency options for the system and for JACK apps, with support for FireWire devices through **FFADO**.
 - **ALSA tools and mixers** – QasMixer, QasHctl, and QasConfig expose every control of your interface.
-- **Scarlett GUI** – full control of Focusrite Scarlett and Clarett interfaces.
+- **Scarlett GUI** – full control of Focusrite Scarlett and Clarett interfaces. It comes with Ubuntu Studio 26.10. On 26.04 LTS, install it with `sudo apt install alsa-scarlett-gui`.
 - **rtirq** – gives the interrupts for your audio hardware real-time priority for the lowest dependable latency.
 - **MCPdisp** – a Mackie Control Protocol display for control surfaces.
 
@@ -63,7 +64,7 @@ The audio plugin workflow installs one of the largest collections of open-source
 ## Get started
 
 1.  [Download Ubuntu Studio](/download/) or add the audio workflow to an existing Ubuntu install with the **Ubuntu Studio Installer**.
-2.  Open **Ubuntu Studio Audio Configuration** and set up your interface.
+2.  Click the speaker icon in the system tray and choose your audio interface. Then set the buffer size in the **pw** widget next to it.
 3.  Launch Ardour and open your first session.
 
 *See also: [Recording Studios](/ubuntu-studio-for-recording-studios/) · [Musicians](/ubuntu-studio-for-musicians/) · [Houses of Worship](/ubuntu-studio-for-houses-of-worship/)*

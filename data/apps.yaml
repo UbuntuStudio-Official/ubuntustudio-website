@@ -40,24 +40,26 @@ audio:
       text: modular and polyphonic synthesizers
     - name: Patchance, Helvum & RaySession
       text: PipeWire/JACK patchbays and session manager
-    - name: Sonic Pi, SuperCollider, Pure Data, Csound
-      text: live coding & audio synthesis
+    - name: Pure Data & Csound
+      text: audio synthesis and programming
+    - name: Sonic Pi & SuperCollider
+      text: live coding (26.10 and newer)
     - name: Kid3 & KMetronome
       text: bulk audio tag editor and MIDI metronome
     - name: QjackCtl, JACK Mixer, Meterbridge
       text: JACK controls, mixer, and level meters
     - name: JackTrip & IDJC
       text: low-latency network jamming and internet radio console
-    - name: SooperLooper & Freewheeling
-      text: live looping instruments
+    - name: Freewheeling
+      text: live looping instrument
     - name: DrumGizmo, Polyphone, QSynth, VMPK
       text: drum sampler, SoundFont editor, virtual MIDI keyboard
     - name: SynthV1, SamplV1, DrumkV1, PadthV1, WhySynth, DIN
       text: studio synthesizers & samplers
-    - name: FMIT, GxTuner, JNoise, GMIDIMonitor
-      text: instrument tuners, test noise & MIDI monitor
+    - name: FMIT, GxTuner, GMIDIMonitor
+      text: instrument tuners & MIDI monitor
     - name: 200+ audio plugins
-      text: LSP, Calf, Zam, Dragonfly Reverb via `ubuntustudio-audio-plugins`
+      text: LSP, x42, ZAM, Dragonfly Reverb via `ubuntustudio-audio-plugins`
 graphics:
   title: Graphics
   apps:
@@ -91,7 +93,7 @@ graphics:
     - name: Pencil2D
       text: lightweight hand-drawn 2D animation
     - name: Synfig Studio
-      text: vector-based 2D animation and tweening
+      text: vector-based 2D animation and tweening (26.10 and newer)
     - name: PikoPixel
       text: dedicated pixel-art editor with layers and grid tools
     - name: Skanpage
@@ -129,7 +131,7 @@ video:
     - name: K3b & DeVeDe
       text: CD, DVD, and Blu-ray authoring and disc creation
     - name: Synfig Studio
-      text: 2D vector animation for video overlays
+      text: 2D vector animation for video overlays (26.10 and newer)
     - name: xjadeo
       text: JACK-synced video monitor for film scoring
 photography:
