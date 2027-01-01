@@ -18,7 +18,7 @@
 <meta content="{{ $description }}" property="og:description"/>
 <meta content="{{ .Permalink }}" property="og:url"/>
 {{- if ne .Kind "404" }}
-<link rel="canonical" href="{{ .Permalink }}"/>
+{{- if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}"/>{{- end }}
 {{- end }}
 {{- if or site.Params.noindex .Params.archive .Params.noindex (eq .Kind "404") }}
 <meta name="robots" content="noindex"/>
