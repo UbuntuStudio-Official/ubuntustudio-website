@@ -1,6 +1,6 @@
 ---
 title: "Latest Versions from Our Testing PPA"
-linkTitle: "Test the Newest App Versions (PPA)"
+linkTitle: "Install the Newest Apps (Testing PPA)"
 topic: "Install and update"
 weight: 26
 summary: "Try a newer version of an app from the Ubuntu Studio Testing PPA using Ubuntu Studio Installer or the terminal, and go back if needed."

@@ -1,6 +1,6 @@
 ---
 title: "Add or Remove Apps with Ubuntu Studio Installer 3.0"
-linkTitle: "Add or Remove Apps (Installer 3.0)"
+linkTitle: "Using Ubuntu Studio Installer 3.0"
 aliases:
   - /help/ubuntu-studio-installer-3/
 topic: "Installer and Audio Configuration 3.0 (testing)"
