@@ -1,5 +1,6 @@
 ---
 title: "Ubuntu Studio Installer"
+linkTitle: "Ubuntu Studio Installer (Add Apps)"
 aliases:
   - /ubuntu-studio-installer/
   - /help/content/support/UbuntuStudio--UbuntuStudioInstaller/

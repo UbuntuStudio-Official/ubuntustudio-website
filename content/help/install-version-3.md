@@ -1,7 +1,8 @@
 ---
 title: "Install the 3.0 Test Version"
-topic: "Install and update"
-weight: 21
+linkTitle: "Get the 3.0 Test Version"
+topic: "Version 3.0 (testing)"
+weight: 10
 summary: "Install the test version of Ubuntu Studio Installer 3.0 and Audio Configuration 3.0, or go back to the normal version."
 ---
 

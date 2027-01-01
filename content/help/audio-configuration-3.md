@@ -1,7 +1,7 @@
 ---
 title: "Audio Configuration 3.0"
-topic: "Audio"
-weight: 11
+topic: "Version 3.0 (testing)"
+weight: 30
 summary: "What every option in Ubuntu Studio Audio Configuration 3.0 does, and when you need it."
 ---
 

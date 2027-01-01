@@ -1,7 +1,7 @@
 ---
 title: "Ubuntu Studio Installer 3.0"
-topic: "Install and update"
-weight: 22
+topic: "Version 3.0 (testing)"
+weight: 20
 summary: "Add and remove creative apps, try test versions from our Testing PPA and go back to the stable version."
 ---
 
