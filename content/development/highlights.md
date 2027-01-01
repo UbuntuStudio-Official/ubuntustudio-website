@@ -6,7 +6,7 @@ url: "/get-involved/development/highlights/"
 weight: 40
 summary: "What is changing in the next release."
 wiki: "Ubuntu_Studio/dev/27.04-highlights"
-wiki_edited: "2026-12-27"
+wiki_edited: "2026-12-31"
 ---
 
 Working scratchpad for collecting notable changes during the Ubuntu Studio 27.04 (Tenacious T-Rex) cycle. Items gathered here will be used to draft the final [Ubuntu Studio 27.04 Release Notes](/get-involved/development/next-release/) before Release Candidate.
@@ -32,7 +32,7 @@ Both technical and creative contributors can add notable updates as they land. V
 | Audio | LMMS | 1.2.2 | |
 | Audio | LSP Plugins | 1.2.37 | `1.2.38-1` in `tenacious-proposed` |
 | Audio | Calf Studio Gear (`calf-plugins`) | 0.90.9 | GTK 2 dependency dropped |
-| Audio | `ubuntustudio-installer` | 2.2.6 | |
+| Audio | `ubuntustudio-installer` | 2.2.5 | |
 | Video | OBS Studio | 33.0.3 | |
 | Video | Kdenlive | 26.08.3 | |
 | Video | Shotcut | 26.11.15 | Synced from Debian ([LP #2194288](https://bugs.launchpad.net/bugs/2194288), zero Ubuntu delta) |

@@ -35,7 +35,9 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 
 ### Ubuntu Studio Packages & SRUs
 
-**\[ \] Tech:** `ubuntustudio-installer` 3.0.0 for `tenacious` - redesigned Qt 6 / GTK 4 Installer and Audio Configuration; `3.0.0~ppa3` live in [testing PPA](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/ubuntustudio-installer) for 24.04, 26.04, and 27.04 ([Discourse #93714](https://discourse.ubuntu.com/t/call-for-testing-redesigned-ubuntu-studio-installer-and-audio-configuration-3-0/93714), [news post](https://www.ubuntustudio.org/2026/12/call-for-testing-installer-and-audio-config-3-0/))
+**\[ \] Tech:** `ubuntustudio-installer` 3.0.0 for `tenacious` - redesigned Qt 6 / GTK 4 Installer and Audio Configuration; `3.0.0~ppa4` live in [testing PPA](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/ubuntustudio-installer) for 24.04, 26.04, and 27.04 ([Discourse #93714](https://discourse.ubuntu.com/t/call-for-testing-redesigned-ubuntu-studio-installer-and-audio-configuration-3-0/93714), [news post](https://www.ubuntustudio.org/2026/12/call-for-testing-installer-and-audio-config-3-0/))
+
+**\[ \] Tech:** `ubuntustudio-audio-config` login crash on Ubuntu Desktop 26.04 / 26.10 GNOME - [LP #2194747](https://bugs.launchpad.net/bugs/2194747), fixed in 27.04 by 3.0.0 with SRUs for 26.04 and 26.10 to follow
 
 **\[ \] Tech:** `ubuntustudio-default-settings` (GRUB lowlatency, PipeWire-JACK upgrade, `ntsync` auto-load) - [LP #2194293](https://bugs.launchpad.net/bugs/2194293) debdiffs for `27.04.3`, `26.10.10`, and `26.04.35` awaiting `~ubuntu-sponsors`
 
