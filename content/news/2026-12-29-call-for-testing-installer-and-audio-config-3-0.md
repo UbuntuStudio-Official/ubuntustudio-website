@@ -56,7 +56,7 @@ sudo apt install ppa-purge
 sudo ppa-purge ppa:ubuntustudio-dev/ubuntustudio-installer
 ```
 
-For step-by-step help with pictures, see [Install the 3.0 Test Version](/help/install-version-3/), [Ubuntu Studio Installer 3.0](/help/ubuntu-studio-installer-3/), and [Audio Configuration 3.0](/help/audio-configuration-3/).
+For step-by-step help with pictures, see [how to install the test version](/help/test-our-apps/), [Ubuntu Studio Installer 3.0](/help/add-remove-apps/), and [Audio Configuration 3.0](/help/audio-settings/).
 
 ## Share your feedback
 

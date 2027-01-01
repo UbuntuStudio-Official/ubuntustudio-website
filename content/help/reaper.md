@@ -1,5 +1,6 @@
 ---
 title: "REAPER"
+linkTitle: "Record Music with REAPER"
 topic: "Audio"
 weight: 15
 summary: "Install REAPER, record your first track, add plugins and export your song."

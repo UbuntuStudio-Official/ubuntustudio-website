@@ -147,7 +147,7 @@ This is the delay of one buffer. The real delay is a little longer, because the 
 
 Some USB audio interfaces click or start late when they were silent for a few seconds. The reason is that the system puts them to sleep.
 
-**Ubuntu Studio Audio Configuration 3.0** has an option for this. It is not in Ubuntu Studio 26.04 LTS yet, but you can [install the test version](/help/install-version-3/). Open it, select **Keep audio devices awake** on the **Sound** page and click **Apply**.
+**Ubuntu Studio Audio Configuration 3.0** has an option for this. It is not in Ubuntu Studio 26.04 LTS yet, but you can [install the test version](/help/test-our-apps/). Open it, select **Keep audio devices awake** on the **Sound** page and click **Apply**.
 
 {{< image src="audio3_awake.png" alt="Ubuntu Studio Audio Configuration 3.0 with Keep audio devices awake selected" width=640 >}}
 

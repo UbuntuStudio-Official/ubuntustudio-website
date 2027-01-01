@@ -1,6 +1,6 @@
 ---
 title: "Ubuntu Studio Installer"
-linkTitle: "Ubuntu Studio Installer (Add Apps)"
+linkTitle: "Add Apps (Ubuntu Studio Installer)"
 aliases:
   - /ubuntu-studio-installer/
   - /help/content/support/UbuntuStudio--UbuntuStudioInstaller/
@@ -10,12 +10,14 @@ weight: 20
 summary: "Add Ubuntu Studio apps to Ubuntu or another flavor you already use."
 ---
 
-**Ubuntu Studio Installer** can add Ubuntu Studio’s benefits to any installation of [**Ubuntu or its official flavors**](https://ubuntu.com/download/flavours)\* so that you can use whatever desktop environment you prefer and gives you a curated selection of packages to fit your workflow, whether you’re a graphic artist, audio engineer, musician, publisher, photographer, or video producer.
+**Ubuntu Studio Installer** is an app that adds creative apps to a computer that already has Ubuntu. It does not install or reinstall the system itself. To put Ubuntu Studio on a computer, see [Install Ubuntu Studio](/help/install/).
+
+It can add Ubuntu Studio’s benefits to any installation of [**Ubuntu or its official flavors**](https://ubuntu.com/download/flavours)\* so that you can use whatever desktop environment you prefer and gives you a curated selection of packages to fit your workflow, whether you’re a graphic artist, audio engineer, musician, publisher, photographer, or video producer.
 
 Note that this does not *convert* your installation into Ubuntu Studio, but simply adds its benefits onto your existing installation. For regular support you should still seek help from the help channels of the flavor you installed.
 
 {{< note >}}
-There is also a new version 3.0 with a search field, test versions of apps and a better way to remove apps. It is a test version for now. See [Install the 3.0 Test Version](/help/install-version-3/).
+There is also a new version 3.0 with a search field, test versions of apps and a better way to remove apps. It is a test version for now. See [how to install the test version](/help/test-our-apps/).
 {{< /note >}}
 
 ## Installing
