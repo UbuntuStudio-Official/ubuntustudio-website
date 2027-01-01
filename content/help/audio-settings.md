@@ -1,6 +1,9 @@
 ---
-title: "Audio Configuration 3.0"
-topic: "Version 3.0 (testing)"
+title: "Sound Settings in Audio Configuration 3.0"
+linkTitle: "Sound Settings (Audio Configuration 3.0)"
+aliases:
+  - /help/audio-configuration-3/
+topic: "Installer and Audio Configuration 3.0 (testing)"
 weight: 30
 summary: "What every option in Ubuntu Studio Audio Configuration 3.0 does, and when you need it."
 ---
@@ -13,7 +16,7 @@ summary: "What every option in Ubuntu Studio Audio Configuration 3.0 does, and w
 We took the pictures on Ubuntu 26.04 LTS. On Ubuntu Studio and Kubuntu, the window has other colors, but the pages and options are the same.
 
 {{< note >}}
-This page is about version 3.0, which is a test version for now. First [install the 3.0 test version](/help/install-version-3/). For the version that comes with Ubuntu, see [Ubuntu Studio Audio Configuration](/help/audio-configuration/).
+This page is about version 3.0, which is a test version for now. First [install the test version](/help/test-our-apps/). For the version that comes with Ubuntu, see [Ubuntu Studio Audio Configuration](/help/audio-configuration/).
 {{< /note >}}
 
 ## Open the app
@@ -199,7 +202,7 @@ Your computer uses more power while Ardour is open. When you close Ardour, every
 
 ## Remove the app or go back to the old version
 
-**On Ubuntu Studio**, do not remove the app. The Ubuntu Studio desktop needs it. If you want the old version, see [Go back to the normal version](/help/install-version-3/#go-back-to-the-normal-version).
+**On Ubuntu Studio**, do not remove the app. The Ubuntu Studio desktop needs it. If you want the old version, see [Go back to the normal version](/help/test-our-apps/#go-back-to-the-normal-version).
 
 **On Ubuntu, Kubuntu and other flavors**, you can remove the app with all its system settings:
 

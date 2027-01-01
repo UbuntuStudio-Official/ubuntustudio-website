@@ -1,5 +1,6 @@
 ---
 title: "Latest Versions from Our Testing PPA"
+linkTitle: "Test the Newest App Versions (PPA)"
 topic: "Install and update"
 weight: 26
 summary: "Try a newer version of an app from the Ubuntu Studio Testing PPA using Ubuntu Studio Installer or the terminal, and go back if needed."
@@ -23,7 +24,7 @@ A PPA is an extra software source that you turn on yourself. You can test apps f
 This is the easiest way. Ubuntu Studio Installer keeps the Testing PPA at low priority, so your normal system updates never switch other apps to test versions on their own.
 
 {{< note >}}
-This method requires **Ubuntu Studio Installer 3.0**. It is a test version for now, so [install it first](/help/install-version-3/). For all steps with more pictures, see [Testing PPA](/help/ubuntu-studio-installer-3/#testing-ppa) on the Installer 3.0 page.
+This method requires **Ubuntu Studio Installer 3.0**. It is a test version for now, so [install it first](/help/test-our-apps/). For all steps with more pictures, see [Testing PPA](/help/add-remove-apps/#testing-ppa) on the Installer 3.0 page.
 {{< /note >}}
 
 1. Open **Ubuntu Studio Installer** and go to **System -> Testing PPA** in the left sidebar.

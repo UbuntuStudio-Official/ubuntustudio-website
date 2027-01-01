@@ -1,7 +1,9 @@
 ---
-title: "Install the 3.0 Test Version"
-linkTitle: "Get the 3.0 Test Version"
-topic: "Version 3.0 (testing)"
+title: "Install the Test Version of Installer and Audio Configuration 3.0"
+linkTitle: "Install Both Test Apps"
+aliases:
+  - /help/install-version-3/
+topic: "Installer and Audio Configuration 3.0 (testing)"
 weight: 10
 summary: "Install the test version of Ubuntu Studio Installer 3.0 and Audio Configuration 3.0, or go back to the normal version."
 ---
@@ -10,8 +12,8 @@ summary: "Install the test version of Ubuntu Studio Installer 3.0 and Audio Conf
 
 | App | What it does | How to use it |
 | --- | --- | --- |
-| Ubuntu Studio Installer | Adds and removes creative apps, and can try test versions of them | [Ubuntu Studio Installer 3.0](/help/ubuntu-studio-installer-3/) |
-| Ubuntu Studio Audio Configuration | Changes the settings for low-latency sound | [Audio Configuration 3.0](/help/audio-configuration-3/) |
+| Ubuntu Studio Installer | Adds and removes creative apps, and can try test versions of them. It does not install the system | [Ubuntu Studio Installer 3.0](/help/add-remove-apps/) |
+| Ubuntu Studio Audio Configuration | Changes the settings for low-latency sound | [Audio Configuration 3.0](/help/audio-settings/) |
 
 {{< note >}}
 This is a test version from our PPA, not an official Ubuntu package. A PPA is an extra software source that you turn on yourself. If you need your computer for important work, stay with the normal version.
@@ -55,7 +57,7 @@ We took the pictures on Ubuntu Studio 26.04 LTS and Ubuntu 26.04 LTS.
 
    {{< image src="installer3_main.png" alt="Ubuntu Studio Installer 3.0 with the list of sections on the left" width=640 >}}
 
-On Ubuntu, Kubuntu and other flavors, do the [first setup](/help/audio-configuration-3/#first-setup-on-ubuntu) in Audio Configuration next.
+On Ubuntu, Kubuntu and other flavors, do the [first setup](/help/audio-settings/#first-setup-on-ubuntu) in Audio Configuration next.
 
 New test versions come with your normal system updates while the PPA is on.
 
@@ -66,7 +68,7 @@ We have two PPAs, and it is easy to mix them up:
 | PPA | What is in it | How to turn it on |
 | --- | --- | --- |
 | `ubuntustudio-dev/ubuntustudio-installer` | Installer 3.0 and Audio Configuration 3.0 | With the command on this page |
-| `ubuntustudio-ppa/backports-staging` | Test versions of creative apps, such as darktable, Krita and OBS Studio | With one button in Installer 3.0. See [Testing PPA](/help/ubuntu-studio-installer-3/#testing-ppa) |
+| `ubuntustudio-ppa/backports-staging` | Test versions of creative apps, such as darktable, Krita and OBS Studio | With one button in Installer 3.0. See [Testing PPA](/help/add-remove-apps/#testing-ppa) |
 
 You need only the first one for the new Installer and Audio Configuration. The second one is optional.
 

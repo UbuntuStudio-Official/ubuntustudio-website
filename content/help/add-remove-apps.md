@@ -1,14 +1,19 @@
 ---
-title: "Ubuntu Studio Installer 3.0"
-topic: "Version 3.0 (testing)"
+title: "Add or Remove Apps with Ubuntu Studio Installer 3.0"
+linkTitle: "Add or Remove Apps (Installer 3.0)"
+aliases:
+  - /help/ubuntu-studio-installer-3/
+topic: "Installer and Audio Configuration 3.0 (testing)"
 weight: 20
 summary: "Add and remove creative apps, try test versions from our Testing PPA and go back to the stable version."
 ---
 
-Ubuntu Studio Installer adds creative apps to your computer. You can install a whole suite, for example everything for audio, or only the apps that you want. It works in Ubuntu Studio and in the other official Ubuntu flavors.
+**Ubuntu Studio Installer** is an app that adds creative apps to a computer that already has Ubuntu. It does not install or reinstall the system itself. To put Ubuntu Studio on a computer, see [Install Ubuntu Studio](/help/install/).
+
+You can install a whole suite, for example everything for audio, or only the apps that you want. It works in Ubuntu Studio and in the other official Ubuntu flavors.
 
 {{< note >}}
-This page is about version 3.0, which is a test version for now. First [install the 3.0 test version](/help/install-version-3/). For the version that comes with Ubuntu, see [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
+This page is about version 3.0, which is a test version for now. First [install the test version](/help/test-our-apps/). For the version that comes with Ubuntu, see [Ubuntu Studio Installer](/help/ubuntu-studio-installer/).
 {{< /note >}}
 
 ## The window
@@ -122,7 +127,7 @@ These three packages prepare your computer for music. In Ubuntu Studio, you alre
 - **Faster audio response** gives you less delay when you record or play live. It can use more power. Restart the computer after the installation.
 - **Priority for audio apps** helps against clicks and gaps.
 
-For more settings, use [Audio Configuration 3.0](/help/audio-configuration-3/).
+For more settings, use [Audio Configuration 3.0](/help/audio-settings/).
 
 ## Problems
 
@@ -136,7 +141,7 @@ For more settings, use [Audio Configuration 3.0](/help/audio-configuration-3/).
 
 ## Go back to the old Installer
 
-See [Go back to the normal version](/help/install-version-3/#go-back-to-the-normal-version). Switch your test apps back to stable first.
+See [Go back to the normal version](/help/test-our-apps/#go-back-to-the-normal-version). Switch your test apps back to stable first.
 
 ## Need help?
 

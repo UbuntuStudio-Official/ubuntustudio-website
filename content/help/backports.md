@@ -1,5 +1,6 @@
 ---
 title: "Newer Apps via Ubuntu Backports"
+linkTitle: "Get Newer App Versions (Backports)"
 topic: "Install and update"
 weight: 25
 summary: "Install a newer version of an app from Ubuntu Backports, and go back if something does not work."

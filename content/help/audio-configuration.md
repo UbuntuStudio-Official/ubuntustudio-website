@@ -1,5 +1,6 @@
 ---
 title: "Ubuntu Studio Audio Configuration"
+linkTitle: "Sound Settings (Audio Configuration)"
 aliases:
   - /audio-configuration/
   - /help/content/support/UbuntuStudio--AudioConfiguration/
@@ -78,8 +79,8 @@ On Ubuntu Studio 26.04 LTS, the same features are shown as a menu list instead o
 
 There is also a new version 3.0 with a new window and more options. It is a test version for now.
 
-- [Install the 3.0 Test Version](/help/install-version-3/)
-- [Audio Configuration 3.0](/help/audio-configuration-3/): what every option does
+- [Install the test version of both apps](/help/test-our-apps/)
+- [Audio Configuration 3.0](/help/audio-settings/): what every option does
 
 ## Notes on Kernel Boot Parameters and Legacy Releases
 
