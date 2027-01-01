@@ -1,6 +1,6 @@
 ---
 title: "Sound Settings in Audio Configuration 3.0"
-linkTitle: "Sound Settings (Audio Configuration 3.0)"
+linkTitle: "Using Audio Configuration 3.0"
 aliases:
   - /help/audio-configuration-3/
 topic: "Installer and Audio Configuration 3.0 (testing)"
