@@ -12,6 +12,8 @@ $header-height: 3.5rem;
       max-height: calc(100dvh - #{$header-height});
       overflow-y: auto;
       position: sticky;
+      scrollbar-color: #666 transparent;
+      scrollbar-width: thin;
       top: $header-height;
     }
   }
