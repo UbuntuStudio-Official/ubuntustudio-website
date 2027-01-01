@@ -119,6 +119,18 @@ enableRobotsTXT = true
     [menus.social.params]
       icon = 'linkedin'
   [[menus.social]]
+    name = 'Mastodon'
+    url = 'https://mastodon.art/@ubuntustudio'
+    weight = 35
+    [menus.social.params]
+      icon = 'mastodon'
+  [[menus.social]]
+    name = 'Facebook'
+    url = 'https://www.facebook.com/Ubuntustudio'
+    weight = 40
+    [menus.social.params]
+      icon = 'facebook'
+  [[menus.social]]
     name = 'RSS'
     url = 'news/index.xml'
     weight = 50
