@@ -6,7 +6,7 @@ url: "/get-involved/development/roadmap/"
 weight: 30
 summary: "Dates and tasks for the next release."
 wiki: "Ubuntu_Studio/dev/roadmap"
-wiki_edited: "2026-12-31"
+wiki_edited: "2027-01-01"
 ---
 
 ## Ubuntu Studio 27.04 (Tenacious T-Rex) Roadmap
@@ -29,19 +29,29 @@ Working roadmap for the Ubuntu Studio 27.04 (tenacious) release cycle, focused o
 
 **\[x\] Tech:** Published [Windows Audio Plugins](https://www.ubuntustudio.org/help/windows-audio-plugins/) guide with step-by-step screenshots for VST Environment (`vstenv`), `vstbridge`, Ardour, and Carla ([PR #81](https://github.com/UbuntuStudio-Official/ubuntustudio-website/pull/81), [PR #82](https://github.com/UbuntuStudio-Official/ubuntustudio-website/pull/82))
 
-**\[x\] Tech:** Published step-by-step Help guides on [ubuntustudio.org](https://www.ubuntustudio.org/help/): [REAPER](https://www.ubuntustudio.org/help/reaper/), [First Recording](https://www.ubuntustudio.org/help/first-recording/), [Drawing Tablet](https://www.ubuntustudio.org/help/drawing-tablet/), [Monitor Colors](https://www.ubuntustudio.org/help/monitor-colors/), and 3.0 testing guides for [Install 3.0](https://www.ubuntustudio.org/help/install-version-3/), [Installer 3.0](https://www.ubuntustudio.org/help/ubuntu-studio-installer-3/), and [Audio Configuration 3.0](https://www.ubuntustudio.org/help/audio-configuration-3/)
+**\[x\] Tech:** Published step-by-step Help guides on [ubuntustudio.org](https://www.ubuntustudio.org/help/): [REAPER](https://www.ubuntustudio.org/help/reaper/), [First Recording](https://www.ubuntustudio.org/help/first-recording/), [Drawing Tablet](https://www.ubuntustudio.org/help/drawing-tablet/), [Monitor Colors](https://www.ubuntustudio.org/help/monitor-colors/), and 3.0 testing guides for [Install 3.0](https://www.ubuntustudio.org/help/test-our-apps/), [Installer 3.0](https://www.ubuntustudio.org/help/add-remove-apps/), and [Audio Configuration 3.0](https://www.ubuntustudio.org/help/audio-settings/)
+
+**\[x\] Tech:** Set up staging/preview workflow for `ubuntustudio.org` website edits ([staging preview](https://ubuntustudio-official.github.io/ubuntustudio-website/) and Pages CMS)
 
 ## Active: Before Feature & Debian Import Freeze (2027-02-25)
 
 ### Ubuntu Studio Packages & SRUs
 
-**\[ \] Tech:** `ubuntustudio-installer` 3.0.0 for `tenacious` - redesigned Qt 6 / GTK 4 Installer and Audio Configuration; `3.0.0~ppa4` live in [testing PPA](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/ubuntustudio-installer) for 24.04, 26.04, and 27.04 ([Discourse #93714](https://discourse.ubuntu.com/t/call-for-testing-redesigned-ubuntu-studio-installer-and-audio-configuration-3-0/93714), [news post](https://www.ubuntustudio.org/2026/12/call-for-testing-installer-and-audio-config-3-0/))
+**\[ \] Tech:** `ubuntustudio-default-settings` 24.04 -\> 26.04 LTS missing window titlebars (Materia to Orchis KDE/GTK migration) - [LP #2194842](https://bugs.launchpad.net/bugs/2194842) SRU debdiff `26.04.36` awaiting `~ubuntu-sponsors`
 
-**\[ \] Tech:** `ubuntustudio-audio-config` login crash on Ubuntu Desktop 26.04 / 26.10 GNOME - [LP #2194747](https://bugs.launchpad.net/bugs/2194747), fixed in 27.04 by 3.0.0 with SRUs for 26.04 and 26.10 to follow
+**\[ \] Tech:** `lowlatency-kernel` 24.04 -\> 26.04 LTS upgrade pulls in `linux-nvidia-bos` on non-NVIDIA systems - [LP #2194846](https://bugs.launchpad.net/bugs/2194846) (`~canonical-kernel-team` subscribed)
 
 **\[ \] Tech:** `ubuntustudio-default-settings` (GRUB lowlatency, PipeWire-JACK upgrade, `ntsync` auto-load) - [LP #2194293](https://bugs.launchpad.net/bugs/2194293) debdiffs for `27.04.3`, `26.10.10`, and `26.04.35` awaiting `~ubuntu-sponsors`
 
+**\[ \] Tech:** `carla` `CarlaPatchbay*.so` `heap-use-after-free` during Audacity VST scan - [LP #2194848](https://bugs.launchpad.net/bugs/2194848), upstream [PR #2097](https://github.com/falkTX/Carla/pull/2097), debdiffs for `2.5.10-0ubuntu7`, `2.5.10-0ubuntu4.3`, and `2.5.10-0ubuntu4.2` awaiting `~ubuntu-sponsors`
+
+**\[ \] Tech:** `carla` bridge package file conflicts - [LP #2166339](https://bugs.launchpad.net/bugs/2166339) debdiffs for `2.5.10-0ubuntu6`, `2.5.10-0ubuntu4.2`, and `2.5.10-0ubuntu4.1` awaiting `~ubuntu-sponsors`
+
 **\[ \] Tech:** `displaycal` (`displaycal-py3` 3.9.17-1) Python 3.14 startup and `demjson_compat.encode()` crashes on 26.04 LTS - [LP #2194719](https://bugs.launchpad.net/bugs/2194719) SRU debdiff `3.9.17-1ubuntu0.1` awaiting `~ubuntu-sponsors`
+
+**\[ \] Tech:** `ubuntustudio-audio-config` login crash on Ubuntu Desktop 26.04 / 26.10 GNOME - [LP #2194747](https://bugs.launchpad.net/bugs/2194747), fixed in 27.04 by 3.0.0 with SRUs for 26.04 and 26.10 to follow
+
+**\[ \] Tech:** `ubuntustudio-installer` 3.0.0 for `tenacious` - redesigned Qt 6 / GTK 4 Installer and Audio Configuration; `3.0.0~ppa4` live in [testing PPA](https://launchpad.net/~ubuntustudio-dev/+archive/ubuntu/ubuntustudio-installer) for 24.04, 26.04, and 27.04 ([Discourse #93714](https://discourse.ubuntu.com/t/call-for-testing-redesigned-ubuntu-studio-installer-and-audio-configuration-3-0/93714), [news post](https://www.ubuntustudio.org/2026/12/call-for-testing-installer-and-audio-config-3-0/))
 
 **\[ \] Tech:** `cpupower-gui` 26.10 / 26.04 LTS SRUs - [LP #2178313](https://bugs.launchpad.net/bugs/2178313) awaiting SRU review
 
@@ -61,7 +71,7 @@ Staging builds with `amd64v3` in [`backports-staging`](https://launchpad.net/~ub
 
 **\[ \] Tech:** `darktable` 5.8.0 - built in `backports-staging`, waiting for 5.8.0 to land in `tenacious`
 
-**\[ \] Tech:** `lsp-plugins` 1.2.38 - built in `backports-staging`
+**\[ \] Tech:** `lsp-plugins` 1.2.38 - [LP #2194821](https://bugs.launchpad.net/bugs/2194821) backport request with debdiff awaiting `~ubuntu-sponsors`
 
 ### Debian Packaging & 27.04 Auto-Sync
 
@@ -101,6 +111,10 @@ Staging builds with `amd64v3` in [`backports-staging`](https://launchpad.net/~ub
 
 ## Upcoming Milestones
 
+### 2027-02-18 - Ubuntu Studio 26.04.2 LTS Point Release
+
+**\[ \] Joint:** Test 26.04.2 RC ISO on [Test Observer](https://tests.ubuntu.com) (one week before 27.04 Feature Freeze), verify landed 26.04 SRUs, and update `ubuntustudio.org/download/` links ([26.04 schedule](https://documentation.ubuntu.com/release-notes/26.04/schedule/))
+
 ### 2027-02-25 to 2027-03-18 - UI Freeze
 
 **\[ \] Creative:** Update wallpaper with the 27.04 mascot and review installer slides
@@ -121,13 +135,15 @@ Staging builds with `amd64v3` in [`backports-staging`](https://launchpad.net/~ub
 
 **\[ \] Creative:** Finalize 27.04 Release Notes and sign off on RC in `#flavors:ubuntu.com`
 
+### April 2027 - Ubuntu Studio 24.04 LTS End of Life
+
+**\[ \] Joint:** Publish 24.04 LTS to 26.04 LTS upgrade guide on `ubuntustudio.org/help/` and end-of-life news notice ahead of EOL
+
 ## Website & Documentation (ubuntustudio.org)
 
 **\[ \] Creative:** Review website content (workflows section / blog series)
 
 **\[ \] Joint:** Add release version tags/badges to `ubuntustudio.org/help/` pages
-
-**\[ \] Tech:** Set up staging/preview workflow for `ubuntustudio.org` website edits
 
 **\[ \] Tech:** Switch `www.ubuntustudio.org` DNS to `ubuntustudio-official.github.io` once Canonical IS completes the ticket
 
