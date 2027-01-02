@@ -10,6 +10,8 @@ summary: "Install the newest MuseScore Studio, add it to the menu, write your fi
 
 Ubuntu Studio comes with MuseScore 3. This version is from 2019 and it cannot open scores made in MuseScore 4. On this page we install MuseScore 4 from the official website. You can keep both versions, they work side by side.
 
+We plan to include MuseScore 4 in Ubuntu Studio 27.04. Until then, you can install it with the steps below.
+
 We tested these steps with MuseScore Studio 4.7.8 on Ubuntu Studio 26.04 LTS.
 
 ## Install MuseScore 4
