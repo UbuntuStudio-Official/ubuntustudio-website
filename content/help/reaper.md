@@ -8,10 +8,12 @@ summary: "Install REAPER, record your first track, add plugins and export your s
 
 [REAPER](https://www.reaper.fm) is a program for recording, editing and mixing music. It has a real Linux version, so you do not need Wine. On this page we install it, record a few notes and a microphone, add a reverb and save the result as an MP3.
 
+REAPER is a commercial program and its source code is closed, so we do not include it in Ubuntu Studio. You download it from the official website, and this page shows you how.
+
 We tested these steps with REAPER 7.86 on Ubuntu Studio 26.04 LTS.
 
 {{< note >}}
-REAPER is not free software and it is not part of Ubuntu. You can try the full program for 60 days. After that you need a license. It costs $60 if you make music for yourself, for a school or non-profit, or if you earn less than $20,000 a year with it. For everyone else it costs $225. Taxes are not included. Check the current prices on the [REAPER license page](https://www.reaper.fm/purchase.php). If you want a free program, **Ardour** is already installed in Ubuntu Studio.
+You can try the full program for 60 days. After that you need a license. It costs $60 if you make music for yourself, for a school or non-profit, or if you earn less than $20,000 a year with it. For everyone else it costs $225. Taxes are not included. Check the current prices on the [REAPER license page](https://www.reaper.fm/purchase.php). If you want a free program, **Ardour** is already installed in Ubuntu Studio.
 {{< /note >}}
 
 ## Install REAPER
